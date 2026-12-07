@@ -606,30 +606,30 @@
         "ble_uuid_test_suite/ble_uuid_to_str_too_short",
         "ble_uuid_test_suite/ble_uuid_to_str_sig_to_16_and_32"
       ],
-      "map_sha256": "f0b3e0fbef655838373a80ae2262fbb09ffedbab5a27d345e1d3162341cd64c1",
+      "map_sha256": "e05c267d6d5a2b38e7bdf129e24fe4f277bd0b190c2578a04fcd952c5f96ba5e",
       "kernel_members": [
         "os_arch.o",
         "os_arch_stack_frame.o"
       ],
       "providers": {
-        "os_eventq_put": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)",
-        "os_mbuf_append": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)",
-        "os_memblock_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)"
+        "os_eventq_put": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)",
+        "os_mbuf_append": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)",
+        "os_memblock_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)"
       }
     },
     "bleprph-att": {
       "cases": [
         "bleprph_native/bleprph_att_security"
       ],
-      "map_sha256": "27138bcaa0f1f7dfe11c0ec353016a98193d7d916c5d9b310cb1259d9fa193b2",
+      "map_sha256": "8af1533d57a92ca3db38150fef33c8836989a6ee91428dda2814ebdff3aa2e3c",
       "kernel_members": [
         "os_arch.o",
         "os_arch_stack_frame.o"
       ],
       "providers": {
-        "os_eventq_put": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)",
-        "os_mbuf_append": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)",
-        "os_memblock_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.0cr9c6yhvfqc43rwu1y4n3se0.rcgu.o)"
+        "os_eventq_put": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)",
+        "os_mbuf_append": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)",
+        "os_memblock_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.egf9n7ekqw9wien7pyripb4tr.rcgu.o)"
       }
     }
   }

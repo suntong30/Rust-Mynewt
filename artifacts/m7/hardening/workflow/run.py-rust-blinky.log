@@ -1,0 +1,10 @@
+$ scripts/run.py rust blinky
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/blinky/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/blinky/app/apps/blinky/blinky.elf
+Target successfully built: targets/blinky
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-blinky.log

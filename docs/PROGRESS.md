@@ -1,14 +1,22 @@
 # Rust-Mynewt 工程进度
 
+## M7 评审修复
+
+- 固件与 Cargo 共用无 `unsafe` 的调度排序、池记账和包链追加代码。临界区守卫用于就绪入队和内存块摘链，恢复原掩码。C API、TCB 和包头布局、任务切换与回调契约沿用原实现。[边界审查](M6-AUDIT.md#评审后的安全边界)
+- `scripts/run.py rust host-test` 从 2 个 marker 扩至 8 个用例。另在一次性副本中分别改变相同优先级的排序、低水位更新和部分写入计数，三种错误均被对应的 Rust 用例检出。[主机与故障注入记录](../artifacts/m7/hardening/host-mutations.log)
+- `scripts/check-rust-native.py` 使用相同 Rust 程序和原 Newt native 端口直接调用 C/Rust 两侧的真实导出。两侧各执行 1,024 次任务重排和 81 组包链场景，检查真实队列、实际返回值、剩余块数、释放后的池容量和逐字节内容，摘要都是 `78f76908`。[两侧符号提供方](../artifacts/m7/hardening/rust-native-contracts.json)
+- `python3 -m unittest discover -s scripts/tests -p test_m7_release.py -v` 验证严格发布检查。临时构造的解析器测试文件仅用于软件分支覆盖。实际发布状态来自当前固件的独立检查。[测试日志](../artifacts/m7/hardening/release-mode-tests.log) · [发布结果](../artifacts/m7/hardening/release-check.json)
+- 本次复验入口为 `scripts/verify.py`、`scripts/m7_verify.py` 和 `scripts/m7_verify.py --release`。59 项内核回归及 22 个 M7 软件步骤通过。严格发布检查退出 1，模型 GATT 失败，两侧实板样本数为 0。实板数据仍待同一块 DK 和物理对端采集。[内核复验与逐项日志](../artifacts/m7/hardening/kernel-regression.json) · [M7 软件账本](../artifacts/m7/verification.json)
+
 ## M7 上游 bleprph、板级兼容性与性能
 
 **PARTIAL**。PCA10056 的 C 和 Rust 生产固件、应用 ABI、符号归属、独立重建、native 回归和静态资源比较已完成。两侧的 Renode 连接都在 GATT 服务发现期间超时。没有可访问的 DK 和 BLE 对端，物理兼容性、实际时延、资源峰值及持续运行保持 **NOT RUN**。本阶段停在 M7。[最终兼容性及性能报告](M7-REPORT.md) · [工作流与退出状态](../artifacts/m7/verification.json)
 
 | 验证 | 实际结果 |
 |---|---|
-| 应用与固件 | **PASS**。同一固定上游应用，76 个包，92 个 NimBLE 对象逐字节比对。C 与 Rust 的生产镜像分别为 135,728 B 和 139,484 B，静态 RAM 分别为 27,524 B 和 27,516 B。两次从空目录重建，各自镜像哈希一致。[输入](../artifacts/m7/inputs.json) · [尺寸](../artifacts/m7/footprint.json) · [重建](../artifacts/m7/rebuild.json) |
+| 应用与固件 | **PASS**。同一固定上游应用，76 个包，92 个 NimBLE 对象逐字节比对。C 与 Rust 的生产镜像分别为 135,728 B 和 139,472 B，静态 RAM 分别为 27,524 B 和 27,516 B。两次从空目录重建，各自镜像哈希一致。[输入](../artifacts/m7/inputs.json) · [尺寸](../artifacts/m7/footprint.json) · [重建](../artifacts/m7/rebuild.json) |
 | Rust 与 ABI | **PASS**。补齐 RTC0 两个微秒接口，按上游配置排除三个纳秒接口。331 项 ABI/配置检查。186 个目标导出中，123 个直接保留在候选生产 ELF，63 个被回收。候选 `kernel/os` 归档仅含上游两份汇编，两个 RTC 转换均由 Rust 提供。两侧 ARM 实际代码各通过 4,114 个输入。[ABI](../artifacts/m7/abi.json) · [map 及提供方](../artifacts/m7/ownership.json) · [换算](../artifacts/m7/clock.json) |
-| native | **PASS**。原版 NimBLE Host 37 套件、265 用例逐例相同。应用专项核对受保护的读写、错误应答以及 SMP 通知内容。M6 全套工作流重新执行 58/58 成功。[native 用例和链接证据](../artifacts/m7/native-ownership.json) · [M6 重跑日志](../artifacts/m7/logs/m6-regression.log) |
+| native | **PASS**。原版 NimBLE Host 37 套件、265 用例逐例相同。应用专项核对受保护的读写、错误应答以及 SMP 通知内容。加入 Rust native 差分后的内核工作流 59/59 通过。[native 用例和链接证据](../artifacts/m7/native-ownership.json) · [本次内核复验](../artifacts/m7/hardening/kernel-regression.json) |
 | 双节点 Renode | **PASS** 范围为公共 C MCUboot 引导、对端收到广播、双方连接、断开和重连。**FAIL** 范围为同一模型链路上的 GATT 服务发现。两侧对端都报 7、断开原因 520，未进入特征读写和通知。[C](../artifacts/m7/c-radio.json) · [Rust](../artifacts/m7/rust-radio.json) |
 | 测量 | 独立 C 测量包在两侧各完成 1,056 次任务交接与 RTC0 中断唤醒，模型没有可用的 DWT 周期数。实板样本为 0。已备妥每组 1,024 个样本的专用镜像、UART 统计和 BLE 对端工具。[工作负载](../artifacts/m7/bench-model.json) · [设备盘点](../artifacts/m7/hardware.json) |
 

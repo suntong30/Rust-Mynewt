@@ -2,7 +2,7 @@ $ cd '/root/开源贡献/rust-mynewt/.work/m7/c' && newt -j 6 --overlay newlib.o
 Building target targets/boot
 Using overlay targets/boot/local.overlay.yml
 Using overlay newlib.overlay.yml
-2026/12/07 23:02:14.384 [WARNING] Ignoring override of undefined settings:
+2026/12/08 01:04:05.177 [WARNING] Ignoring override of undefined settings:
     CONSOLE_COMPAT
 Setting history (newest -> oldest):
     CONSOLE_COMPAT: [@mcuboot/boot/mynewt:1]

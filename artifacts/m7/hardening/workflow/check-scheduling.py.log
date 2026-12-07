@@ -1,0 +1,2 @@
+$ scripts/check-scheduling.py
+PASS identical 17-event traces in native and three ARM configurations, 35 upstream cases, both guard failures

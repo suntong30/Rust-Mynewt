@@ -22,10 +22,10 @@ Disassembly of section .text:
    60024:	bf88      	it	hi
    60026:	46bb      	movhi	fp, r7
    60028:	4658      	mov	r0, fp
-   6002a:	f7b1 fc57 	bl	118dc <os_cputime_usecs_to_ticks>
+   6002a:	f7b1 fc53 	bl	118d4 <os_cputime_usecs_to_ticks>
    6002e:	4044      	eors	r4, r0
    60030:	4658      	mov	r0, fp
-   60032:	f7b1 fc5a 	bl	118ea <os_cputime_ticks_to_usecs>
+   60032:	f7b1 fc56 	bl	118e2 <os_cputime_ticks_to_usecs>
    60036:	4b08      	ldr	r3, [pc, #32]	; (60058 <m7_clock_probe+0x58>)
    60038:	435c      	muls	r4, r3
    6003a:	4044      	eors	r4, r0
@@ -45,24 +45,24 @@ Disassembly of section .text:
    60060:	3c6ef35f 	.word	0x3c6ef35f
    60064:	00060068 	.word	0x00060068
  $ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/config' '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc'
-23:02:00.4134 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+01:03:48.6415 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
 Renode, version 1.16.1 (d66b0c2a-202602160923)
 
 
 (monitor) i @/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc
 
-23:02:00.5649 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc
-23:02:00.5803 [INFO] System bus created.
-23:02:01.3683 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
-23:02:01.4027 [INFO] sysbus: Loading block of 139484 bytes length at 0xC000.
-23:02:01.4170 [INFO] sysbus: Loading block of 176 bytes length at 0x60000.
-23:02:01.7495 [WARNING] cpu: Patching PC 0x60000 for Thumb mode.
-23:02:01.8391 [INFO] machine-0: Machine started.
-23:02:01.8819 [INFO] machine-0: Machine paused.
+01:03:48.7776 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc
+01:03:48.7921 [INFO] System bus created.
+01:03:49.5300 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+01:03:49.5636 [INFO] sysbus: Loading block of 139472 bytes length at 0xC000.
+01:03:49.5773 [INFO] sysbus: Loading block of 176 bytes length at 0x60000.
+01:03:49.8939 [WARNING] cpu: Patching PC 0x60000 for Thumb mode.
+01:03:49.9906 [INFO] machine-0: Machine started.
+01:03:50.0331 [INFO] machine-0: Machine paused.
 0xFF5C56A2
 
 0x00001012
 
 Renode is quitting
 
-23:02:01.9192 [INFO] machine-0: Disposed.
+01:03:50.0699 [INFO] machine-0: Disposed.

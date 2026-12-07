@@ -1,4 +1,4 @@
-$ cd /tmp/tmpxb3sowt2 && '/root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/unittest/nimble_host_test/app/@apache-mynewt-nimble/nimble/host/test/@apache-mynewt-nimble_nimble_host_test.elf'
+$ cd /tmp/tmpe38lmh0y && '/root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/unittest/nimble_host_test/app/@apache-mynewt-nimble/nimble/host/test/@apache-mynewt-nimble_nimble_host_test.elf'
 [pass] ble_gap_test_suite_disc/ble_gap_test_case_disc_bad_args 
 [pass] ble_gap_test_suite_disc/ble_gap_test_case_disc_good 
 [pass] ble_gap_test_suite_disc/ble_gap_test_case_disc_ltd_mismatch 

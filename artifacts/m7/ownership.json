@@ -1679,37 +1679,37 @@
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "get_le16": {
-        "address": "0x11bba",
+        "address": "0x11bb2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "get_le32": {
-        "address": "0x11bc2",
+        "address": "0x11bba",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "get_le64": {
-        "address": "0x11bca",
+        "address": "0x11bc2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_ctx_sw": {
-        "address": "0x119a4",
+        "address": "0x1199c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_in_critical": {
-        "address": "0x11994",
+        "address": "0x1198c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_init": {
-        "address": "0x119b8",
+        "address": "0x119b0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_os_init": {
-        "address": "0x119c8",
+        "address": "0x119c0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
@@ -1719,137 +1719,137 @@
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_restore_sr": {
-        "address": "0x1198c",
+        "address": "0x11984",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_save_sr": {
-        "address": "0x11980",
+        "address": "0x11978",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_arch_start": {
-        "address": "0x11a62",
+        "address": "0x11a5a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_callout_init": {
-        "address": "0x10d14",
+        "address": "0x10d0c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_callout_reset": {
-        "address": "0x10da0",
+        "address": "0x10d98",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_callout_stop": {
-        "address": "0x10d36",
+        "address": "0x10d2e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_callout_tick": {
-        "address": "0x10e1e",
+        "address": "0x10e16",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_cputime_get32": {
-        "address": "0x118d6",
-        "type": "T",
-        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
-      },
-      "os_cputime_init": {
         "address": "0x118ce",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
+      "os_cputime_init": {
+        "address": "0x118c6",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
+      },
       "os_cputime_ticks_to_usecs": {
-        "address": "0x118ea",
+        "address": "0x118e2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_cputime_timer_init": {
-        "address": "0x118fe",
+        "address": "0x118f6",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_cputime_timer_start": {
-        "address": "0x11928",
+        "address": "0x11920",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_cputime_timer_stop": {
-        "address": "0x1192c",
+        "address": "0x11924",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_cputime_usecs_to_ticks": {
-        "address": "0x118dc",
+        "address": "0x118d4",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_default_irq": {
-        "address": "0x11b00",
+        "address": "0x11af8",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_dev_create": {
-        "address": "0x11774",
+        "address": "0x1176c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_dev_initialize_all": {
-        "address": "0x11810",
+        "address": "0x11808",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_dev_lookup": {
-        "address": "0x11858",
+        "address": "0x11850",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_dev_open": {
-        "address": "0x1187e",
+        "address": "0x11876",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_error_to_sys": {
-        "address": "0x11968",
+        "address": "0x11960",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_dflt_get": {
-        "address": "0x10858",
+        "address": "0x10850",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_get": {
-        "address": "0x108fa",
+        "address": "0x108f2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_get_no_wait": {
-        "address": "0x108e2",
+        "address": "0x108da",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_init": {
-        "address": "0x10862",
+        "address": "0x1085a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_put": {
-        "address": "0x10872",
+        "address": "0x1086a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_remove": {
-        "address": "0x109bc",
+        "address": "0x109b4",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_eventq_run": {
-        "address": "0x10988",
+        "address": "0x10980",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
@@ -1859,232 +1859,232 @@
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_get_uptime": {
-        "address": "0x1137a",
+        "address": "0x11372",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_get_uptime_usec": {
-        "address": "0x113fe",
+        "address": "0x113f6",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_gettimeofday": {
-        "address": "0x112ea",
+        "address": "0x112e2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_idle_task": {
-        "address": "0x1145c",
+        "address": "0x11454",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_init": {
-        "address": "0x11584",
+        "address": "0x1157c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_init_idle_task": {
-        "address": "0x11520",
+        "address": "0x11518",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_adj": {
-        "address": "0xffac",
+        "address": "0xffa4",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_append": {
-        "address": "0xfdfa",
+        "address": "0xfdf0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_appendfrom": {
-        "address": "0xfebe",
+        "address": "0xfeb6",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_cmpm": {
-        "address": "0x1004e",
+        "address": "0x10046",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_concat": {
-        "address": "0x102d0",
+        "address": "0x102c8",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_copydata": {
-        "address": "0xff32",
+        "address": "0xff2a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_copyinto": {
-        "address": "0x10230",
+        "address": "0x10228",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_extend": {
-        "address": "0x1030a",
+        "address": "0x10302",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_free_chain": {
-        "address": "0xfd88",
+        "address": "0xfd7e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_get": {
-        "address": "0xfd18",
+        "address": "0xfd0e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_get_pkthdr": {
-        "address": "0xfd46",
+        "address": "0xfd3c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_len": {
-        "address": "0xfdac",
+        "address": "0xfda2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_off": {
-        "address": "0xfdbc",
+        "address": "0xfdb2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_pack_chains": {
-        "address": "0x10528",
+        "address": "0x10520",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_pool_init": {
-        "address": "0xfd0c",
+        "address": "0xfd02",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_prepend": {
-        "address": "0x1013a",
+        "address": "0x10132",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_prepend_pullup": {
-        "address": "0x10216",
+        "address": "0x1020e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_pullup": {
-        "address": "0x1037c",
+        "address": "0x10374",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mbuf_trim_front": {
-        "address": "0x104ba",
+        "address": "0x104b2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_memblock_from": {
-        "address": "0x10692",
+        "address": "0x1068a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_memblock_get": {
-        "address": "0x106da",
+        "address": "0x106d2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_memblock_put": {
-        "address": "0x10712",
+        "address": "0x1070a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mempool_init": {
-        "address": "0x10662",
+        "address": "0x1065a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mempool_module_init": {
-        "address": "0x10682",
+        "address": "0x1067a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mqueue_get": {
-        "address": "0xfcaa",
+        "address": "0xfca0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mqueue_init": {
-        "address": "0xfc98",
+        "address": "0xfc8e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mqueue_put": {
-        "address": "0xfccc",
+        "address": "0xfcc2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_msys_get": {
-        "address": "0x10746",
+        "address": "0x1073e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_msys_get_pkthdr": {
-        "address": "0x10784",
+        "address": "0x1077c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_msys_init": {
-        "address": "0x107c6",
+        "address": "0x107be",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mutex_init": {
-        "address": "0x109f6",
+        "address": "0x109ee",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mutex_pend": {
-        "address": "0x10a0a",
+        "address": "0x10a02",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_mutex_release": {
-        "address": "0x10b1e",
+        "address": "0x10b16",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_pkg_init": {
-        "address": "0x11656",
+        "address": "0x1164e",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sanity_check_register": {
-        "address": "0x1168e",
+        "address": "0x11686",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sanity_init": {
-        "address": "0x11678",
+        "address": "0x11670",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sanity_run": {
-        "address": "0x116e8",
+        "address": "0x116e0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched": {
-        "address": "0xfaf8",
+        "address": "0xfaee",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_ctx_sw_hook": {
-        "address": "0xfaa4",
+        "address": "0xfa9a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_get_current_task": {
-        "address": "0xfad4",
+        "address": "0xfaca",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
@@ -2094,122 +2094,122 @@
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_next_task": {
-        "address": "0xfaec",
+        "address": "0xfae2",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_os_timer_exp": {
-        "address": "0xfc24",
+        "address": "0xfc1a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_set_current_task": {
-        "address": "0xfae0",
+        "address": "0xfad6",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_sleep": {
-        "address": "0xfb22",
+        "address": "0xfb18",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_wakeup": {
-        "address": "0xfbbe",
+        "address": "0xfbb4",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sched_wakeup_ticks": {
-        "address": "0xfc6c",
+        "address": "0xfc62",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sem_init": {
-        "address": "0x10be6",
+        "address": "0x10bde",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sem_pend": {
-        "address": "0x10c62",
+        "address": "0x10c5a",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_sem_release": {
-        "address": "0x10bf8",
+        "address": "0x10bf0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_settimeofday": {
-        "address": "0x111a8",
+        "address": "0x111a0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_start": {
-        "address": "0x1163e",
+        "address": "0x11636",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_started": {
-        "address": "0x11450",
+        "address": "0x11448",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_task_info_get": {
-        "address": "0x10fc8",
+        "address": "0x10fc0",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_task_init": {
-        "address": "0x10eb0",
+        "address": "0x10ea8",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_time_advance": {
-        "address": "0x1104a",
+        "address": "0x11042",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_time_delay": {
-        "address": "0x1117a",
+        "address": "0x11172",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_time_get": {
-        "address": "0x1103e",
+        "address": "0x11036",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "os_time_ms_to_ticks": {
-        "address": "0x11430",
+        "address": "0x11428",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "put_le16": {
-        "address": "0x11bbe",
+        "address": "0x11bb6",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "put_le32": {
-        "address": "0x11bc6",
+        "address": "0x11bbe",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "put_le64": {
-        "address": "0x11bd2",
+        "address": "0x11bca",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "swap_buf": {
-        "address": "0x11954",
+        "address": "0x1194c",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "swap_in_place": {
-        "address": "0x11930",
+        "address": "0x11928",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       },
       "timer_handler": {
-        "address": "0x1199e",
+        "address": "0x11996",
         "type": "T",
         "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o)"
       }
@@ -2292,9 +2292,9 @@
       }
     },
     "syscfg_sha256": "05b3dcd6e9d9cbc573f3532bf2a7a3f4ec29917562a2d79d9a90c85652962aa8",
-    "elf_sha256": "0c30a6ebff80cb0f91da8b1df4b5babc0abe03f124566dd55485c34fa0b97ea8",
+    "elf_sha256": "235c4409cc6989c68ee000214e1d89c5c8795ec8e25b32dc631e28fd186accbb",
     "size": [
-      "137684",
+      "137672",
       "1760",
       "26864"
     ],
@@ -2397,12 +2397,12 @@
       ".data": {
         "size": 1204,
         "vma": 536871424,
-        "lma": 187392
+        "lma": 187380
       },
       ".bss": {
         "size": 26312,
         "vma": 536872632,
-        "lma": 188596
+        "lma": 188584
       }
     },
     "global_bytes": {
@@ -2437,7 +2437,7 @@
     "memory_app_sha256": {},
     "cargo": {
       "member": "rust_mynewt_kernel-d055cbde7c77dd7b.rust_mynewt_kernel.63b07945b08e92c5-cgu.0.rcgu.o",
-      "member_sha256": "a966fad74483b9624d1e06a84026efe10ea2c9da54edc59c8e502bce5335c8e7",
+      "member_sha256": "02a907bfcd883a827ae6981bdff0451f5edae010cba3abd2cb7616dccc1d8516",
       "layout_checks": 331
     },
     "map": "artifacts/m7/builds/rust/bleprph/bleprph.elf.map"

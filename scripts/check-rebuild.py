@@ -92,12 +92,12 @@ def check(tree):
     edit(header, "RUST_MYNEWT_TICKS = OS_TICKS_PER_SEC + 1,", "RUST_MYNEWT_TICKS = OS_TICKS_PER_SEC,")
     run(tree, "rust", "smoke-native", "restored-build")
     run(tree, "rust", "native-run", "restored-execute")
-    scheduler = tree/"rust/src/sched.rs"
-    ordered = "(*next).t_prio <= (*task).t_prio"
-    edit(scheduler, ordered, ordered.replace("<=", "<"))
+    scheduler = tree/"rust/src/ordering.rs"
+    ordered = "queued_priority > priority"
+    edit(scheduler, ordered, ordered.replace(">", ">="))
     run(tree, "rust", "sched-native", "changed-tie-build")
     run(tree, "rust", "sched-run", "changed-tie-detected", expected="priority-order")
-    edit(scheduler, ordered.replace("<=", "<"), ordered)
+    edit(scheduler, ordered.replace(">", ">="), ordered)
     run(tree, "rust", "sched-native", "restored-sched-build")
     run(tree, "rust", "sched-run", "restored-sched-execute")
     for module, label, before, wrong in (
@@ -129,7 +129,7 @@ def check(tree):
     run(tree, "rust", "ipc-run", "restored-ipc-execute")
 
     for module, label, original, wrong in (
-        ("mempool", "pool-low-water", "(*mp).mp_min_free.min((*mp).mp_num_free)", "(*mp).mp_min_free.max((*mp).mp_num_free)"),
+        ("pool", "pool-low-water", "low.min(left)", "low.max(left)"),
         ("mbuf", "append-accounting", "grow_packet(m, copied);", "grow_packet(m, copied.wrapping_add(1));"),
         ("msys", "pool-tie", "(**slot).omp_databuf_len <= (*pool).omp_databuf_len", "(**slot).omp_databuf_len < (*pool).omp_databuf_len"),
     ):

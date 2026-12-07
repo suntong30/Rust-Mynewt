@@ -1,0 +1,10 @@
+$ scripts/run.py c core-check-native
+$ cd '/root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c' && newt -j 6 build core-check-native
+Building target targets/core-check-native
+Using overlay targets/core-check-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c/bin/targets/core-check-native/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check-native
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/c-core-check-native.log

@@ -45,24 +45,24 @@ Disassembly of section .text:
    60060:	3c6ef35f 	.word	0x3c6ef35f
    60064:	00060068 	.word	0x00060068
  $ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/config' '/root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/clock.resc'
-23:01:57.3128 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+01:03:45.5602 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
 Renode, version 1.16.1 (d66b0c2a-202602160923)
 
 
 (monitor) i @/root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/clock.resc
 
-23:01:57.4875 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/clock.resc
-23:01:57.5023 [INFO] System bus created.
-23:01:58.2660 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
-23:01:58.3072 [INFO] sysbus: Loading block of 135728 bytes length at 0xC000.
-23:01:58.3213 [INFO] sysbus: Loading block of 176 bytes length at 0x60000.
-23:01:58.6516 [WARNING] cpu: Patching PC 0x60000 for Thumb mode.
-23:01:58.7450 [INFO] machine-0: Machine started.
-23:01:58.7877 [INFO] machine-0: Machine paused.
+01:03:45.7216 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/clock.resc
+01:03:45.7405 [INFO] System bus created.
+01:03:46.5570 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m7/c/clock-probe/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+01:03:46.5994 [INFO] sysbus: Loading block of 135728 bytes length at 0xC000.
+01:03:46.6134 [INFO] sysbus: Loading block of 176 bytes length at 0x60000.
+01:03:46.9748 [WARNING] cpu: Patching PC 0x60000 for Thumb mode.
+01:03:47.0702 [INFO] machine-0: Machine started.
+01:03:47.1125 [INFO] machine-0: Machine paused.
 0xFF5C56A2
 
 0x00001012
 
 Renode is quitting
 
-23:01:58.8257 [INFO] machine-0: Disposed.
+01:03:47.1517 [INFO] machine-0: Disposed.

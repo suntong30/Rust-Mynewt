@@ -1,0 +1,75 @@
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/.work/review-fix/tmpxy1tm60e/rust)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.53s
+     Running unittests src/lib.rs (.work/review-fix/tmpxy1tm60e/rust/target/debug/deps/rust_mynewt_kernel-e5d067ceb2007a29)
+
+running 4 tests
+test kernel_tests::signed_ticks_match_offsets_across_wrap_and_half_range ... ok
+test tests::marker_preserves_bits_across_rotation ... ok
+test tests::marker_uses_the_configured_tick_rate ... ok
+test kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+ordering ready_queue_matches exit 101
+
+running 1 test
+test kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert ... FAILED
+
+failures:
+
+---- kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert stdout ----
+
+thread 'kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert' panicked at src/kernel_tests.rs:44:17:
+assertion `left == right` failed
+  left: Some(19)
+ right: Some(8)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+pool pool_exhaustion_reuse exit 101
+
+running 1 test
+test kernel_tests::pool_exhaustion_reuse_and_low_water_match_live_blocks ... FAILED
+
+failures:
+
+---- kernel_tests::pool_exhaustion_reuse_and_low_water_match_live_blocks stdout ----
+
+thread 'kernel_tests::pool_exhaustion_reuse_and_low_water_match_live_blocks' panicked at src/kernel_tests.rs:96:13:
+assertion `left == right` failed
+  left: 17
+ right: 16
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    kernel_tests::pool_exhaustion_reuse_and_low_water_match_live_blocks
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+packet mbuf_append_commits exit 101
+
+running 1 test
+test kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure ... FAILED
+
+failures:
+
+---- kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure stdout ----
+
+thread 'kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure' panicked at src/kernel_tests.rs:153:5:
+assertion `left == right` failed
+  left: 1
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+

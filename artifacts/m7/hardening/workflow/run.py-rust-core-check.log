@@ -1,0 +1,10 @@
+$ scripts/run.py rust core-check
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/core-check/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/core-check/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-core-check.log

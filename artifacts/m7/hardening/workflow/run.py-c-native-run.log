@@ -1,0 +1,6 @@
+$ scripts/run.py c native-run
+$ cd /tmp/tmplafos7ox && '/root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf'
+kernel_smoke PASS rust=0 marker=0x00000000 ticks=100
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/c-native-run.log

@@ -1,0 +1,10 @@
+$ scripts/run.py rust core-check-native
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/core-check-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/core-check-native/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check-native
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-core-check-native.log

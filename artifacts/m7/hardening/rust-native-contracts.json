@@ -1,0 +1,22 @@
+{
+  "c": {
+    "digest": "78f76908",
+    "providers": {
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)"
+    },
+    "resorts": 1024,
+    "packet_scenarios": 81
+  },
+  "rust": {
+    "digest": "78f76908",
+    "providers": {
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.4b2fxd9qsw74gufeqba66kzbx.rcgu.o)",
+      "os_memblock_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.4b2fxd9qsw74gufeqba66kzbx.rcgu.o)",
+      "os_mbuf_append": "librust_mynewt_kernel.a(rust_mynewt_kernel-8a8e9a6d67a43f01.4b2fxd9qsw74gufeqba66kzbx.rcgu.o)"
+    },
+    "resorts": 1024,
+    "packet_scenarios": 81
+  }
+}

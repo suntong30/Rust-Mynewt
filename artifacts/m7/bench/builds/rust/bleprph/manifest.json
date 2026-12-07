@@ -1,10 +1,10 @@
 {
   "name": "targets/bleprph",
-  "build_time": "2026-12-07T23:03:19+08:00",
+  "build_time": "2026-12-08T01:05:12+08:00",
   "build_version": "1.0.0.0",
-  "id": "3cd33c4d1369c9214909e0598986731600e567ec06f23b64019da99537bcde5d",
+  "id": "edbc7e65a75f68195035afcf3993c8283fc85484c2d26c3d0823c3c6ec0e9f6e",
   "image": "/root/开源贡献/rust-mynewt/.work/m7/bench/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.img",
-  "image_hash": "3cd33c4d1369c9214909e0598986731600e567ec06f23b64019da99537bcde5d",
+  "image_hash": "edbc7e65a75f68195035afcf3993c8283fc85484c2d26c3d0823c3c6ec0e9f6e",
   "loader": "",
   "loader_hash": "",
   "pkgs": [
@@ -1315,7 +1315,7 @@
               "areas": [
                 {
                   "name": "FLASH",
-                  "size": 295
+                  "size": 294
                 }
               ]
             },
@@ -18994,7 +18994,7 @@
               "areas": [
                 {
                   "name": "FLASH",
-                  "size": 604
+                  "size": 601
                 }
               ]
             },
@@ -19705,7 +19705,7 @@
               "areas": [
                 {
                   "name": "FLASH",
-                  "size": 196
+                  "size": 198
                 }
               ]
             },
@@ -20065,7 +20065,7 @@
               "areas": [
                 {
                   "name": "FLASH",
-                  "size": 94
+                  "size": 84
                 }
               ]
             },

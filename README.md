@@ -6,7 +6,7 @@ M6 候选在 Nordic nRF52840 DK（PCA10056，soft-float）上由 Rust 提供目�
 
 ## M7 · nRF52840 DK 与 NimBLE bleprph
 
-原版 C 和 Rust 内核已分别构建同一份上游 bleprph。Rust 应用载荷增加 3,756 B（2.77%），静态 RAM 减少 8 B。双节点 Renode 可广播、连接、断开及重连，服务发现随后超时。native 测试通过了原版安全特征读写与 SMP echo 通知。物理 BLE 兼容性及两项中断/任务时序仍待同一块 PCA10056 实测。[最终兼容性及性能报告](docs/M7-REPORT.md) · [逐项结果](artifacts/m7/verification.json)
+原版 C 和 Rust 内核已分别构建同一份上游 bleprph。Rust 应用载荷增加 3,744 B（2.76%），静态 RAM 减少 8 B。双节点 Renode 可广播、连接、断开及重连，服务发现随后超时。native 测试通过了原版安全特征读写与 SMP echo 通知。物理 BLE 兼容性及两项中断/任务时序仍待同一块 PCA10056 实测。[最终兼容性及性能报告](docs/M7-REPORT.md) · [逐项结果](artifacts/m7/verification.json)
 
 首次使用下节的 `scripts/setup-tools.py` 准备工具，然后运行 M7。脚本校验固定依赖、重建两份生产镜像、运行 native 和双节点测试，并生成独立的测量镜像。需要关闭终端时可选用后台入口。
 
@@ -17,6 +17,15 @@ scripts/m7_verify.py --background
 ```
 
 仅构建生产镜像可运行 `scripts/m7.py c rust`。后台日志在 `artifacts/m7/logs/background.log`，最终状态在 `artifacts/m7/verification.json`。物理板测试步骤、采样边界及对端命令见报告末节。[C 固件](artifacts/m7/builds/c/bleprph/bleprph.img) · [Rust 固件](artifacts/m7/builds/rust/bleprph/bleprph.img) · [实板复验](docs/M7-REPORT.md#实板复验)
+
+发布流水线使用前台命令 `scripts/m7_verify.py --release --board-evidence "$BOARD_RUN"`。只有同一构建的完整软件账本、模型 GATT 和同板实测都通过才返回 0。常规 `scripts/m7_verify.py` 完成软件流程可返回 0 并记录 `PARTIAL`。`--background` 的父进程退出码只表示启动结果。输入文件名、板号、镜像哈希和 UART 采样格式见实板流程。[发布复验](docs/M7-REPORT.md#实板复验)
+
+| 验证入口 | 覆盖范围 |
+|---|---|
+| `scripts/run.py rust host-test` | 离线 Cargo 单元测试直接编译生产使用的就绪队列插入、回绕时间差、池计数和分块追加决策。 |
+| `scripts/check-rust-native.py` | 用同一份 Rust 测试程序分别链接两个 Newt native 内核，检查任务重排、缓冲区耗尽和释放，核对实际函数的 map 提供方。完整的 `scripts/verify.py` 同时执行这项测试。 |
+| `python3 -m unittest discover -s scripts/tests -p test_m7_release.py` | 使用临时测试文件核对发布检查的正反例、并发和资料缺失，不产生实板数据。 |
+
 
 ## 从干净目录复现
 

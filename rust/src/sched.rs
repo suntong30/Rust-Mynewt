@@ -7,7 +7,7 @@
 use crate::{ffi as c, tick_delta};
 use c::{os_error_t, os_stack_t, os_task, os_task_list, os_task_obj, os_time_t};
 use core::ffi::c_int;
-use core::ptr::{null_mut, read_volatile, write_volatile};
+use core::ptr::{NonNull, null_mut, read_volatile, write_volatile};
 use core::sync::atomic::{AtomicU8, Ordering::Relaxed};
 
 const READY: u8 = c::os_task_state_OS_TASK_READY as u8;
@@ -67,20 +67,29 @@ crate::tailq::tailq!(os_task, os_task_list, t_os_list);
 
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn os_sched_insert(task: *mut os_task) -> os_error_t {
-    // SAFETY: Caller supplies a live TCB and owns its state until insertion.
-    // The original API checks the state before acquiring its own IRQ mask.
-    unsafe {
-        if (*task).t_state != READY {
-            return c::os_error_OS_EINVAL;
-        }
-        let sr = c::os_arch_save_sr();
-        let mut next = g_os_run_list.tqh_first;
-        while !next.is_null() && (*next).t_prio <= (*task).t_prio {
-            next = (*next).t_os_list.tqe_next;
-        }
-        insert_before(&raw mut g_os_run_list, next, task);
-        c::os_arch_restore_sr(sr);
+    // SAFETY: The C caller supplies a live TCB and owns its state until insertion.
+    if unsafe { (*task).t_state } != READY {
+        return c::os_error_OS_EINVAL;
     }
+    crate::critical::with_masked(|| {
+        // SAFETY: IRQ masking stabilizes the intrusive links and priorities.
+        // NonNull is just a cursor, with no Rust reference into shared storage.
+        let first = NonNull::new(unsafe { g_os_run_list.tqh_first });
+        let priority = unsafe { (*task).t_prio };
+        let before = crate::ordering::ready_insert_before(first, priority, |entry| {
+            let p = entry.as_ptr();
+            // SAFETY: Each cursor came from this live, masked run list.
+            unsafe { ((*p).t_prio, NonNull::new((*p).t_os_list.tqe_next)) }
+        });
+        // SAFETY: task is unlinked and the chosen insertion point is still on this list.
+        unsafe {
+            insert_before(
+                &raw mut g_os_run_list,
+                before.map_or(null_mut(), NonNull::as_ptr),
+                task,
+            )
+        };
+    });
     c::os_error_OS_OK
 }
 

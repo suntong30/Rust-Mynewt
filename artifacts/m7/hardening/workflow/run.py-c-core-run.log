@@ -1,0 +1,6 @@
+$ scripts/run.py c core-run
+$ cd /tmp/tmpfq1yhkof && '/root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c/bin/targets/core-check-native/app/apps/core_test/core_test.elf'
+core-check PASS
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/c-core-run.log

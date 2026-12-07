@@ -22,6 +22,7 @@ from m7 import REPORT, VARIANTS, WORK, command, newt, view
 from m7_compare import compare, elf_for, save
 from m7_radio import benchmark_workload, radio
 from m7_clock import clock_test
+from m7_release import release, source_hash
 
 
 def now():
@@ -119,6 +120,7 @@ def main(background):
             write()
     write()
     try:
+        ledger["source_sha256"] = source_hash(ROOT)
         def setup():
             for repo in repositories():
                 prepare(*repo)
@@ -133,6 +135,8 @@ def main(background):
             versions["newt"] = first("newt","version")
             save(REPORT/"tools.json",versions)
         step("pins-and-device-inventory", setup)
+        step("rust-kernel-properties",lambda:command(ROOT,["cargo","test","--locked","--offline",
+             "--manifest-path","rust/Cargo.toml","--lib"],"rust-kernel-properties"))
         works = {v:view(v) for v in VARIANTS}
         for v, w in works.items():
             step(v+"-build",lambda: newt(w,["build","bleprph"],v+"-build"))
@@ -186,13 +190,17 @@ def main(background):
             step(v+"-bench-image",lambda:newt(w,["create-image","bleprph","1.0.0"],v+"-bench",["bench.overlay.yml"]))
             trials[v] = step(v+"-bench-workload",lambda:benchmark_workload(v,w,bootbin,REPORT))
         save(REPORT/"bench-model.json",trials)
-        step("bench-abi-and-inputs",lambda:compare(bench,REPORT/"bench"))
+        measured_sizes = step("bench-abi-and-inputs",lambda:compare(bench,REPORT/"bench"))
         for v in VARIANTS:
             prod = symbols("arm-none-eabi-nm",elf_for(works[v]))
             measured = symbols("arm-none-eabi-nm",elf_for(bench[v]))
             require("m7_bench_init" not in prod and "m7_bench_init" in measured,"Benchmark isolation")
         ledger["model_gatt"] = {v:dict(status=r["service_discovery"],errors=r["central_discovery_errors"])
                                 for v,r in air.items()}
+        require(source_hash(ROOT) == ledger["source_sha256"], "Build inputs changed during verification")
+        ledger["images"] = {v: {"production": sizes[v]["img_sha256"], "benchmark": measured_sizes[v]["img_sha256"]}
+                            for v in VARIANTS}
+        ledger["software_gate"] = "PASS"
         ledger["status"] = "PARTIAL"
         # The report remains useful even if this runs without an interactive agent.
         a,b = (sizes[v] for v in VARIANTS)
@@ -214,10 +222,18 @@ def main(background):
     finally:
         ledger["finished"]=now()
         write()
-    return int(ledger["status"]=="FAIL")
+    return 0 if ledger.get("software_gate") == "PASS" and ledger["status"] == "PARTIAL" else 1
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--background",action="store_true",help="run in a detached POSIX session")
-    sys.exit(main(parser.parse_args().background))
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--release", action="store_true", help="check finished verification and physical captures; only PASS exits 0")
+    parser.add_argument("--board-evidence", type=Path, help="directory with peer, peripheral UART and timing captures")
+    mode.add_argument("--background",action="store_true",help="run in a detached POSIX session")
+    args = parser.parse_args()
+    if args.board_evidence and not args.release:
+        parser.error("--board-evidence requires --release")
+    if args.release:
+        sys.exit(release(ROOT, REPORT, args.board_evidence))
+    sys.exit(main(args.background))

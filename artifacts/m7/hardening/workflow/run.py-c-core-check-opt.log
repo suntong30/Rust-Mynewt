@@ -1,0 +1,10 @@
+$ scripts/run.py c core-check-opt
+Building target targets/core-check-opt
+Using overlay targets/core-check-opt/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c/bin/targets/core-check-opt/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/c-core-check-opt.log

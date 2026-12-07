@@ -1,6 +1,6 @@
 # M7 · nRF52840 DK 上的 NimBLE bleprph 兼容性与性能报告
 
-**结论为部分验证。** 在同一 PCA10056 目标配置下，未修改的上游 bleprph 可以分别与原 C 内核和 Rust 内核链接。Rust 应用载荷增加 **3,756 B（2.77%）**，静态 RAM 减少 **8 B**。两侧在双节点模型上都发出了可连接广播，建立连接、断开后再次建立连接。模型连接在服务发现期间超时。当前机器没有枚举到 PCA10056 调试器、串口或 BLE 控制器，物理链路、持续连接和延迟均无实板读数。硬件验证版尚未达到发布条件。[逐项状态](../artifacts/m7/verification.json) · [设备枚举](../artifacts/m7/hardware.json)
+**结论为部分验证。** 在同一 PCA10056 目标配置下，未修改的上游 bleprph 可以分别与原 C 内核和 Rust 内核链接。Rust 应用载荷增加 **3,744 B（2.76%）**，静态 RAM 减少 **8 B**。两侧在双节点模型上都发出了可连接广播，建立连接、断开后再次建立连接。模型连接在服务发现期间超时。当前机器没有枚举到 PCA10056 调试器、串口或 BLE 控制器，物理链路、持续连接和延迟均无实板读数。硬件验证版尚未达到发布条件。[逐项状态](../artifacts/m7/verification.json) · [设备枚举](../artifacts/m7/hardware.json)
 
 ## 比较条件
 
@@ -20,7 +20,7 @@
 
 ## 构建、ABI 与代码归属
 
-第一次 Rust 构建触发了原 M6 的 1 MHz 限制。M7 补齐目标 BSP 选择的 RTC0 配置。微秒转 tick 保留上游先截断 Q32 系数再乘输入的顺序，反向换算保留 32 位回绕。延时和相对定时器共用该换算。此配置导出 `os_cputime_usecs_to_ticks` 和 `os_cputime_ticks_to_usecs`，纳秒接口依照上游头文件条件排除。新换算仅处理按值整数，没有增加指针、共享状态或 unsafe 块；原 HAL 定时器仍负责硬件访问。原有 1 MHz 路径、native 配置负测和 M6 回归均通过。[Rust 实现](../rust/src/cputime.rs) · [原始配置阻断日志](../artifacts/m7/logs/initial-cputime-guard.log) · [4,114 个 ARM 输入及摘要](../artifacts/m7/clock.json) · [M6 回归 58 项](../artifacts/m6/verification.json)
+第一次 Rust 构建触发了原 M6 的 1 MHz 限制。M7 补齐目标 BSP 选择的 RTC0 配置。微秒转 tick 保留上游先截断 Q32 系数再乘输入的顺序，反向换算保留 32 位回绕。延时和相对定时器共用该换算。此配置导出 `os_cputime_usecs_to_ticks` 和 `os_cputime_ticks_to_usecs`，纳秒接口依照上游头文件条件排除。新换算仅处理按值整数，没有增加指针、共享状态或 unsafe 块；原 HAL 定时器仍负责硬件访问。原有 1 MHz 路径、native 配置负测和 M6 回归均通过。[Rust 实现](../rust/src/cputime.rs) · [原始配置阻断日志](../artifacts/m7/logs/initial-cputime-guard.log) · [4,114 个 ARM 输入及摘要](../artifacts/m7/clock.json) · [本次内核回归 59 项](../artifacts/m7/hardening/kernel-regression.json)
 
 生产目标通过 331 项 GCC/绑定/Rust 布局及配置值检查。候选归档包含该配置应有的 186 个核心函数和数据符号，其中 123 个可在最终 ELF 的分配段追溯到 Cargo，63 个由链接器回收。原 C 内核归档含 25 个对象，候选只保留 `HAL_CM4.o` 和 `SVC_Table.o`。BSP、启动、HAL、驱动、libc、NimBLE 及应用继续使用各自原提供方。没有启用全局重复符号抑制。C/Rust 各在新目录再次构建，载荷和最终 MCUboot 镜像均与各自原件逐字节相同。[ABI](../artifacts/m7/abi.json) · [map 与符号判定](../artifacts/m7/ownership.json) · [独立构建哈希](../artifacts/m7/rebuild.json)
 
@@ -41,17 +41,17 @@
 
 | 项目（字节） | C Kernel | Rust Kernel | Rust − C |
 |---|---:|---:|---:|
-| 应用载荷，含向量、代码、常量、初始化数据和段间填充 | 135,656 | 139,412 | **+3,756** |
-| 主槽内至载荷末尾，含 32 B 头 | 135,688 | 139,444 | +3,756 |
-| 可写入主槽的完整 `.img`，含头和 40 B TLV | 135,728 | 139,484 | +3,756 |
-| ELF `.text`（本链接脚本也在其中收纳只读数据） | 133,862 | 137,628 | +3,766 |
+| 应用载荷，含向量、代码、常量、初始化数据和段间填充 | 135,656 | 139,400 | **+3,744** |
+| 主槽内至载荷末尾，含 32 B 头 | 135,688 | 139,432 | +3,744 |
+| 可写入主槽的完整 `.img`，含头和 40 B TLV | 135,728 | 139,472 | +3,744 |
+| ELF `.text`（本链接脚本也在其中收纳只读数据） | 133,862 | 137,616 | +3,754 |
 | `.data` | 1,212 | 1,204 | −8 |
 | `.bss` | 26,312 | 26,312 | 0 |
 | **静态 RAM，`.data + .bss`** | **27,524** | **27,516** | **−8** |
 | 低地址 SRAM 已分配跨度，含向量重定位、对齐、`.noinit` 和链接器 heap 起始标记 | 28,080 | 28,072 | −8 |
 | SRAM 顶端另留的 MSP/中断栈 | 768 | 768 | 0 |
 
-Flash 以 Newt 输出的实际载荷与 MCUboot 头中的长度互验，`.data` 初值计入 Flash 一次，运行地址占用另记到 RAM。两侧均排除公共 bootloader、调试段和 ELF 容器头。Flash 可装载段内容合计分别为 135,686 B 和 139,444 B，C 的段间另有 2 B 填充。低地址 SRAM 跨度里的 4 B heap 标记不代表运行时堆的峰值。[资源明细](../artifacts/m7/footprint.json) · [C 段表](../artifacts/m7/builds/c/bleprph/sections.txt) · [Rust 段表](../artifacts/m7/builds/rust/bleprph/sections.txt)
+Flash 以 Newt 输出的实际载荷与 MCUboot 头中的长度互验，`.data` 初值计入 Flash 一次，运行地址占用另记到 RAM。两侧均排除公共 bootloader、调试段和 ELF 容器头。Flash 可装载段内容合计分别为 135,686 B 和 139,432 B，C 和 Rust 的段间填充分别为 2 B 和 0 B。低地址 SRAM 跨度里的 4 B heap 标记不代表运行时堆的峰值。[资源明细](../artifacts/m7/footprint.json) · [C 段表](../artifacts/m7/builds/c/bleprph/sections.txt) · [Rust 段表](../artifacts/m7/builds/rust/bleprph/sections.txt)
 
 两侧 idle、main 和 BLE Link Layer 任务栈分别为 256、3,072 和 480 B，总计 3,808 B，已计入静态 RAM。MSYS1 配置为 22 块，每块配置 110 B、对齐后 112 B，后备区为 2,464 B。MSYS2 未启用。另逐对象核对了 13 个静态池后备区，合计 4,000 B，包括 260 B 的 HCI command、288 B 的 event 和 1,152 B 的低优先级 event 后备区。动态建立的 ATT 属性及客户端配置随注册结果分配，运行时峰值仍需采样。[配置和静态池逐项字节数](../artifacts/m7/footprint.json)
 
@@ -78,12 +78,20 @@ Flash 以 Newt 输出的实际载荷与 MCUboot 头中的长度互验，`.data` 
 ```sh
 python3 -m venv .tools/m7-peer
 .tools/m7-peer/bin/pip install -r m7/lab/requirements.txt
+mkdir -p "$BOARD_RUN"
+# Run once after loading each corresponding production image on the same DK.
+variant=c  # use rust on the second run, after loading its image
 .tools/m7-peer/bin/python m7/lab/peer.py --board-id "$DK_SERIAL" --adapter hci0 \
-  --address "$DUT_ADDR" --variant c --image artifacts/m7/builds/c/bleprph/bleprph.img --out c-peer.jsonl
-.tools/m7-peer/bin/python m7/lab/peer.py --board-id "$DK_SERIAL" --adapter hci0 \
-  --address "$DUT_ADDR" --variant rust --image artifacts/m7/builds/rust/bleprph/bleprph.img --out rust-peer.jsonl
-python3 m7/lab/timing.py --board-id "$DK_SERIAL" --workload advertising c-bench-uart.log rust-bench-uart.log
+    --peer-id "$PEER_ID" --address "$DUT_ADDR" --variant "$variant" \
+    --image "artifacts/m7/builds/$variant/bleprph/bleprph.img" --out "$BOARD_RUN/$variant-peer.jsonl"
+python3 m7/lab/timing.py --board-id "$DK_SERIAL" --workload advertising \
+  --c-image artifacts/m7/bench/builds/c/bleprph/bleprph.img \
+  --rust-image artifacts/m7/bench/builds/rust/bleprph/bleprph.img \
+  "$BOARD_RUN/c-bench-uart.log" "$BOARD_RUN/rust-bench-uart.log" > "$BOARD_RUN/timing.json"
+scripts/m7_verify.py --release --board-evidence "$BOARD_RUN"
 ```
+
+用各自的 `c-peripheral-uart.log` 和 `rust-peripheral-uart.log` 保存生产镜像的设备端串口，放在同一个 `BOARD_RUN` 目录。发布检查按顺序核对对端发现、两次连接、GATT 读写、echo 通知、主动断开和再次广播，至少完成文中规定的 30 分钟负载。两份测量 UART 必须各有 1,024 个连续样本和栈、池快照。检查器从原始 UART 重算统计并核对采样镜像哈希。板号、对端标识与刷入镜像的对应关系来自实验人员的采集记录。[发布检查](../scripts/m7_release.py) · [本次发布判定](../artifacts/m7/hardening/release-check.json)
 
 公共 C bootloader 大小为 13,996 B，从 Flash 地址 `0x0` 启动。两份生产镜像均以 `0xc000` 为主槽起点。[公共 bootloader 二进制](../artifacts/m7/common-bootloader.bin) · [bootloader 散列](../artifacts/m7/bootloader.json) · [C 生产镜像](../artifacts/m7/builds/c/bleprph/bleprph.img) · [Rust 生产镜像](../artifacts/m7/builds/rust/bleprph/bleprph.img) · [生产镜像散列](../artifacts/m7/rebuild.json)
 

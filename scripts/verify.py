@@ -15,7 +15,7 @@ os.environ["MYNEWT_KERNEL_STAGE"] = "core"
 from common import LOGS, REPORTS, ROOT
 
 steps = [["doctor.py"], ["run.py", "rust", "host-test"]]
-steps += [["check-stage.py", "core"]]
+steps += [["check-stage.py", "core"], ["check-rust-native.py"]]
 for variant in ("c", "rust"):
     steps += [["run.py", variant, name] for name in ("blinky", "smoke", "smoke-opt", "selftest", "smoke-native",
               "native-run", "sched", "sched-opt", "sched-trace", "sched-native", "sched-run", "core-check-native", "core-run", "core-check", "core-check-opt")]

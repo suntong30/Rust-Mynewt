@@ -1,0 +1,20 @@
+$ scripts/check-rust-native.py
+$ cd '/root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c' && newt -j 6 build memory-native
+Building target targets/memory-native
+Using overlay targets/memory-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf
+Target successfully built: targets/memory-native
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/c-memory-native.log
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/memory-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf
+Target successfully built: targets/memory-native
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-memory-native.log
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/rust-native-contracts.json 78f76908

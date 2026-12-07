@@ -19,6 +19,12 @@ M7 为 PCA10056 的 BLE 控制器配置增加了 RTC0 32,768 Hz 的 C 接口及�
 
 完整来源表保留每个 Newt C/汇编编译单元，包含经链接垃圾回收后没有分配字节的单元。链接器合成边界和绝对汇编常量另见完整 map。归属检查以当前 ELF 命令、实际归档成员、Cargo 原对象字节以及已分配输入节为依据。独立编译的适配对象与基线 `os.c` 具有相同的 GCC ABI 选项和公共包含路径。[残留源文件及对象](../artifacts/m6/residual-sources.json) · [提供方规则](../abi/ownership.json) · [ARM 专用固件 map](../artifacts/m6/builds/rust/core-check/core_test.elf.map)
 
+## 评审后的安全边界
+
+就绪队列排序、32 位 tick 差、内存池计数与块地址判定、包链追加的分块和提交次序均由固件与主机测试共用。三个模块声明 `forbid(unsafe_code)`。就绪队列使用私有的非空游标从 C 链表读取优先级。包链在新块初始化后发布链接，后续分配失败只计入已写前缀。读取外部指针、复制字节和修改链接的适配代码仍需满足原 C 契约。[排序](../rust/src/ordering.rs) · [池](../rust/src/pool.rs) · [包链](../rust/src/packet.rs)
+
+就绪队列插入与内存块摘链使用作用域内的中断屏蔽守卫。进入时保存原掩码，退出时恢复，外层调用者持有的临界区仍然有效。这两个作用域只执行本地记账和链表操作。任务切换、HAL 回调和扩展池回调沿用原有边界。C 提供的 TCB、固定栈、包和内存池的寿命以及 C 别名仍由调用方保证。[临界区](../rust/src/critical.rs) · [宿主 ABI 对照用例](../rust/native/contracts.rs) · [修复后 unsafe 索引](../artifacts/m7/hardening/unsafe-inventory.json)
+
 ## 逐模块 ABI 与 unsafe 边界
 
 | 模块 | 指针、同步与边界核对 |

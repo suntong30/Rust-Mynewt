@@ -1,0 +1,14 @@
+test_background_cannot_authorize_release (test_m7_release.ReleaseGateTests) ... ok
+test_complete_matching_capture (test_m7_release.ReleaseGateTests) ... ok
+test_corrupt_ledger_and_running_worker (test_m7_release.ReleaseGateTests) ... ok
+test_mismatched_board_peer_echo_or_soak (test_m7_release.ReleaseGateTests) ... ok
+test_missing_board_even_if_ledger_says_pass (test_m7_release.ReleaseGateTests) ... ok
+test_missing_steps_and_stale_source (test_m7_release.ReleaseGateTests) ... ok
+test_model_failure_unobserved_and_partial_run (test_m7_release.ReleaseGateTests) ... ok
+test_timing_image_board_and_peripheral_capture (test_m7_release.ReleaseGateTests) ... ok
+test_wrong_binary_or_raw_uart (test_m7_release.ReleaseGateTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.190s
+
+OK

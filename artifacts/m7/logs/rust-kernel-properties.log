@@ -1,0 +1,18 @@
+$ cd '/root/开源贡献/rust-mynewt' && cargo test --locked --offline --manifest-path rust/Cargo.toml --lib
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running unittests src/lib.rs (rust/target/debug/deps/rust_mynewt_kernel-63bd903665744908)
+
+running 8 tests
+test kernel_tests::signed_ticks_match_offsets_across_wrap_and_half_range ... ok
+test tests::marker_preserves_bits_across_rotation ... ok
+test tests::marker_uses_the_configured_tick_rate ... ok
+test kernel_tests::pool_exhaustion_reuse_and_low_water_match_live_blocks ... ok
+test kernel_tests::pool_membership_matches_only_exact_block_starts ... ok
+test kernel_tests::mbuf_append_handles_full_u16_length_and_zero_space ... ok
+test kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure ... ok
+test kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+exit=0

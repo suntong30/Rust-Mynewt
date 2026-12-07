@@ -345,48 +345,51 @@ pub unsafe extern "C" fn os_mbuf_off(
 }
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn os_mbuf_append(m: *mut os_mbuf, data: *const c_void, len: u16) -> c_int {
-    // SAFETY: The caller supplies len readable bytes, disjoint from the destinations.
-    // Commit each successful chunk, including a partial append when the pool is exhausted.
-    unsafe {
-        if m.is_null() {
-            return c::os_error_OS_EINVAL as i32;
-        }
-        let pool = load!(m, om_omp);
-        let mut tail = last(m);
-        let mut copied = 0u16;
-        let n = trailing(tail).min(len);
-        if n != 0 {
-            let used = load!(tail, om_len);
-            copy_nonoverlapping(
-                data.cast(),
-                load!(tail, om_data).add(used as usize),
-                n as usize,
-            );
-            store!(tail, om_len, used.wrapping_add(n));
-            copied = n;
-        }
-        while copied < len {
-            let new = os_mbuf_get(pool, 0);
-            if new.is_null() {
-                break;
+    if m.is_null() {
+        return c::os_error_OS_EINVAL as i32;
+    }
+    // SAFETY: The caller owns a live, acyclic chain for the duration of append.
+    let (pool, tail, room) = unsafe {
+        let tail = last(m);
+        (load!(m, om_omp), tail, trailing(tail))
+    };
+    let copied = crate::packet::append_chunks(
+        tail,
+        len,
+        room,
+        || {
+            // SAFETY: Allocate from the head's original pool. Only read its
+            // capacity on success. Fresh buffers have zero length.
+            let new = unsafe { os_mbuf_get(pool, 0) };
+            core::ptr::NonNull::new(new).map(|p| (p.as_ptr(), unsafe { (*pool).omp_databuf_len }))
+        },
+        |node, bytes| {
+            let count = bytes.end - bytes.start;
+            // SAFETY: The input is readable and disjoint for len bytes. The
+            // safe planner bounds both the range and the node's available space.
+            unsafe {
+                let used = load!(node, om_len);
+                copy_nonoverlapping(
+                    data.cast::<u8>().add(usize::from(bytes.start)),
+                    load!(node, om_data).add(usize::from(used)),
+                    usize::from(count),
+                );
+                store!(node, om_len, used.wrapping_add(count));
             }
-            let n = (*pool).omp_databuf_len.min(len - copied);
-            store!(new, om_len, n);
-            copy_nonoverlapping(
-                data.cast::<u8>().add(copied as usize),
-                load!(new, om_data),
-                n as usize,
-            );
-            store!(tail, om_next.sle_next, new);
-            tail = new;
-            copied += n;
-        }
+        },
+        |previous, new| {
+            // SAFETY: new is initialized, owned and unlinked until this store.
+            unsafe { store!(previous, om_next.sle_next, new) };
+        },
+    );
+    // SAFETY: Only the successfully appended prefix contributes to the head.
+    unsafe {
         grow_packet(m, copied);
-        if copied == len {
-            0
-        } else {
-            c::os_error_OS_ENOMEM as i32
-        }
+    }
+    if copied == len {
+        0
+    } else {
+        c::os_error_OS_ENOMEM as i32
     }
 }
 #[unsafe(no_mangle)]

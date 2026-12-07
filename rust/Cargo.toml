@@ -6,6 +6,9 @@ rust-version = "1.86"
 license = "Apache-2.0 AND BSD-3-Clause"
 publish = false
 
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(mynewt_stacktrace)'] }
+
 [features]
 default = ["core"]
 core = ["msys"]

@@ -123,58 +123,58 @@
         "flags": "ALLOC"
       },
       ".text": {
-        "bytes": 137628,
+        "bytes": 137616,
         "vma": 49696,
         "lma": 49696,
         "flags": "CONTENTS, ALLOC, LOAD, READONLY, CODE"
       },
       ".ARM": {
         "bytes": 24,
-        "vma": 187324,
-        "lma": 187324,
+        "vma": 187312,
+        "lma": 187312,
         "flags": "CONTENTS, ALLOC, LOAD, READONLY, DATA"
       },
       ".copy.table": {
         "bytes": 36,
-        "vma": 187348,
-        "lma": 187348,
+        "vma": 187336,
+        "lma": 187336,
         "flags": "CONTENTS, ALLOC, LOAD, DATA"
       },
       ".data": {
         "bytes": 1204,
         "vma": 536871424,
-        "lma": 187392,
+        "lma": 187380,
         "flags": "CONTENTS, ALLOC, LOAD, DATA"
       },
       ".zero.table": {
         "bytes": 8,
-        "vma": 187384,
-        "lma": 187384,
+        "vma": 187372,
+        "lma": 187372,
         "flags": "CONTENTS, ALLOC, LOAD, DATA"
       },
       ".bss": {
         "bytes": 26312,
         "vma": 536872632,
-        "lma": 188596,
+        "lma": 188584,
         "flags": "ALLOC"
       },
       ".noinit": {
         "bytes": 36,
         "vma": 536898944,
-        "lma": 188596,
+        "lma": 188584,
         "flags": "ALLOC"
       },
       ".heap": {
         "bytes": 4,
         "vma": 536898980,
-        "lma": 188596,
+        "lma": 188584,
         "flags": "ALLOC"
       }
     },
-    "raw_flash_bytes": 139412,
-    "slot_before_tlv": 139444,
-    "flash_section_bytes": 139444,
-    "packaged_flash_bytes": 139484,
+    "raw_flash_bytes": 139400,
+    "slot_before_tlv": 139432,
+    "flash_section_bytes": 139432,
+    "packaged_flash_bytes": 139472,
     "data_bytes": 1204,
     "bss_bytes": 26312,
     "static_data_bss_bytes": 27516,
@@ -196,8 +196,8 @@
       "pool_evt_lo_buf": 1152,
       "modlog_mapping_buf": 192
     },
-    "raw_sha256": "3640f7d1e49819dd486eac5d49e88af2e5c90162d0c75eaca9085aba8f8397ed",
-    "img_sha256": "03d82d8e52129ee7e2ceb2b59d92c71ef807fc2cd017bd690ccbab1aec7b8277",
+    "raw_sha256": "2112e3e51c36f95a9504c5b9f85d858afa2f36fcba679989de395c576163b637",
+    "img_sha256": "33a6fc54a2abf21ab523933e9f6f0e45cfccc63b57f6f60a55d88b5bca818638",
     "task_stacks": {
       "idle": 256,
       "main": 3072,

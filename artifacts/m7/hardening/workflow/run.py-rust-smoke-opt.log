@@ -1,0 +1,10 @@
+$ scripts/run.py rust smoke-opt
+Executing integration/marker/./build.py
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/smoke-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/review-fix/tree/.work/m6/rust/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-smoke-opt.log

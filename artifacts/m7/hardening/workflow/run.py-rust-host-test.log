@@ -1,0 +1,10 @@
+$ scripts/run.py rust host-test
+test kernel_tests::mbuf_append_commits_exact_prefix_at_every_allocation_failure ... ok
+test kernel_tests::mbuf_append_handles_full_u16_length_and_zero_space ... ok
+test kernel_tests::ready_queue_matches_stable_order_across_remove_and_reinsert ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+exit=0
+/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-host-test.log

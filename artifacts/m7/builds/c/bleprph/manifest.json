@@ -1,6 +1,6 @@
 {
   "name": "targets/bleprph",
-  "build_time": "2026-12-07T23:01:27+08:00",
+  "build_time": "2026-12-08T01:03:12+08:00",
   "build_version": "1.0.0.0",
   "id": "b050736c7254eb0ccb1330697d41f1b9cbbe88d420940392fac959417e57a36d",
   "image": "/root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.img",

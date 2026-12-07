@@ -220,8 +220,7 @@ pub unsafe extern "C" fn os_memblock_from(mp: *const os_mempool, block: *const c
         let step = stride(mp);
         let start = (*mp).mp_membuf_addr;
         let addr = block.addr();
-        let end = start.wrapping_add(step.wrapping_mul((*mp).mp_num_blocks.into()) as usize);
-        (addr >= start && addr < end && (addr - start) % step as usize == 0).into()
+        crate::pool::contains_block(start, addr, step, (*mp).mp_num_blocks).into()
     }
 }
 #[unsafe(no_mangle)]
@@ -249,14 +248,17 @@ pub unsafe extern "C" fn os_memblock_get(mp: *mut os_mempool) -> *mut c_void {
         c::SEGGER_SYSVIEW_RecordU32(c::RUST_MYNEWT_TRACE_BLOCK_GET as _, mp as u32);
         let mut p = null_mut::<os_memblock>();
         if !mp.is_null() {
-            let sr = c::os_arch_save_sr();
-            if (*mp).mp_num_free != 0 {
-                p = (*mp).__bindgen_anon_1.slh_first;
-                (*mp).__bindgen_anon_1.slh_first = p.cast::<*mut os_memblock>().read_unaligned();
-                (*mp).mp_num_free -= 1;
-                (*mp).mp_min_free = (*mp).mp_min_free.min((*mp).mp_num_free);
-            }
-            c::os_arch_restore_sr(sr);
+            crate::critical::with_masked(|| {
+                if let Some((left, low)) =
+                    crate::pool::after_get((*mp).mp_num_free, (*mp).mp_min_free)
+                {
+                    p = (*mp).__bindgen_anon_1.slh_first;
+                    (*mp).__bindgen_anon_1.slh_first =
+                        p.cast::<*mut os_memblock>().read_unaligned();
+                    (*mp).mp_num_free = left;
+                    (*mp).mp_min_free = low;
+                }
+            });
             if !p.is_null() {
                 poison(mp, p.cast(), true);
                 guard(mp, p.cast(), true);

@@ -65,7 +65,7 @@ Disassembly of section .text:
 
 0000c30e <SysTick_Handler>:
     c30e:	b510      	push	{r4, lr}
-    c310:	f005 fb8b 	bl	11a2a <timer_handler>
+    c310:	f005 fb87 	bl	11a22 <timer_handler>
     c314:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
     c318:	4770      	bx	lr
 
@@ -100,7 +100,7 @@ Disassembly of section .text:
     fa16:	f023 0207 	bic.w	r2, r3, #7
     fa1a:	4695      	mov	sp, r2
     fa1c:	b40a      	push	{r1, r3}
-    fa1e:	f002 f880 	bl	11b22 <_ZN18rust_mynewt_kernel9cortex_m413start_checked17h21593a1f75285dcaE>
+    fa1e:	f002 f87c 	bl	11b1a <_ZN18rust_mynewt_kernel9cortex_m413start_checked17h21593a1f75285dcaE>
     fa22:	bc0a      	pop	{r1, r3}
     fa24:	469d      	mov	sp, r3
     fa26:	2800      	cmp	r0, #0
@@ -125,7 +125,7 @@ Disassembly of section .text:
     c324:	f3ef 8309 	mrsne	r3, PSP
     c328:	e92d 4ff8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
     c32c:	4668      	mov	r0, sp
-    c32e:	f005 fc2d 	bl	11b8c <os_default_irq>
+    c32e:	f005 fc29 	bl	11b84 <os_default_irq>
     c332:	e8bd 4ff8 	ldmia.w	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
     c336:	4770      	bx	lr
 
@@ -135,11 +135,11 @@ Disassembly of section .text:
 
 Disassembly of section .text:
 
-00011a0c <os_arch_save_sr>:
-   11a0c:	f3ef 8010 	mrs	r0, PRIMASK
-   11a10:	b672      	cpsid	i
-   11a12:	f000 0001 	and.w	r0, r0, #1
-   11a16:	4770      	bx	lr
+00011a04 <os_arch_save_sr>:
+   11a04:	f3ef 8010 	mrs	r0, PRIMASK
+   11a08:	b672      	cpsid	i
+   11a0a:	f000 0001 	and.w	r0, r0, #1
+   11a0e:	4770      	bx	lr
 
 
 /root/开源贡献/rust-mynewt/.work/m7/bench/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
@@ -147,8 +147,8 @@ Disassembly of section .text:
 
 Disassembly of section .text:
 
-00011a18 <os_arch_restore_sr>:
-   11a18:	b100      	cbz	r0, 11a1c <os_arch_restore_sr+0x4>
-   11a1a:	4770      	bx	lr
-   11a1c:	b662      	cpsie	i
-   11a1e:	4770      	bx	lr
+00011a10 <os_arch_restore_sr>:
+   11a10:	b100      	cbz	r0, 11a14 <os_arch_restore_sr+0x4>
+   11a12:	4770      	bx	lr
+   11a14:	b662      	cpsie	i
+   11a16:	4770      	bx	lr

@@ -1,11 +1,11 @@
 $ cd '/root/开源贡献/rust-mynewt/.work/m7/c' && newt -j 6 test @apache-mynewt-nimble/nimble/host/test
 Using overlay targets/unittest/local.overlay.yml
 Testing package @apache-mynewt-nimble/nimble/host/test
-2026/12/07 23:02:02.374 [WARNING] Ignoring override of undefined settings:
+2026/12/08 01:03:50.541 [WARNING] Ignoring override of undefined settings:
     BLE_SM
 Setting history (newest -> oldest):
     BLE_SM: [@apache-mynewt-nimble/nimble/host/test:1]
-2026/12/07 23:02:02.374 [WARNING] Use of experimental setting BLE_SM_CSIS_SIRK in @apache-mynewt-nimble/nimble/host/test
+2026/12/08 01:03:50.541 [WARNING] Use of experimental setting BLE_SM_CSIS_SIRK in @apache-mynewt-nimble/nimble/host/test
 Archiving @apache-mynewt-core_hw_mcu_native.list
 Archiving @apache-mynewt-core_sys_config.list
 Archiving @apache-mynewt-core_sys_log_full.list

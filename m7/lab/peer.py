@@ -6,6 +6,7 @@ import asyncio
 import hashlib
 import json
 from pathlib import Path
+import socket
 import struct
 import time
 from datetime import datetime, timezone
@@ -15,6 +16,7 @@ def args():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--board-id",required=True,help="DK serial read from its debug probe")
     p.add_argument("--adapter",required=True,help="BlueZ controller, e.g. hci0")
+    p.add_argument("--peer-id", help="physical BLE controller ID; defaults to Linux host/adapter")
     p.add_argument("--address",required=True,help="peripheral address for this image")
     p.add_argument("--variant",choices=["c","rust"],required=True)
     p.add_argument("--image",type=Path,required=True)
@@ -66,7 +68,7 @@ async def exercise(options, record):
             await client.write_gatt_char(static,last,response=True)
             if bytes(await client.read_gatt_char(static))!=last:
                 raise ValueError("Encrypted write/readback mismatch")
-            record("gatt_read_write",version=version.hex(),encrypted_read=number.hex(),written=last.hex())
+            record("gatt_read_write",cycle=cycle,version=version.hex(),encrypted_read=number.hex(),written=last.hex())
             # The OS-management echo uses the same characteristic for Write
             # Without Response and notifications. Each response must echo our seq and payload.
             messages = asyncio.Queue()
@@ -82,11 +84,13 @@ async def exercise(options, record):
                 fields = struct.unpack(">BBHHBB",response[:8])
                 if fields != (3,0,len(response)-8,0,seq,0) or cbor2.loads(response[8:]).get("r")!=token:
                     raise ValueError("SMP echo notification mismatch: "+response.hex())
-                record("notification", cycle=cycle, seq=seq, data=response.hex())
-                if cycle==0 or time.monotonic()-start>=options.seconds:
+                elapsed = time.monotonic() - start
+                record("notification", cycle=cycle, seq=seq, data=response.hex(), elapsed=elapsed)
+                if cycle==0 or elapsed>=options.seconds:
                     break
                 seq = (seq+1)%256
                 await asyncio.sleep(1)
+            record("soak", cycle=cycle, elapsed=time.monotonic()-start)
             await client.stop_notify(smp)
         await asyncio.wait_for(disconnected.wait(),10)
         record("disconnected",cycle=cycle)
@@ -101,6 +105,7 @@ if __name__=="__main__":
         def record(event, **fields):
             print(json.dumps(dict(utc=datetime.now(timezone.utc).isoformat(),event=event,**fields)),file=f,flush=True)
         record("start",board=opt.board_id,adapter=opt.adapter,address=opt.address,variant=opt.variant,
+               peer=opt.peer_id or (socket.gethostname()+"/"+opt.adapter),
                image_sha256=hashlib.sha256(opt.image.read_bytes()).hexdigest(),seconds=opt.seconds)
         try:
             asyncio.run(exercise(opt,record))

@@ -1,20 +1,20 @@
-$ cd '/root/开源贡献/rust-mynewt/.work/m7/fresh-kh5wszg7/rust' && newt -j 6 --overlay newlib.overlay.yml create-image bleprph 1.0.0
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/fresh-ijlujs8n/rust' && newt -j 6 --overlay newlib.overlay.yml create-image bleprph 1.0.0
 Using overlay targets/bleprph/local.overlay.yml
 Using overlay newlib.overlay.yml
 Compiling bin/targets/bleprph/generated/src/bleprph-logcfg.c
 Compiling bin/targets/bleprph/generated/src/bleprph-sysdown-app.c
-Compiling repos/apache-mynewt-nimble/apps/bleprph/src/misc.c
-Compiling repos/apache-mynewt-nimble/apps/bleprph/src/phy.c
 Compiling repos/apache-mynewt-nimble/apps/bleprph/src/gatt_svr.c
 Compiling repos/apache-mynewt-nimble/apps/bleprph/src/main.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/phy.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/misc.c
 Compiling bin/targets/bleprph/generated/src/bleprph-sysflash.c
 Compiling bin/targets/bleprph/generated/src/bleprph-sysinit-app.c
 Compiling repos/mcuboot/boot/bootutil/src/bootutil_public.c
 Compiling repos/apache-mynewt-core/boot/split/src/split.c
 Compiling repos/mcuboot/boot/mynewt/flash_map_backend/src/flash_map_extended.c
 Compiling repos/apache-mynewt-core/boot/startup/src/interrupts.c
-Assembling repos/apache-mynewt-core/boot/startup/src/arch/cortex_m4/cortex_m4_startup.s
 Compiling repos/mbedtls/library/aes.c
+Assembling repos/apache-mynewt-core/boot/startup/src/arch/cortex_m4/cortex_m4_startup.s
 Compiling repos/mbedtls/library/aesce.c
 Compiling repos/mbedtls/library/aesni.c
 Compiling repos/mbedtls/library/aria.c
@@ -29,8 +29,8 @@ Compiling repos/mbedtls/library/block_cipher.c
 Compiling repos/mbedtls/library/camellia.c
 Compiling repos/mbedtls/library/ccm.c
 Compiling repos/mbedtls/library/chacha20.c
-Compiling repos/mbedtls/library/cipher.c
 Compiling repos/mbedtls/library/chachapoly.c
+Compiling repos/mbedtls/library/cipher.c
 Compiling repos/mbedtls/library/cipher_wrap.c
 Compiling repos/mbedtls/library/cmac.c
 Compiling repos/mbedtls/library/constant_time.c
@@ -49,8 +49,8 @@ Compiling repos/mbedtls/library/entropy_poll.c
 Compiling repos/mbedtls/library/error.c
 Compiling repos/mbedtls/library/gcm.c
 Compiling repos/mbedtls/library/hkdf.c
-Compiling repos/mbedtls/library/lmots.c
 Compiling repos/mbedtls/library/hmac_drbg.c
+Compiling repos/mbedtls/library/lmots.c
 Compiling repos/mbedtls/library/lms.c
 Compiling repos/mbedtls/library/md.c
 Compiling repos/mbedtls/library/md5.c
@@ -84,19 +84,19 @@ Compiling repos/mbedtls/library/psa_crypto_hash.c
 Compiling repos/mbedtls/library/psa_crypto_mac.c
 Compiling repos/mbedtls/library/psa_crypto_pake.c
 Compiling repos/mbedtls/library/psa_crypto_random.c
-Compiling repos/mbedtls/library/psa_crypto_se.c
 Compiling repos/mbedtls/library/psa_crypto_rsa.c
+Compiling repos/mbedtls/library/psa_crypto_se.c
 Compiling repos/mbedtls/library/psa_crypto_slot_management.c
 Compiling repos/mbedtls/library/psa_crypto_storage.c
 Compiling repos/mbedtls/library/psa_its_file.c
 Compiling repos/mbedtls/library/psa_util.c
 Compiling repos/mbedtls/library/ripemd160.c
+Compiling repos/mbedtls/library/rsa_alt_helpers.c
 Compiling repos/mbedtls/library/rsa.c
 Compiling repos/mbedtls/library/sha1.c
-Compiling repos/mbedtls/library/rsa_alt_helpers.c
 Compiling repos/mbedtls/library/sha256.c
-Compiling repos/mbedtls/library/sha3.c
 Compiling repos/mbedtls/library/sha512.c
+Compiling repos/mbedtls/library/sha3.c
 Compiling repos/mbedtls/library/ssl_cache.c
 Compiling repos/mbedtls/library/ssl_ciphersuites.c
 Compiling repos/mbedtls/library/ssl_client.c
@@ -112,9 +112,9 @@ Compiling repos/mbedtls/library/ssl_tls13_generic.c
 Compiling repos/mbedtls/library/ssl_tls13_keys.c
 Compiling repos/mbedtls/library/ssl_tls13_server.c
 Compiling repos/mbedtls/library/threading.c
+Compiling repos/mbedtls/library/version.c
 Compiling repos/mbedtls/library/timing.c
 Compiling repos/mbedtls/library/version_features.c
-Compiling repos/mbedtls/library/version.c
 Compiling repos/mbedtls/library/x509.c
 Compiling repos/mbedtls/library/x509_create.c
 Compiling repos/mbedtls/library/x509_crl.c
@@ -127,8 +127,8 @@ Compiling repos/apache-mynewt-core/crypto/mbedtls/src/gcm_mynewt.c
 Compiling repos/apache-mynewt-core/encoding/base64/src/base64.c
 Compiling repos/apache-mynewt-core/encoding/base64/src/hex.c
 Compiling repos/apache-mynewt-core/encoding/cborattr/src/cborattr.c
-Compiling repos/tinycbor/src/cborencoder_close_container_checked.c
 Compiling repos/tinycbor/src/cborencoder.c
+Compiling repos/tinycbor/src/cborencoder_close_container_checked.c
 Compiling repos/tinycbor/src/cborerrorstrings.c
 Compiling repos/tinycbor/src/cborparser.c
 Compiling repos/tinycbor/src/cborparser_dup_string.c
@@ -147,19 +147,19 @@ Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_elem_info.c
 Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_getnext.c
 Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_rotate.c
 Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_walk.c
-Compiling repos/apache-mynewt-core/hw/cmsis-core/src/arm_mpu.c
 Compiling repos/apache-mynewt-core/hw/bsp/nordic_pca10056/src/hal_bsp.c
+Compiling repos/apache-mynewt-core/hw/cmsis-core/src/arm_mpu.c
 Compiling repos/apache-mynewt-core/hw/cmsis-core/src/cmsis_nvic.c
-Compiling repos/apache-mynewt-core/hw/hal/src/hal_common.c
 Compiling repos/apache-mynewt-core/hw/drivers/uart/src/uart.c
 Compiling repos/apache-mynewt-core/hw/drivers/uart/uart_hal/src/uart_hal.c
+Compiling repos/apache-mynewt-core/hw/hal/src/hal_common.c
 Compiling repos/apache-mynewt-core/hw/hal/src/hal_flash.c
-Compiling repos/apache-mynewt-core/hw/hal/src/sbrk_sim.c
 Compiling repos/apache-mynewt-core/hw/hal/src/sbrk.c
+Compiling repos/apache-mynewt-core/hw/hal/src/sbrk_sim.c
 Compiling repos/nordic-nrfx/helpers/nrfx_flag32_allocator.c
 Compiling repos/nordic-nrfx/drivers/src/nrfx_nvmc.c
-Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_i2c.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_nvreg.c
+Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_i2c.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_os_tick.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_reset_cause.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/hal_spi.c
@@ -175,15 +175,15 @@ Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/src/system_nrf52.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf_common/src/hal_flash.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf_common/src/hal_gpio.c
 Compiling repos/apache-mynewt-core/hw/mcu/nordic/nrf_common/src/hal_qspi.c
-Compiling integration/marker/src/core_platform.c
 Compiling integration/marker/src/sched_platform.c
+Compiling integration/marker/src/core_platform.c
 Assembling repos/apache-mynewt-core/kernel/os/src/arch/cortex_m4/m4/HAL_CM4.s
 Assembling repos/apache-mynewt-core/kernel/os/src/arch/cortex_m4/m4/SVC_Table.s
-Compiling repos/apache-mynewt-core/libc/baselibc/src/atol.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/atoi.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/asprintf.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/atoll.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/atol.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/bsearch.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/atoll.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/bzero.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/calloc.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/fgets.c
@@ -196,8 +196,8 @@ Compiling repos/apache-mynewt-core/libc/baselibc/src/memchr.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memcmp.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memcpy.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memfile.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/memmem.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memmove.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/memmem.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memrchr.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memset.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/memswap.c
@@ -209,14 +209,14 @@ Compiling repos/apache-mynewt-core/libc/baselibc/src/realloc.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/sprintf.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/srand48.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/sscanf.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/start.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strcasecmp.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/start.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strcat.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strchr.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strcmp.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strcpy.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/strcspn.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strdup.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/strcspn.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strlcat.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strlcpy.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strlen.c
@@ -236,20 +236,20 @@ Compiling repos/apache-mynewt-core/libc/baselibc/src/strstr.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtok.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtoimax.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtok_r.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/strtol.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtoll.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtoul.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/tinyprintf.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/strtol.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtoumax.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/strtoull.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/tinyprintf.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/vasprintf.c
-Compiling repos/apache-mynewt-core/libc/baselibc/src/vprintf.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/vsprintf.c
+Compiling repos/apache-mynewt-core/libc/baselibc/src/vprintf.c
 Compiling repos/apache-mynewt-core/libc/baselibc/src/vsscanf.c
 Compiling repos/apache-mynewt-core/mgmt/image_header/src/image_header.c
+Compiling repos/apache-mynewt-core/mgmt/imgmgr/src/imgmgr_cli.c
 Compiling repos/apache-mynewt-core/mgmt/imgmgr/src/imgmgr.c
 Compiling repos/apache-mynewt-core/mgmt/imgmgr/src/imgmgr_coredump.c
-Compiling repos/apache-mynewt-core/mgmt/imgmgr/src/imgmgr_cli.c
 Compiling repos/apache-mynewt-core/mgmt/imgmgr/src/imgmgr_util.c
 Compiling repos/apache-mynewt-core/mgmt/mcumgr/cmd/img_mgmt/src/img_mgmt.c
 Compiling repos/apache-mynewt-core/mgmt/mcumgr/cmd/img_mgmt/src/img_mgmt_flash.c
@@ -264,9 +264,9 @@ Compiling repos/apache-mynewt-core/mgmt/mcumgr/smp/src/smp.c
 Compiling repos/apache-mynewt-core/mgmt/mcumgr/util/src/mcumgr_util.c
 Compiling repos/apache-mynewt-core/mgmt/smp/src/smp.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll.c
-Compiling repos/apache-mynewt-core/mgmt/smp/transport/ble/src/smp_ble.c
-Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_adv.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_conn.c
+Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_adv.c
+Compiling repos/apache-mynewt-core/mgmt/smp/transport/ble/src/smp_ble.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_conn_hci.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_crypto.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_cs.c
@@ -281,8 +281,8 @@ Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_iso.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_iso_big.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_iso_big_sync.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_isoal.c
-Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_rand.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_pdu.c
+Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_rand.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_resolv.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_rfmgmt.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_scan.c
@@ -293,11 +293,11 @@ Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_trace.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_utils.c
 Compiling repos/apache-mynewt-nimble/nimble/controller/src/ble_ll_whitelist.c
 Compiling repos/apache-mynewt-nimble/nimble/drivers/nrf5x/src/ble_hw.c
-Compiling repos/apache-mynewt-nimble/nimble/drivers/nrf5x/src/nrf52/phy.c
 Compiling repos/apache-mynewt-nimble/nimble/drivers/nrf5x/src/ble_phy.c
+Compiling repos/apache-mynewt-nimble/nimble/drivers/nrf5x/src/nrf52/phy.c
 Compiling repos/apache-mynewt-nimble/nimble/drivers/nrf5x/src/ble_phy_trace.c
-Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_att_clt.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_att.c
+Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_att_clt.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_att_cmd.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_att_svr.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_cs.c
@@ -326,8 +326,8 @@ Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_mqueue.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_periodic_sync.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_pvcy.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_shutdown.c
-Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_startup.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_stop.c
+Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_hs_startup.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_ibeacon.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_iso.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_l2cap.c
@@ -342,22 +342,22 @@ Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_sm_sc.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_store.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_store_util.c
 Compiling repos/apache-mynewt-nimble/nimble/host/src/ble_uuid.c
-Compiling repos/apache-mynewt-nimble/nimble/host/services/ans/src/ble_svc_ans.c
 Compiling repos/apache-mynewt-nimble/nimble/host/services/dis/src/ble_svc_dis.c
-Compiling repos/apache-mynewt-nimble/nimble/host/services/gap/src/ble_svc_gap.c
+Compiling repos/apache-mynewt-nimble/nimble/host/services/ans/src/ble_svc_ans.c
 Compiling repos/apache-mynewt-nimble/nimble/host/services/gatt/src/ble_svc_gatt.c
+Compiling repos/apache-mynewt-nimble/nimble/host/services/gap/src/ble_svc_gap.c
 Compiling repos/apache-mynewt-nimble/nimble/host/store/config/src/ble_store_config.c
 Compiling repos/apache-mynewt-nimble/nimble/host/store/config/src/ble_store_config_conf.c
-Compiling repos/apache-mynewt-nimble/nimble/host/util/src/addr.c
 Compiling repos/apache-mynewt-nimble/nimble/transport/src/monitor.c
+Compiling repos/apache-mynewt-nimble/nimble/host/util/src/addr.c
 Compiling repos/apache-mynewt-nimble/nimble/transport/src/rx_task.c
 Compiling repos/apache-mynewt-nimble/nimble/transport/src/transport.c
 Compiling repos/apache-mynewt-core/sys/config/src/config.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_cli.c
-Compiling repos/apache-mynewt-core/sys/config/src/config_fcb2.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_fcb.c
-Compiling repos/apache-mynewt-core/sys/config/src/config_init.c
+Compiling repos/apache-mynewt-core/sys/config/src/config_fcb2.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_file.c
+Compiling repos/apache-mynewt-core/sys/config/src/config_init.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_line.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_mgmt.c
 Compiling repos/apache-mynewt-core/sys/config/src/config_store.c
@@ -373,21 +373,21 @@ Compiling repos/apache-mynewt-core/sys/id/src/id.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_cbmem.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_console.c
-Compiling repos/apache-mynewt-core/sys/log/full/src/log_fcb2.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_fcb.c
+Compiling repos/apache-mynewt-core/sys/log/full/src/log_fcb2.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_fcb_bmark.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_level.c
 Compiling repos/apache-mynewt-core/sys/log/full/src/log_shell.c
 Compiling repos/apache-mynewt-core/sys/log/modlog/src/modlog.c
 Compiling repos/apache-mynewt-core/sys/mfg/src/mfg.c
 Compiling repos/apache-mynewt-core/sys/reboot/src/log_reboot.c
-Compiling repos/apache-mynewt-core/sys/stats/full/src/stats.c
 Compiling repos/apache-mynewt-core/sys/sysdown/src/sysdown.c
+Compiling repos/apache-mynewt-core/sys/stats/full/src/stats.c
 Compiling repos/apache-mynewt-core/sys/sysinit/src/sysinit.c
 Compiling repos/apache-mynewt-core/time/datetime/src/datetime.c
 Compiling repos/apache-mynewt-core/util/cbmem/src/cbmem.c
-Compiling repos/apache-mynewt-core/util/crc/src/crc16.c
 Compiling repos/apache-mynewt-core/util/crc/src/adler32.c
+Compiling repos/apache-mynewt-core/util/crc/src/crc16.c
 Compiling repos/apache-mynewt-core/util/crc/src/crc32.c
 Compiling repos/apache-mynewt-core/util/crc/src/crc8.c
 Compiling repos/apache-mynewt-core/util/mem/src/mem.c
@@ -457,10 +457,10 @@ Archiving @apache-mynewt-core_util_rwlock.a
 Archiving @apache-mynewt-core_util_scfg.a
 Executing integration/marker/./build.py
    Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.47s
-Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m7/fresh-kh5wszg7/rust/bin/targets/bleprph/rust-abi
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.53s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m7/fresh-ijlujs8n/rust/bin/targets/bleprph/rust-abi
 Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
-Linking /root/开源贡献/rust-mynewt/.work/m7/fresh-kh5wszg7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf
-App image successfully generated: /root/开源贡献/rust-mynewt/.work/m7/fresh-kh5wszg7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.img
+Linking /root/开源贡献/rust-mynewt/.work/m7/fresh-ijlujs8n/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf
+App image successfully generated: /root/开源贡献/rust-mynewt/.work/m7/fresh-ijlujs8n/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.img
 
 exit=0

@@ -14,11 +14,16 @@ macro_rules! signature {
 mod sched;
 #[cfg(not(test))]
 mod tailq;
+mod ordering;
+pub(crate) use ordering::tick_delta;
+#[cfg(feature = "mempool")]
+mod pool;
+#[cfg(feature = "mbuf")]
+mod packet;
 #[cfg(not(test))]
-// C's OS_TIME_TICK_* compares the signed, wrapping difference.
-pub(crate) fn tick_delta(a: ffi::os_time_t, b: ffi::os_time_t) -> ffi::os_stime_t {
-    a.wrapping_sub(b) as ffi::os_stime_t
-}
+mod critical;
+#[cfg(test)]
+mod kernel_tests;
 
 #[cfg(all(not(test), feature = "mbuf"))]
 mod mbuf;

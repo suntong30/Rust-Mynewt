@@ -1,0 +1,3 @@
+$ scripts/emulate.py rust core-check --fault assert
+core-check 0 1 24 1 3124 1234 256 1
+PASS Renode rust/core-check: ['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x100', '0x1'] (/root/开源贡献/rust-mynewt/.work/review-fix/tree/artifacts/m6/logs/rust-core-check-assert-renode.log)

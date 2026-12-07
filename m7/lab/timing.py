@@ -41,7 +41,14 @@ if __name__=="__main__":
     p.add_argument("--workload",required=True,help="advertising/peer setup used in both captures")
     p.add_argument("c_uart",type=Path)
     p.add_argument("rust_uart",type=Path)
+    p.add_argument("--c-image", type=Path, help="actual C measurement image used on this DK")
+    p.add_argument("--rust-image", type=Path, help="actual Rust measurement image used on this DK")
     o=p.parse_args()
+    if bool(o.c_image) != bool(o.rust_image):
+        p.error("provide both measurement images together")
     c,r=load(o.c_uart),load(o.rust_uart)
+    if o.c_image:
+        for result, image in ((c, o.c_image), (r, o.rust_image)):
+            result["image_sha256"] = hashlib.sha256(image.read_bytes()).hexdigest()
     print(json.dumps(dict(board_id=o.board_id,workload=o.workload,c=c,rust=r,
         delta_cycles={k:{s:r["cycles"][k][s]-v for s,v in d.items() if s!="n"} for k,d in c["cycles"].items()}),indent=2))

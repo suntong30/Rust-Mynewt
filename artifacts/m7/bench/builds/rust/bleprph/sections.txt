@@ -11,23 +11,23 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   ALLOC
   3 .rtt          00000000  20000200  20000200  000306b4  2**0
                   CONTENTS
-  4 .text         00021ddc  0000c220  0000c220  0000c220  2**3
+  4 .text         00021dd0  0000c220  0000c220  0000c220  2**3
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  5 .ARM          00000018  0002dffc  0002dffc  0002dffc  2**2
+  5 .ARM          00000018  0002dff0  0002dff0  0002dff0  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  6 .copy.table   00000024  0002e014  0002e014  0002e014  2**0
+  6 .copy.table   00000024  0002e008  0002e008  0002e008  2**0
                   CONTENTS, ALLOC, LOAD, DATA
   7 .text_ram     00000000  20000200  20000200  000306b4  2**0
                   CONTENTS
-  8 .data         000004b4  20000200  0002e040  00030200  2**2
+  8 .data         000004b4  20000200  0002e034  00030200  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  9 .zero.table   00000008  0002e038  0002e038  0002e038  2**0
+  9 .zero.table   00000008  0002e02c  0002e02c  0002e02c  2**0
                   CONTENTS, ALLOC, LOAD, DATA
- 10 .bss          0000afc0  200006b8  0002e4f4  000306b8  2**3
+ 10 .bss          0000afc0  200006b8  0002e4e8  000306b8  2**3
                   ALLOC
- 11 .noinit       00000024  2000b678  0002e4f4  0003b678  2**2
+ 11 .noinit       00000024  2000b678  0002e4e8  0003b678  2**2
                   ALLOC
- 12 .heap         00000004  2000b69c  0002e4f4  0003b69c  2**0
+ 12 .heap         00000004  2000b69c  0002e4e8  0003b69c  2**0
                   ALLOC
  13 .ARM.attributes 0000002e  00000000  00000000  000306b4  2**0
                   CONTENTS, READONLY
@@ -35,21 +35,21 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, READONLY
  15 .svc_table    00000004  00000000  00000000  000307b5  2**0
                   CONTENTS, READONLY
- 16 .debug_line   00087a1c  00000000  00000000  000307b9  2**0
+ 16 .debug_line   00087a6a  00000000  00000000  000307b9  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 17 .debug_info   0018242c  00000000  00000000  000b81d5  2**0
+ 17 .debug_info   00182e19  00000000  00000000  000b8223  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_abbrev 00027d6b  00000000  00000000  0023a601  2**0
+ 18 .debug_abbrev 00027d80  00000000  00000000  0023b03c  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .debug_aranges 00006120  00000000  00000000  00262370  2**3
+ 19 .debug_aranges 00006120  00000000  00000000  00262dc0  2**3
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 20 .debug_str    0005c262  00000000  00000000  00268490  2**0
+ 20 .debug_str    0005cf70  00000000  00000000  00268ee0  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 21 .debug_ranges 00026180  00000000  00000000  002c46f2  2**0
+ 21 .debug_ranges 00026320  00000000  00000000  002c5e50  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 22 .debug_frame  00011e34  00000000  00000000  002ea874  2**2
+ 22 .debug_frame  00011e38  00000000  00000000  002ec170  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 23 .debug_loc    0006372d  00000000  00000000  002fc6a8  2**0
+ 23 .debug_loc    000638e2  00000000  00000000  002fdfa8  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 
@@ -59,11 +59,11 @@ There are 7 program headers, starting at offset 52
 
 Program Headers:
   Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
-  LOAD           0x000000 0x00000000 0x00000000 0x2e040 0x2e040 RWE 0x10000
-  LOAD           0x030200 0x20000200 0x0002e040 0x004b4 0x004b4 RW  0x10000
-  LOAD           0x0006b8 0x200006b8 0x0002e4f4 0x00000 0x0afc0 RW  0x10000
-  LOAD           0x00b678 0x2000b678 0x0002e4f4 0x00000 0x00024 RW  0x10000
-  LOAD           0x00b69c 0x2000b69c 0x0002e4f4 0x00000 0x00004 RW  0x10000
+  LOAD           0x000000 0x00000000 0x00000000 0x2e034 0x2e034 RWE 0x10000
+  LOAD           0x030200 0x20000200 0x0002e034 0x004b4 0x004b4 RW  0x10000
+  LOAD           0x0006b8 0x200006b8 0x0002e4e8 0x00000 0x0afc0 RW  0x10000
+  LOAD           0x00b678 0x2000b678 0x0002e4e8 0x00000 0x00024 RW  0x10000
+  LOAD           0x00b69c 0x2000b69c 0x0002e4e8 0x00000 0x00004 RW  0x10000
   LOAD           0x000000 0x20000000 0x20000000 0x00000 0x00200 RW  0x10000
   GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RWE 0x10
 
