@@ -1,0 +1,44 @@
+000000 [ts=0us, mod=4 level=1 ]GAP procedure initiated: discovery; 
+000000 [ts=0us, mod=4 level=1 ]own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=1 
+000000 [ts=0us, mod=4 level=1 ]duration=forever
+000000 [ts=0us, mod=4 level=1 ]
+000002 [ts=15624us, mod=4 level=1 ]GAP procedure initiated: connect; 
+000002 [ts=15624us, mod=4 level=1 ]peer_addr_type=1 peer_addr=
+000002 [ts=15624us, mod=4 level=1 ]d6:3e:78:b8:79:b9
+000002 [ts=15624us, mod=4 level=1 ] scan_itvl=16 scan_window=16 itvl_min=24 itvl_max=40 latency=0 supervision_timeout=256 min_ce_len=0 max_ce_len=0 own_addr_type=
+000002 [ts=15624us, mod=4 level=1 ]
+000010 [ts=78120us, mod=0 level=1 ]Connection established 
+000010 [ts=78120us, mod=0 level=1 ]
+000010 [ts=78120us, mod=4 level=1 ]GATT procedure initiated: discover all services
+000337 [ts=2632772us, mod=0 level=3 ]Error: Service discovery failed; status=7 conn_handle=1
+000337 [ts=2632772us, mod=4 level=1 ]GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19
+000337 [ts=2632772us, mod=0 level=1 ]disconnect; reason=520 
+000337 [ts=2632772us, mod=0 level=1 ]
+000337 [ts=2632772us, mod=4 level=1 ]GAP procedure initiated: discovery; 
+000337 [ts=2632772us, mod=4 level=1 ]own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=1 
+000337 [ts=2632772us, mod=4 level=1 ]duration=forever
+000337 [ts=2632772us, mod=4 level=1 ]
+000343 [ts=2679644us, mod=4 level=1 ]GAP procedure initiated: connect; 
+000343 [ts=2679644us, mod=4 level=1 ]peer_addr_type=1 peer_addr=
+000343 [ts=2679644us, mod=4 level=1 ]d6:3e:78:b8:79:b9
+000344 [ts=2687456us, mod=4 level=1 ] scan_itvl=16 scan_window=16 itvl_min=24 itvl_max=40 latency=0 supervision_timeout=256 min_ce_len=0 max_ce_len=0 own_addr_type=
+000344 [ts=2687456us, mod=4 level=1 ]
+000352 [ts=2749952us, mod=0 level=1 ]Connection established 
+000352 [ts=2749952us, mod=0 level=1 ]
+000352 [ts=2749952us, mod=4 level=1 ]GATT procedure initiated: discover all services
+000679 [ts=5304668us, mod=0 level=3 ]Error: Service discovery failed; status=7 conn_handle=1
+000679 [ts=5304668us, mod=4 level=1 ]GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19
+000679 [ts=5304668us, mod=0 level=1 ]disconnect; reason=520 
+000679 [ts=5304668us, mod=0 level=1 ]
+000679 [ts=5304668us, mod=4 level=1 ]GAP procedure initiated: discovery; 
+000679 [ts=5304668us, mod=4 level=1 ]own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=1 
+000679 [ts=5304668us, mod=4 level=1 ]duration=forever
+000679 [ts=5304668us, mod=4 level=1 ]
+000685 [ts=5351540us, mod=4 level=1 ]GAP procedure initiated: connect; 
+000685 [ts=5351540us, mod=4 level=1 ]peer_addr_type=1 peer_addr=
+000685 [ts=5351540us, mod=4 level=1 ]d6:3e:78:b8:79:b9
+000685 [ts=5351540us, mod=4 level=1 ] scan_itvl=16 scan_window=16 itvl_min=24 itvl_max=40 latency=0 supervision_timeout=256 min_ce_len=0 max_ce_len=0 own_addr_type=
+000685 [ts=5351540us, mod=4 level=1 ]
+000701 [ts=5476532us, mod=0 level=1 ]Connection established 
+000701 [ts=5476532us, mod=0 level=1 ]
+000701 [ts=5476532us, mod=4 level=1 ]GATT procedure initiated: discover all services

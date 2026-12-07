@@ -1,0 +1,10 @@
+$ scripts/run.py c sched-trace
+Building target targets/sched-trace
+Using overlay targets/sched-trace/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m3/c/bin/targets/sched-trace/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-trace
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m3/logs/c-sched-trace.log

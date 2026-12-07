@@ -1,0 +1,15 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/rust' && newt -j 6 --overlay native-att.overlay.yml test integration/gatt_test
+Using overlay targets/unittest/local.overlay.yml
+Using overlay native-att.overlay.yml
+Testing package integration/gatt_test
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Archiving @apache-mynewt-core_sys_config.list
+Archiving @apache-mynewt-core_sys_log_full.list
+Linking /root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/unittest/integration_gatt_test/app/integration/gatt_test/integration_gatt_test.elf
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/unittest/integration_gatt_test/rust-abi    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+
+Executing test: /root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/unittest/integration_gatt_test/app/integration/gatt_test/integration_gatt_test.elf
+Passed tests: [integration/gatt_test]
+All tests passed
+
+exit=0

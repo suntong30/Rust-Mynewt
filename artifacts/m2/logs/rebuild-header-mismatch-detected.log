@@ -1,0 +1,25 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/.work/m2/rust' && newt -j 6 build smoke-native
+Building target targets/smoke-native
+Using overlay targets/smoke-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/rust)
+error[E0080]: evaluation of constant value failed
+   --> ./.work/m2/rust/bin/targets/smoke-native/rust-abi/layout.rs:148:5
+    |
+148 |     assert!(RUST_MYNEWT_TICKS as usize == 125);
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ the evaluated program panicked at 'assertion failed: RUST_MYNEWT_TICKS as usize == 125', ./.work/m2/rust/bin/targets/smoke-native/rust-abi/layout.rs:148:5
+    |
+    = note: this error originates in the macro `assert` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+For more information about this error, try `rustc --explain E0080`.
+error: could not compile `rust-mynewt-kernel` (lib) due to 1 previous error
+Traceback (most recent call last):
+  File "/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/.work/m2/rust/integration/marker/build.py", line 30, in <module>
+    subprocess.run(args, env=dict(os.environ, CARGO_ENCODED_RUSTFLAGS="\x1f".join(flags),
+  File "/opt/conda/lib/python3.8/subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['cargo', 'build', '--locked', '--offline', '--manifest-path', '/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/rust/Cargo.toml', '--target', 'x86_64-unknown-linux-gnu', '--target-dir', '/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/.work/m2/rust/bin/targets/smoke-native/cargo']' returned non-zero exit status 101.
+Error: command [/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/.work/m2/rust/integration/marker/build.py] exited with nonzero status 1
+
+exit=1

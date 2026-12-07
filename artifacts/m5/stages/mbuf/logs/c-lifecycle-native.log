@@ -1,0 +1,8 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m5/c' && newt -j 6 build lifecycle-native
+Building target targets/lifecycle-native
+Using overlay targets/lifecycle-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-native
+
+exit=0

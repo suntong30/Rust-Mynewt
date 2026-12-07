@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  16424	    620	   9552	  26596	   67e4	/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/app/apps/core_test/core_test.elf

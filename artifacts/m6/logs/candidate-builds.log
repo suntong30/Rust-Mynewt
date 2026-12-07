@@ -1,0 +1,174 @@
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/unittest/kernel_os_selftest/rust-abi   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.81s
+
+Executing test: /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Passed tests: [kernel/os/selftest]
+All tests passed
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-selftest.log
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.88s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-smoke-native.log
+$ cd /tmp/tmpl5_fz_6_ && '/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf'
+kernel_smoke PASS rust=1 marker=0x81018264 ticks=100
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-native-run.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.87s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-lifecycle.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.57s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle-opt/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-lifecycle-opt.log
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.70s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-lifecycle-native.log
+$ cd /tmp/tmpbh17qeuv && '/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf'
+lifecycle-trace 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 11 16 12 13 14 15 11 16 12 13 14 15 16 17
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-lifecycle-run.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.79s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory/app/apps/memory/memory.elf
+Target successfully built: targets/memory
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-memory.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.58s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory-opt/app/apps/memory/memory.elf
+Target successfully built: targets/memory-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-memory-opt.log
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.69s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf
+Target successfully built: targets/memory-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-memory-native.log
+$ cd /tmp/tmpq2uv8sr3 && '/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf'
+memory-stress 8192 512 1825172437 3410075885 2159743266 471231933
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-memory-run.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.81s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-ipc.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.55s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-opt/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-ipc-opt.log
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.67s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-native/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-ipc-native.log
+$ cd /tmp/tmpri4c1rsl && '/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-native/app/apps/ipc/ipc.elf'
+ipc-waits 3 5 3
+ipc-trace 1 2 3 4 5 6 27 28 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-ipc-run.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.80s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-sched.log
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.69s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-sched-native.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.54s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-opt/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-sched-opt.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.55s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-trace/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/sched-trace/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-trace
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-sched-trace.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.78s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/blinky/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/blinky/app/apps/blinky/blinky.elf
+Target successfully built: targets/blinky
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-blinky.log
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.53s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-smoke-opt.log

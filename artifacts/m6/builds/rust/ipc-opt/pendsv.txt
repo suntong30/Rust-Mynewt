@@ -1,0 +1,26 @@
+
+/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/ipc-opt/app/apps/ipc/ipc.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c2fc <PendSV_Handler>:
+    c2fc:	4b21      	ldr	r3, [pc, #132]	; (c384 <os_default_irq_asm+0x3e>)
+    c2fe:	681a      	ldr	r2, [r3, #0]
+    c300:	4b21      	ldr	r3, [pc, #132]	; (c388 <os_default_irq_asm+0x42>)
+    c302:	6819      	ldr	r1, [r3, #0]
+    c304:	4291      	cmp	r1, r2
+    c306:	bf08      	it	eq
+    c308:	4770      	bxeq	lr
+    c30a:	f3ef 8c09 	mrs	ip, PSP
+    c30e:	e92c 0ff0 	stmdb	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c312:	f8c1 c000 	str.w	ip, [r1]
+    c316:	601a      	str	r2, [r3, #0]
+    c318:	f8d2 c000 	ldr.w	ip, [r2]
+    c31c:	e8bc 0ff0 	ldmia.w	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c320:	f38c 8809 	msr	PSP, ip
+    c324:	b510      	push	{r4, lr}
+    c326:	4610      	mov	r0, r2
+    c328:	f000 ff28 	bl	d17c <SEGGER_SYSVIEW_OnTaskStartExec>
+    c32c:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+    c330:	4770      	bx	lr

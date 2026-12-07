@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=msys scripts/run.py rust lifecycle
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/lifecycle/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/logs/rust-lifecycle.log

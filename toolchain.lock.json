@@ -1,0 +1,22 @@
+{
+  "arm_gcc": "arm-none-eabi-gcc (15:9-2019-q4-0ubuntu1) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]",
+  "arm_linker": "GNU ld (2.34-4ubuntu1+13ubuntu1) 2.34",
+  "native_gcc": "gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+  "native_linker": "GNU ld (GNU Binutils) 2.36.1",
+  "clang": "clang version 10.0.0-4ubuntu1",
+  "libclang_package": "1:10.0.0-4ubuntu1",
+  "rustc": "rustc 1.86.0 (05f9846f8 2025-03-31)",
+  "cargo": "cargo 1.86.0 (adf9b6ad1 2025-02-28)",
+  "bindgen": "bindgen 0.71.1",
+  "go": "go version go1.25.5 linux/amd64",
+  "debian_packages": {
+    "binutils-arm-none-eabi": "2.34-4ubuntu1+13ubuntu1",
+    "gcc-9": "9.4.0-1ubuntu1~20.04.2",
+    "gcc-arm-none-eabi": "15:9-2019-q4-0ubuntu1",
+    "libc6": "2.31-0ubuntu9.12",
+    "libc6-dev": "2.31-0ubuntu9.12",
+    "libclang1-10": "1:10.0.0-4ubuntu1",
+    "libnewlib-arm-none-eabi": "3.3.0-0ubuntu1",
+    "libnewlib-dev": "3.3.0-0ubuntu1"
+  }
+}

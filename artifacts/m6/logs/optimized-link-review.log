@@ -1,0 +1,16 @@
+PASS scripts/doctor.py
+PASS scripts/run.py rust host-test
+FAIL scripts/check-stage.py core
+memory 102 live Rust kernel exports, 227 Newt objects
+Traceback (most recent call last):
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 473, in <module>
+    main()
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 435, in main
+    candidate, r_units, r_args, measures = audit("rust", name)
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 328, in audit
+    require(sym in owners, f"{variant}/{name} missing {sym}")
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 45, in require
+    raise ValueError(message)
+ValueError: rust/memory-opt missing os_sched_ctx_sw_hook
+
+See /root/开源贡献/rust-mynewt/artifacts/m6/logs/workflow/check-stage.py-core.log

@@ -1,0 +1,6 @@
+$ MYNEWT_KERNEL_STAGE=mbuf scripts/run.py rust lifecycle-run
+$ cd /tmp/tmp83zvy82f && '/root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf'
+lifecycle-trace 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 11 16 12 13 14 15 11 16 12 13 14 15 16 17
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/stages/mbuf/logs/rust-lifecycle-run.log

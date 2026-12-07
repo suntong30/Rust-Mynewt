@@ -1,0 +1,2 @@
+$ scripts/emulate.py c blinky
+PASS Renode c/blinky: ['0x1', '0x2000', '0x2', '0x0'] (/root/开源贡献/rust-mynewt/artifacts/logs/c-blinky-renode.log)

@@ -1,0 +1,4 @@
+$ cd /tmp/tmpv9ls3uao && '/root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf'
+kernel_smoke PASS rust=0 marker=0x00000000 ticks=100
+
+exit=0

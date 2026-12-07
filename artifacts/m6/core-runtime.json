@@ -1,0 +1,68 @@
+{
+  "c": {
+    "native": "PASS",
+    "expired_sanity": {
+      "exit": -6,
+      "diagnostic": "os_sanity_run"
+    },
+    "renode": {
+      "core-check": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 38,
+        "reset_primask": 0
+      },
+      "core-check-opt": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 0,
+        "reset_primask": 0
+      },
+      "core-check-assert": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 0,
+        "reset_primask": 1
+      }
+    }
+  },
+  "rust": {
+    "native": "PASS",
+    "expired_sanity": {
+      "exit": -6,
+      "diagnostic": "Mynewt kernel invariant"
+    },
+    "renode": {
+      "core-check": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 38,
+        "reset_primask": 0
+      },
+      "core-check-opt": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 0,
+        "reset_primask": 0
+      },
+      "core-check-assert": {
+        "timer_ipsr": 24,
+        "saved_r4_r11": 1,
+        "device_order": 3124,
+        "nested_irq_order": 1234,
+        "reset_ipsr": 0,
+        "reset_primask": 1
+      }
+    }
+  }
+}

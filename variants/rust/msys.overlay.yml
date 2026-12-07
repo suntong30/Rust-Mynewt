@@ -1,0 +1,14 @@
+# Applied to every candidate target, including the Newt unittest target.
+pkg.deps:
+    - integration/marker
+pkg.ignore_files:
+    - '(^|/)os_sched\.c$'
+    - '(^|/)os_task\.c$'
+    - '(^|/)os_time\.c$'
+    - '(^|/)os_callout\.c$'
+    - '(^|/)os_sem\.c$'
+    - '(^|/)os_mutex\.c$'
+    - '(^|/)os_eventq\.c$'
+    - '(^|/)os_mempool\.c$'
+    - '(^|/)os_mbuf\.c$'
+    - '(^|/)os_msys\.c$'

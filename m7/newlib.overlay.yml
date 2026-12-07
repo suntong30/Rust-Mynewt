@@ -1,0 +1,9 @@
+# The pinned GCC ships its own stdint.h. These packages also need newlib's
+# integer typedef guards so <inttypes.h> exposes the 64-bit PRI macros.
+pkgs:
+    "@apache-mynewt-core/encoding/tinycbor":
+        pkg.cflags: [-includesys/_stdint.h]
+    "@apache-mynewt-core/sys/config":
+        pkg.cflags: [-includesys/_stdint.h]
+    "@apache-mynewt-core/sys/log/full":
+        pkg.cflags: [-includesys/_stdint.h]

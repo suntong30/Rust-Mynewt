@@ -1,0 +1,11 @@
+$ scripts/audit.py
+Traceback (most recent call last):
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 317, in <module>
+    main()
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 297, in main
+    candidate, r_units, r_args, measures = audit("rust", name)
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 237, in audit
+    require(origin.endswith(f"@apache-mynewt-core_libc_baselibc.a({sym}.o)"), origin)
+  File "/root/开源贡献/rust-mynewt/scripts/audit.py", line 32, in require
+    raise ValueError(message)
+ValueError: /usr/lib/gcc/arm-none-eabi/9.2.1/../../../arm-none-eabi/lib/thumb/v7e-m/nofp/libg.a(lib_a-memset.o)

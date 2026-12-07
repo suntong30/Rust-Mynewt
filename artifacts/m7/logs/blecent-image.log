@@ -1,0 +1,11 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/peer/c' && newt -j 6 --overlay newlib.overlay.yml create-image blecent 1.0.0
+Using overlay targets/blecent/local.overlay.yml
+Using overlay newlib.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Archiving @apache-mynewt-core_sys_log_full.list
+Archiving @apache-mynewt-core_sys_stats_full.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m7/peer/c/bin/targets/blecent/app/@apache-mynewt-nimble/apps/blecent/blecent.elf
+App image successfully generated: /root/开源贡献/rust-mynewt/.work/m7/peer/c/bin/targets/blecent/app/@apache-mynewt-nimble/apps/blecent/blecent.img
+
+exit=0

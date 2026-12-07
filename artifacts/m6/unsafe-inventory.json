@@ -1,0 +1,1021 @@
+{
+  "review": "docs/M6-AUDIT.md",
+  "scope": "handwritten Rust sources and all audited target-generated bindings",
+  "sources": {
+    "rust/src/callout.rs": {
+      "sha256": "02590a8851e4fcd45dbc63ef9760cd50b93525d88cff09ab49bf31b8d9596243",
+      "explicit_blocks": [
+        18,
+        31,
+        46,
+        66,
+        97,
+        128,
+        144
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        23,
+        43,
+        63,
+        93,
+        126,
+        139
+      ],
+      "no_mangle_attributes": [
+        17,
+        22,
+        42,
+        62,
+        92,
+        125,
+        138
+      ]
+    },
+    "rust/src/cortex_m4.rs": {
+      "sha256": "262f288fed781d26d8132e0fc1ef9bd4eb80a3473ec5c552949518c1df2aca45",
+      "explicit_blocks": [
+        84,
+        92,
+        100,
+        109,
+        122,
+        134,
+        147,
+        155,
+        174,
+        191,
+        203,
+        228,
+        246,
+        257,
+        273
+      ],
+      "assembly": [
+        41,
+        85,
+        93,
+        101,
+        111,
+        114,
+        124,
+        126,
+        136,
+        139,
+        232
+      ],
+      "unsafe_fn_declarations": [
+        21,
+        22,
+        97,
+        105,
+        120,
+        131,
+        145,
+        153,
+        167,
+        189,
+        197,
+        225,
+        239,
+        254,
+        270
+      ],
+      "no_mangle_attributes": [
+        33,
+        104,
+        119,
+        130,
+        144,
+        152,
+        166,
+        188,
+        196,
+        224,
+        269
+      ]
+    },
+    "rust/src/cputime.rs": {
+      "sha256": "da89c5d1172c6657eccd7081c25d122bee2d0dad7c35be01f48bd674431a8486",
+      "explicit_blocks": [
+        27,
+        32,
+        68,
+        76,
+        84,
+        95,
+        103,
+        108,
+        116
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        25,
+        30,
+        66,
+        74,
+        82,
+        89,
+        101,
+        106,
+        114
+      ],
+      "no_mangle_attributes": [
+        24,
+        29,
+        35,
+        40,
+        51,
+        58,
+        65,
+        73,
+        81,
+        88,
+        100,
+        105,
+        113
+      ]
+    },
+    "rust/src/device.rs": {
+      "sha256": "bfc2d9b72f6ef6ebbd4bed6d21513fc5a19a033c9d077307346f9bb62673ec07",
+      "explicit_blocks": [
+        33,
+        41,
+        62,
+        96,
+        114,
+        129,
+        151,
+        174,
+        199,
+        221,
+        236,
+        251
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        9,
+        31,
+        38,
+        52,
+        94,
+        112,
+        123,
+        149,
+        171,
+        197,
+        219,
+        234,
+        249
+      ],
+      "no_mangle_attributes": [
+        30,
+        51,
+        93,
+        111,
+        122,
+        148,
+        170,
+        196,
+        218,
+        233,
+        248
+      ]
+    },
+    "rust/src/endian.rs": {
+      "sha256": "46a40b47067a323001822500795d03816f91c5e7f7e623292216586343bdeea5",
+      "explicit_blocks": [
+        14,
+        21,
+        39,
+        49
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        11,
+        18,
+        36,
+        46
+      ],
+      "no_mangle_attributes": [
+        10,
+        17,
+        35,
+        45
+      ]
+    },
+    "rust/src/eventq.rs": {
+      "sha256": "6213d78a016f5c7f9a72bdf256da05618f51a53193eb151af1bdd3fd25fabb30",
+      "explicit_blocks": [
+        24,
+        35,
+        43,
+        49,
+        63,
+        77,
+        111,
+        124,
+        163,
+        193,
+        209,
+        215,
+        227,
+        299,
+        325
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        27,
+        32,
+        41,
+        46,
+        61,
+        74,
+        109,
+        121,
+        160,
+        189,
+        206,
+        213,
+        219,
+        296,
+        318
+      ],
+      "no_mangle_attributes": [
+        26,
+        31,
+        40,
+        73,
+        108,
+        120,
+        188,
+        205,
+        212,
+        218,
+        295,
+        317
+      ]
+    },
+    "rust/src/heap.rs": {
+      "sha256": "aa2c0d02f7800ba12572f00b401a79dc9765c77fdbd846b38a1f2537cce21a59",
+      "explicit_blocks": [
+        11,
+        15,
+        29,
+        34,
+        39
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        12,
+        27,
+        32,
+        37
+      ],
+      "no_mangle_attributes": [
+        26,
+        31,
+        36,
+        41
+      ]
+    },
+    "rust/src/init.rs": {
+      "sha256": "00d1c6318b37b8acdb99fadb4db5e737f4ea5d8d0cf57b8e518c7ff726562c28",
+      "explicit_blocks": [
+        20,
+        22,
+        43,
+        50,
+        57,
+        96,
+        111,
+        135,
+        184,
+        199,
+        212,
+        219
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        6,
+        48,
+        54,
+        93,
+        100,
+        109,
+        132,
+        182,
+        197,
+        210,
+        217
+      ],
+      "no_mangle_attributes": [
+        19,
+        21,
+        23,
+        25,
+        47,
+        53,
+        108,
+        131,
+        181,
+        196,
+        209,
+        216
+      ]
+    },
+    "rust/src/lib.rs": {
+      "sha256": "b18cc1c54c165598ac7d273af53964041c1a094e422e0f687968931effac3628",
+      "explicit_blocks": [
+        79,
+        83
+      ],
+      "assembly": [
+        80,
+        84
+      ],
+      "unsafe_fn_declarations": [
+        9,
+        10,
+        57
+      ],
+      "no_mangle_attributes": [
+        68
+      ]
+    },
+    "rust/src/mbuf.rs": {
+      "sha256": "50f81e4296dfb501866fa1451292f04623c052fcc4e9b886c0069b9a228e2307",
+      "explicit_blocks": [
+        92,
+        96,
+        108,
+        115,
+        124,
+        134,
+        151,
+        164,
+        189,
+        213,
+        223,
+        251,
+        277,
+        295,
+        315,
+        331,
+        350,
+        400,
+        423,
+        462,
+        498,
+        564,
+        602,
+        638,
+        677,
+        695,
+        735,
+        752,
+        777,
+        840,
+        866,
+        920
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        90,
+        94,
+        106,
+        113,
+        122,
+        131,
+        145,
+        161,
+        182,
+        206,
+        220,
+        249,
+        274,
+        292,
+        313,
+        325,
+        347,
+        393,
+        420,
+        454,
+        495,
+        557,
+        594,
+        635,
+        675,
+        687,
+        732,
+        749,
+        774,
+        837,
+        863,
+        914
+      ],
+      "no_mangle_attributes": [
+        144,
+        160,
+        181,
+        205,
+        219,
+        248,
+        273,
+        291,
+        312,
+        324,
+        346,
+        392,
+        419,
+        453,
+        494,
+        556,
+        593,
+        634,
+        674,
+        686,
+        731,
+        748,
+        773,
+        836,
+        862,
+        913
+      ]
+    },
+    "rust/src/mempool.rs": {
+      "sha256": "5f9ce928e68e35e8bbd6a6e88d6a99aac0ec12a70b8f7bf747e974c63f556ea1",
+      "explicit_blocks": [
+        42,
+        55,
+        71,
+        89,
+        122,
+        147,
+        158,
+        171,
+        179,
+        202,
+        219,
+        230,
+        247,
+        277,
+        298,
+        340,
+        364,
+        382
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        40,
+        52,
+        69,
+        86,
+        106,
+        139,
+        150,
+        169,
+        177,
+        196,
+        217,
+        228,
+        244,
+        271,
+        295,
+        337,
+        359,
+        377
+      ],
+      "no_mangle_attributes": [
+        23,
+        138,
+        149,
+        168,
+        176,
+        195,
+        216,
+        227,
+        243,
+        270,
+        294,
+        358,
+        376
+      ]
+    },
+    "rust/src/msys.rs": {
+      "sha256": "2cddb5209f7fa06afc2e0568ceaa9814fc004b57f6d03b7185b000d18b40b2f9",
+      "explicit_blocks": [
+        22,
+        33,
+        41,
+        58,
+        76,
+        89,
+        103,
+        121,
+        126,
+        139,
+        144,
+        171,
+        176,
+        204
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        26,
+        31,
+        39,
+        55,
+        74,
+        86,
+        101,
+        119,
+        124,
+        141,
+        173,
+        201
+      ],
+      "no_mangle_attributes": [
+        25,
+        30,
+        38,
+        73,
+        85,
+        118,
+        123,
+        200
+      ]
+    },
+    "rust/src/mutex.rs": {
+      "sha256": "39384a006c4453022fa9eef75d2734b882fd1cba89edd2c35825ec6963cd5763",
+      "explicit_blocks": [
+        18,
+        40,
+        90,
+        110,
+        159
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        13,
+        36,
+        85,
+        106,
+        154
+      ],
+      "no_mangle_attributes": [
+        12,
+        84,
+        153
+      ]
+    },
+    "rust/src/sanity.rs": {
+      "sha256": "c4fd1184e2cd144ca43039c7004837fa83044dd3697375775372b89a38461633",
+      "explicit_blocks": [
+        15,
+        17,
+        22,
+        32,
+        44,
+        49,
+        57,
+        70,
+        82,
+        93
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        19,
+        30,
+        42,
+        47,
+        55,
+        68,
+        80,
+        90
+      ],
+      "no_mangle_attributes": [
+        14,
+        16,
+        41,
+        46,
+        54,
+        67,
+        79,
+        89
+      ]
+    },
+    "rust/src/sched.rs": {
+      "sha256": "c662aecd3655b0e15905bcda50e5a8f35bc8c99d70caa3d2d6d9ab42a3724cc8",
+      "explicit_blocks": [
+        35,
+        42,
+        72,
+        93,
+        119,
+        126,
+        133,
+        146,
+        159,
+        170,
+        190,
+        220,
+        253,
+        287,
+        308,
+        324
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        69,
+        89,
+        116,
+        124,
+        131,
+        140,
+        157,
+        167,
+        184,
+        216,
+        248,
+        284,
+        305,
+        322
+      ],
+      "no_mangle_attributes": [
+        32,
+        39,
+        46,
+        48,
+        68,
+        88,
+        115,
+        123,
+        130,
+        139,
+        156,
+        166,
+        183,
+        215,
+        247,
+        283,
+        304,
+        321
+      ]
+    },
+    "rust/src/sem.rs": {
+      "sha256": "7cfe3fd7b047287fb008996840108311e341cbd1ec945a0ec2c80b812c6e6383",
+      "explicit_blocks": [
+        19,
+        46,
+        84
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        14,
+        40,
+        78
+      ],
+      "no_mangle_attributes": [
+        13,
+        39,
+        77
+      ]
+    },
+    "rust/src/stacktrace.rs": {
+      "sha256": "8964579dfbec61800ce192b64a2f43affdf6c665e8d10676c764bb392dcad831",
+      "explicit_blocks": [
+        15
+      ],
+      "assembly": [
+        40,
+        42
+      ],
+      "unsafe_fn_declarations": [
+        10
+      ],
+      "no_mangle_attributes": [
+        9
+      ]
+    },
+    "rust/src/tailq.rs": {
+      "sha256": "2ee3eca6d326e2d6906d7d8e5772c62c3e039f5d3d83eb0536f9e5604589f3b9",
+      "explicit_blocks": [
+        11,
+        34,
+        67
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        4,
+        22,
+        59
+      ],
+      "no_mangle_attributes": []
+    },
+    "rust/src/task.rs": {
+      "sha256": "89d84588ded88b379c60f181c10e27c5b61cb8dcd9dcf1e3bbc6fd6b4f4241d1",
+      "explicit_blocks": [
+        27,
+        32,
+        48,
+        111,
+        134,
+        170
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        25,
+        30,
+        35,
+        108,
+        131,
+        165
+      ],
+      "no_mangle_attributes": [
+        15,
+        18,
+        24,
+        29,
+        34,
+        107,
+        130,
+        164
+      ]
+    },
+    "rust/src/time.rs": {
+      "sha256": "1153262d9a466ba678c6064ef7d3dcc0963f9577e02382ee00cd720d052a876a",
+      "explicit_blocks": [
+        58,
+        64,
+        100,
+        112,
+        135,
+        154,
+        161,
+        198,
+        208,
+        231,
+        244,
+        258,
+        266,
+        271
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        56,
+        61,
+        96,
+        109,
+        131,
+        152,
+        157,
+        195,
+        205,
+        228,
+        241,
+        252,
+        264,
+        269
+      ],
+      "no_mangle_attributes": [
+        26,
+        55,
+        60,
+        95,
+        108,
+        130,
+        151,
+        156,
+        204,
+        227,
+        240,
+        263,
+        268
+      ]
+    },
+    "rust/src/wait.rs": {
+      "sha256": "3e5a43f1590064759c5b39b87ab45ba6d29fa68a2937c3d280b56899913e33ff",
+      "explicit_blocks": [
+        10
+      ],
+      "assembly": [],
+      "unsafe_fn_declarations": [
+        7
+      ],
+      "no_mangle_attributes": []
+    }
+  },
+  "generated": {
+    "blinky": {
+      "sha256": "4a6b46a1be5f41dac6cc1934ab23b2a7a3d26eab8584b4b2ebc84448afbb8d73",
+      "path": "artifacts/m6/builds/rust/blinky/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "smoke": {
+      "sha256": "4a6b46a1be5f41dac6cc1934ab23b2a7a3d26eab8584b4b2ebc84448afbb8d73",
+      "path": "artifacts/m6/builds/rust/smoke/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "smoke-opt": {
+      "sha256": "4a6b46a1be5f41dac6cc1934ab23b2a7a3d26eab8584b4b2ebc84448afbb8d73",
+      "path": "artifacts/m6/builds/rust/smoke-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "smoke-native": {
+      "sha256": "dc43e731e1af7d3f856da3eb72e1fedddfb7e216e933246cbabcc36e68a05d0d",
+      "path": "artifacts/m6/builds/rust/smoke-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "sched": {
+      "sha256": "4a6b46a1be5f41dac6cc1934ab23b2a7a3d26eab8584b4b2ebc84448afbb8d73",
+      "path": "artifacts/m6/builds/rust/sched/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "sched-opt": {
+      "sha256": "791e0187950258aae0e565ee2d03e2375b9426c599d1279a4d30a32e7da09aea",
+      "path": "artifacts/m6/builds/rust/sched-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "sched-native": {
+      "sha256": "785f100347b558e2219753574da02931f1b06803ce006a50eb0bf568baeb7fd2",
+      "path": "artifacts/m6/builds/rust/sched-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "sched-trace": {
+      "sha256": "986d244cd0f43dba0803412955f14a527cd49782c66cef5a4c557682b08679b0",
+      "path": "artifacts/m6/builds/rust/sched-trace/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "selftest": {
+      "sha256": "89f91cb8e4d028dd0512553c67ca572675b7769eda932d7376f76e476914e0bf",
+      "path": "artifacts/m6/builds/rust/selftest/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "lifecycle": {
+      "sha256": "a113add7bc7a60afed696e28b910e98d3465d8e5e668108ed4f27e6c3ac6ff25",
+      "path": "artifacts/m6/builds/rust/lifecycle/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "lifecycle-opt": {
+      "sha256": "6fd3608c3e5f5f34b01ac5878d3396ec2e2a91671e94764c0820e1292e7ebbd1",
+      "path": "artifacts/m6/builds/rust/lifecycle-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "lifecycle-native": {
+      "sha256": "5c0c45ee491bcfce532686383bb398ddc3fd2e1e313a445a2503f82c5bbeca6a",
+      "path": "artifacts/m6/builds/rust/lifecycle-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "ipc": {
+      "sha256": "d84a86c7c65c23643f3448cf6a863b81d8caf67b83e7035b66c10fd05bd12b23",
+      "path": "artifacts/m6/builds/rust/ipc/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "ipc-opt": {
+      "sha256": "9be0490316943a685a4ce788e79cfb11078616e15be48c746fd4d0eabe77338f",
+      "path": "artifacts/m6/builds/rust/ipc-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "ipc-native": {
+      "sha256": "804d275b183e35e3431b3cee1eac85589eabec6d1510f4ed98d09800356acd83",
+      "path": "artifacts/m6/builds/rust/ipc-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "memory": {
+      "sha256": "faa86e49a6bf54a802e270733c4a1806a68dbb28af1a34bdfa8641efb7231257",
+      "path": "artifacts/m6/builds/rust/memory/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "memory-opt": {
+      "sha256": "e3049ebd83fc9dd3690a729370de9366b1f7afa8085cf4753874c84b69e72c79",
+      "path": "artifacts/m6/builds/rust/memory-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "memory-native": {
+      "sha256": "675add99be94617c75a40524824797d62a9c2cfd0987ed722b07b0117c7b1402",
+      "path": "artifacts/m6/builds/rust/memory-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "core-check": {
+      "sha256": "aee7d968179c9a0c752c42c57daffb62d5c7e99126ea0d479fd4a69d7da1d0d0",
+      "path": "artifacts/m6/builds/rust/core-check/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "core-check-opt": {
+      "sha256": "aee7d968179c9a0c752c42c57daffb62d5c7e99126ea0d479fd4a69d7da1d0d0",
+      "path": "artifacts/m6/builds/rust/core-check-opt/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    },
+    "core-check-native": {
+      "sha256": "785f100347b558e2219753574da02931f1b06803ce006a50eb0bf568baeb7fd2",
+      "path": "artifacts/m6/builds/rust/core-check-native/bindings.rs",
+      "helper_bodies": {
+        "21": "unsafe { ::core::slice::from_raw_parts(self.as_ptr(), len) }",
+        "25": "unsafe { ::core::slice::from_raw_parts_mut(self.as_mut_ptr(), len) }",
+        "42": "unsafe { ::core::mem::transmute(self) }",
+        "46": "unsafe { ::core::mem::transmute(self) }"
+      }
+    }
+  }
+}

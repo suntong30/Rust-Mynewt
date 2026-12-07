@@ -1,0 +1,62 @@
+{
+  "ipc/ipc.elf.bin": {
+    "m5": "53e39a46d58e0c65e9ffa1f45e8f90995e580eacba119edd496fbfb13ce8394c",
+    "m6": "53e39a46d58e0c65e9ffa1f45e8f90995e580eacba119edd496fbfb13ce8394c",
+    "identical": true
+  },
+  "memory-opt/memory.elf.bin": {
+    "m5": "08e3bfe943fd9e16a875aabaa6219e35af1596016a15d7d02c1a4fcab6789c67",
+    "m6": "08e3bfe943fd9e16a875aabaa6219e35af1596016a15d7d02c1a4fcab6789c67",
+    "identical": true
+  },
+  "smoke/kernel_smoke.elf.bin": {
+    "m5": "8f24d6932f890da4dbc19037c85ee77fb2ca859f3163fbabd6fc66fc7bfe5f31",
+    "m6": "8f24d6932f890da4dbc19037c85ee77fb2ca859f3163fbabd6fc66fc7bfe5f31",
+    "identical": true
+  },
+  "lifecycle-opt/lifecycle.elf.bin": {
+    "m5": "636e3212a8f98bf8108cc681c7f3935806a242be0ca2a215b0d62b5ee9b7d81f",
+    "m6": "636e3212a8f98bf8108cc681c7f3935806a242be0ca2a215b0d62b5ee9b7d81f",
+    "identical": true
+  },
+  "memory/memory.elf.bin": {
+    "m5": "c19f272c3093537bc1eb23806709044738bd7ce21d9427157d8fde56acd957eb",
+    "m6": "c19f272c3093537bc1eb23806709044738bd7ce21d9427157d8fde56acd957eb",
+    "identical": true
+  },
+  "smoke-opt/kernel_smoke.elf.bin": {
+    "m5": "da0b33f762e9cb46b2084b7e82b11275cd71caa0d283e01ed452d1cd817b3bea",
+    "m6": "da0b33f762e9cb46b2084b7e82b11275cd71caa0d283e01ed452d1cd817b3bea",
+    "identical": true
+  },
+  "blinky/blinky.elf.bin": {
+    "m5": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b",
+    "m6": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b",
+    "identical": true
+  },
+  "sched-trace/scheduler_test.elf.bin": {
+    "m5": "a2ad74c75612a91ed799ebb9f4dcfc7712dd54894a6a962ef8b18508702e05c9",
+    "m6": "a2ad74c75612a91ed799ebb9f4dcfc7712dd54894a6a962ef8b18508702e05c9",
+    "identical": true
+  },
+  "sched-opt/scheduler_test.elf.bin": {
+    "m5": "5960191391305f947bde311ee0de62e7537f2677fe003bcf35f631ce58214428",
+    "m6": "5960191391305f947bde311ee0de62e7537f2677fe003bcf35f631ce58214428",
+    "identical": true
+  },
+  "lifecycle/lifecycle.elf.bin": {
+    "m5": "f05a6ce83c5b52d8d9ac65cfc9cfba05a03b545200a8e884511f0a1a497ec5d1",
+    "m6": "f05a6ce83c5b52d8d9ac65cfc9cfba05a03b545200a8e884511f0a1a497ec5d1",
+    "identical": true
+  },
+  "ipc-opt/ipc.elf.bin": {
+    "m5": "90d329abdb5c7fe72d6f405f2969d1b9e5d31764c922d641b198af1ae9dc9446",
+    "m6": "90d329abdb5c7fe72d6f405f2969d1b9e5d31764c922d641b198af1ae9dc9446",
+    "identical": true
+  },
+  "sched/scheduler_test.elf.bin": {
+    "m5": "af23f664bc885f650c7a16dd8cb45f63816d9ef6f9be29585c2b7f63978f36b7",
+    "m6": "af23f664bc885f650c7a16dd8cb45f63816d9ef6f9be29585c2b7f63978f36b7",
+    "identical": true
+  }
+}

@@ -1,0 +1,11 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m4/stages/mutex/rust' && newt -j 6 build ipc-native
+Building target targets/ipc-native
+Using overlay targets/ipc-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m4/stages/mutex/rust/bin/targets/ipc-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m4/stages/mutex/rust/bin/targets/ipc-native/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-native
+
+exit=0

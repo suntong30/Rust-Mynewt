@@ -1,0 +1,38 @@
+$ cd /tmp/tmp831bl2p3 && '/root/开源贡献/rust-mynewt/.work/m3/c/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf'
+[pass] os_mempool_test_suite/os_mempool_test_case 
+[pass] os_mempool_test_suite/os_mempool_test_ext_basic 
+[pass] os_mempool_test_suite/os_mempool_test_ext_nested 
+[pass] os_mutex_test_suite/os_mutex_test_basic 
+[pass] os_mutex_test_suite/os_mutex_test_case_1 
+[pass] os_mutex_test_suite/os_mutex_test_case_2 
+[pass] os_sem_test_suite/os_sem_test_basic 
+[pass] os_sem_test_suite/os_sem_test_case_1 
+[pass] os_sem_test_suite/os_sem_test_case_2 
+[pass] os_sem_test_suite/os_sem_test_case_3 
+[pass] os_sem_test_suite/os_sem_test_case_4 
+[pass] os_mbuf_test_suite/os_mbuf_test_alloc 
+[pass] os_mbuf_test_suite/os_mbuf_test_dup 
+[pass] os_mbuf_test_suite/os_mbuf_test_dup_pool 
+[pass] os_mbuf_test_suite/os_mbuf_test_append 
+[pass] os_mbuf_test_suite/os_mbuf_test_copydata 
+[pass] os_mbuf_test_suite/os_mbuf_test_pullup 
+[pass] os_mbuf_test_suite/os_mbuf_test_extend 
+[pass] os_mbuf_test_suite/os_mbuf_test_adj 
+[pass] os_mbuf_test_suite/os_mbuf_test_get_pkthdr 
+[pass] os_mbuf_test_suite/os_mbuf_test_widen 
+[pass] os_mbuf_test_suite/os_mbuf_test_pack_chains 
+[pass] os_msys_test_suite/os_msys_test_limit1 
+[pass] os_msys_test_suite/os_msys_test_limit2 
+[pass] os_msys_test_suite/os_msys_test_limit3 
+[pass] os_msys_test_suite/os_msys_test_alloc1 
+[pass] os_eventq_test_suite/event_test_sr 
+[pass] os_eventq_test_suite/event_test_poll_sr 
+[pass] os_eventq_test_suite/event_test_poll_timeout_sr 
+[pass] os_eventq_test_suite/event_test_poll_single_sr 
+[pass] os_eventq_test_suite/event_test_poll_0timo 
+[pass] os_callout_test_suite/callout_test 
+[pass] os_callout_test_suite/callout_test_stop 
+[pass] os_callout_test_suite/callout_test_speak 
+[pass] os_time_test_suite/os_time_test_change 
+
+exit=0

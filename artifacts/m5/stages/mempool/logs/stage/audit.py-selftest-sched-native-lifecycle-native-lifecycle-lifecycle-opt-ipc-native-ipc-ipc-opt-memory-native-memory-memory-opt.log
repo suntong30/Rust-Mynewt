@@ -1,0 +1,13 @@
+$ MYNEWT_KERNEL_STAGE=mempool scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt memory-native memory memory-opt
+selftest 55 live Rust kernel exports, 211 Newt objects
+sched-native 50 live Rust kernel exports, 167 Newt objects
+lifecycle-native 61 live Rust kernel exports, 168 Newt objects
+lifecycle 59 live Rust kernel exports, 241 Newt objects
+lifecycle-opt 60 live Rust kernel exports, 245 Newt objects
+ipc-native 52 live Rust kernel exports, 168 Newt objects
+ipc 47 live Rust kernel exports, 241 Newt objects
+ipc-opt 50 live Rust kernel exports, 245 Newt objects
+memory-native 51 live Rust kernel exports, 168 Newt objects
+memory 45 live Rust kernel exports, 241 Newt objects
+memory-opt 47 live Rust kernel exports, 245 Newt objects
+PASS mempool: ELF/map, 77 archive exports, static heads, source exclusion and target ABI

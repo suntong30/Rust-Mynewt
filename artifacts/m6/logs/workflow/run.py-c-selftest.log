@@ -1,0 +1,10 @@
+$ scripts/run.py c selftest
+Testing package @apache-mynewt-core/kernel/os/selftest
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Executing test: /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Passed tests: [kernel/os/selftest]
+All tests passed
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-selftest.log

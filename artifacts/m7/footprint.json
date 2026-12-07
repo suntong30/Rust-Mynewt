@@ -1,0 +1,208 @@
+{
+  "c": {
+    "sections": {
+      ".image_header": {
+        "bytes": 32,
+        "vma": 49152,
+        "lma": 49152,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, DATA"
+      },
+      ".interrupts": {
+        "bytes": 512,
+        "vma": 49184,
+        "lma": 49184,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".vector_relocation": {
+        "bytes": 512,
+        "vma": 536870912,
+        "lma": 536870912,
+        "flags": "ALLOC"
+      },
+      ".text": {
+        "bytes": 133862,
+        "vma": 49696,
+        "lma": 49696,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, CODE"
+      },
+      ".ARM": {
+        "bytes": 24,
+        "vma": 183560,
+        "lma": 183560,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, DATA"
+      },
+      ".copy.table": {
+        "bytes": 36,
+        "vma": 183584,
+        "lma": 183584,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".data": {
+        "bytes": 1212,
+        "vma": 536871424,
+        "lma": 183628,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".zero.table": {
+        "bytes": 8,
+        "vma": 183620,
+        "lma": 183620,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".bss": {
+        "bytes": 26312,
+        "vma": 536872640,
+        "lma": 184840,
+        "flags": "ALLOC"
+      },
+      ".noinit": {
+        "bytes": 36,
+        "vma": 536898952,
+        "lma": 184840,
+        "flags": "ALLOC"
+      },
+      ".heap": {
+        "bytes": 4,
+        "vma": 536898988,
+        "lma": 184840,
+        "flags": "ALLOC"
+      }
+    },
+    "raw_flash_bytes": 135656,
+    "slot_before_tlv": 135688,
+    "flash_section_bytes": 135686,
+    "packaged_flash_bytes": 135728,
+    "data_bytes": 1212,
+    "bss_bytes": 26312,
+    "static_data_bss_bytes": 27524,
+    "low_sram_span": 28080,
+    "interrupt_stack_bytes": 768,
+    "ll_stack_bytes": 480,
+    "other_static_pool_backing": {
+      "ble_att_svr_prep_entry_mem": 768,
+      "ble_gap_update_entry_mem": 24,
+      "ble_gattc_proc_mem": 240,
+      "ble_hs_conn_elem_mem": 116,
+      "ble_hs_hci_frag_data": 304,
+      "ble_hs_hci_os_event_buf": 320,
+      "ble_l2cap_chan_mem": 60,
+      "ble_l2cap_sig_proc_mem": 20,
+      "ble_sm_proc_mem": 256,
+      "pool_cmd_buf": 260,
+      "pool_evt_buf": 288,
+      "pool_evt_lo_buf": 1152,
+      "modlog_mapping_buf": 192
+    },
+    "raw_sha256": "54eb97abded49856c6c61b00cdcdf1311c343dd1d60803c7801c3fcf7b6741f6",
+    "img_sha256": "aea08b4c50fcf99b8dae5e16f0c6dbb87df79308f585d147afcc049205767569",
+    "task_stacks": {
+      "idle": 256,
+      "main": 3072,
+      "ble_ll": 480
+    },
+    "msys_1_backing_bytes": 2464
+  },
+  "rust": {
+    "sections": {
+      ".image_header": {
+        "bytes": 32,
+        "vma": 49152,
+        "lma": 49152,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, DATA"
+      },
+      ".interrupts": {
+        "bytes": 512,
+        "vma": 49184,
+        "lma": 49184,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".vector_relocation": {
+        "bytes": 512,
+        "vma": 536870912,
+        "lma": 536870912,
+        "flags": "ALLOC"
+      },
+      ".text": {
+        "bytes": 137628,
+        "vma": 49696,
+        "lma": 49696,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, CODE"
+      },
+      ".ARM": {
+        "bytes": 24,
+        "vma": 187324,
+        "lma": 187324,
+        "flags": "CONTENTS, ALLOC, LOAD, READONLY, DATA"
+      },
+      ".copy.table": {
+        "bytes": 36,
+        "vma": 187348,
+        "lma": 187348,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".data": {
+        "bytes": 1204,
+        "vma": 536871424,
+        "lma": 187392,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".zero.table": {
+        "bytes": 8,
+        "vma": 187384,
+        "lma": 187384,
+        "flags": "CONTENTS, ALLOC, LOAD, DATA"
+      },
+      ".bss": {
+        "bytes": 26312,
+        "vma": 536872632,
+        "lma": 188596,
+        "flags": "ALLOC"
+      },
+      ".noinit": {
+        "bytes": 36,
+        "vma": 536898944,
+        "lma": 188596,
+        "flags": "ALLOC"
+      },
+      ".heap": {
+        "bytes": 4,
+        "vma": 536898980,
+        "lma": 188596,
+        "flags": "ALLOC"
+      }
+    },
+    "raw_flash_bytes": 139412,
+    "slot_before_tlv": 139444,
+    "flash_section_bytes": 139444,
+    "packaged_flash_bytes": 139484,
+    "data_bytes": 1204,
+    "bss_bytes": 26312,
+    "static_data_bss_bytes": 27516,
+    "low_sram_span": 28072,
+    "interrupt_stack_bytes": 768,
+    "ll_stack_bytes": 480,
+    "other_static_pool_backing": {
+      "ble_att_svr_prep_entry_mem": 768,
+      "ble_gap_update_entry_mem": 24,
+      "ble_gattc_proc_mem": 240,
+      "ble_hs_conn_elem_mem": 116,
+      "ble_hs_hci_frag_data": 304,
+      "ble_hs_hci_os_event_buf": 320,
+      "ble_l2cap_chan_mem": 60,
+      "ble_l2cap_sig_proc_mem": 20,
+      "ble_sm_proc_mem": 256,
+      "pool_cmd_buf": 260,
+      "pool_evt_buf": 288,
+      "pool_evt_lo_buf": 1152,
+      "modlog_mapping_buf": 192
+    },
+    "raw_sha256": "3640f7d1e49819dd486eac5d49e88af2e5c90162d0c75eaca9085aba8f8397ed",
+    "img_sha256": "03d82d8e52129ee7e2ceb2b59d92c71ef807fc2cd017bd690ccbab1aec7b8277",
+    "task_stacks": {
+      "idle": 256,
+      "main": 3072,
+      "ble_ll": 480
+    },
+    "msys_1_backing_bytes": 2464
+  }
+}

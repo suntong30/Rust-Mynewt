@@ -1,0 +1,10 @@
+$ scripts/run.py c sched-native
+$ cd '/root/开源贡献/rust-mynewt/.work/m4/c' && newt -j 6 build sched-native
+Building target targets/sched-native
+Using overlay targets/sched-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m4/logs/c-sched-native.log

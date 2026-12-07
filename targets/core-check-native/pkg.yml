@@ -1,0 +1,8 @@
+pkg.name: targets/core-check-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,--wrap=hal_timer_read
+    - -Wl,--wrap=hal_timer_start_at
+    - -Wl,--wrap=sysdown
+    - -Wl,--wrap=hal_system_reset
+    - -Wl,-Map=%.map

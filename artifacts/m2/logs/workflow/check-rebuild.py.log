@@ -1,0 +1,2 @@
+$ scripts/check-rebuild.py
+PASS twelve fresh ARM images, configuration, header, marker and scheduler ordering regressions

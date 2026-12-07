@@ -1,0 +1,40 @@
+$ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/smoke-opt/renode/renode.config' '/root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/smoke-opt/renode/run.resc'
+18:25:28.7056 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+Renode, version 1.16.1 (d66b0c2a-202602160923)
+
+
+(monitor) i @/root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/smoke-opt/renode/run.resc
+
+18:25:29.0359 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/smoke-opt/renode/run.resc
+18:25:29.0687 [INFO] System bus created.
+18:25:30.7764 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/smoke-opt/renode/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+18:25:30.9007 [INFO] sysbus: Loading block of 59448 bytes length at 0x0.
+18:25:30.9067 [INFO] sysbus: Loading block of 8476 bytes length at 0xE838.
+18:25:30.9075 [INFO] sysbus: Loading block of 4 bytes length at 0xE868.
+18:25:30.9077 [INFO] sysbus: Loading block of 512 bytes length at 0x20000000.
+18:25:32.0439 [INFO] cpu: Guessing VectorTableOffset value to be 0xC000.
+18:25:32.0873 [INFO] machine-0: Machine started.
+18:25:32.1350 [WARNING] sysbus: [cpu: 0xC432] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+18:25:32.1385 [WARNING] sysbus: [cpu: 0xC432] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (5)
+18:25:32.1388 [WARNING] sysbus: [cpu: 0xC562] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000104, returning 0x00000000.
+18:25:32.1390 [WARNING] sysbus: [cpu: 0xC594] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+18:25:32.1478 [WARNING] sysbus: [cpu: 0xC37A] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+18:25:32.1564 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+18:25:32.1717 [WARNING] wdt: Write to a dummy implementation of the Config register, value: 0x1
+18:25:32.1886 [WARNING] timer0: Unhandled write to offset 0x508 (BitMode), value 0x3.
+18:25:32.1983 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+18:25:32.1986 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+18:25:32.1987 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+18:25:32.1988 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+18:25:32.2149 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-15, 20-31] when writing value 0xFFFFFFFF.
+18:25:32.2159 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1-15, 20-31] when writing value 0xFFFFFFFF. Tags: OVRFLW (0x1), RESERVED (0x3FFF).
+0x00000001
+
+0x81018280
+
+Renode is quitting
+
+18:25:32.3515 [INFO] machine-0: Machine paused.
+18:25:32.4041 [INFO] machine-0: Disposed.
+
+exit=0

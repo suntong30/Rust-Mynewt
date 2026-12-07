@@ -1,0 +1,14 @@
+{
+  "c": {
+    "irq_wakeups": 1056,
+    "task_handoffs": 1056,
+    "hardware_samples": 0,
+    "model_counter_active": false
+  },
+  "rust": {
+    "irq_wakeups": 1056,
+    "task_handoffs": 1056,
+    "hardware_samples": 0,
+    "model_counter_active": false
+  }
+}

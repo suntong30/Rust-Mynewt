@@ -1,0 +1,14 @@
+pkg.name: targets/lifecycle-opt
+pkg.type: target
+pkg.cflags:
+    - -DQUEUE_MACRO_DEBUG_TRACE
+    - -DQUEUE_MACRO_DEBUG_TRASH
+pkg.lflags:
+    - -Wl,--wrap=os_arch_os_init
+    - -Wl,--wrap=os_tick_idle
+    - -Wl,--wrap=SEGGER_SYSVIEW_OnTaskCreate
+    - -Wl,--wrap=SEGGER_SYSVIEW_SendTaskInfo
+    - -Wl,--wrap=SEGGER_SYSVIEW_RecordU32x2
+    - -Wl,--wrap=SEGGER_SYSVIEW_RecordU32
+    - -Wl,--wrap=SEGGER_SYSVIEW_RecordEndCall
+    - -Wl,--wrap=SEGGER_SYSVIEW_RecordEndCallU32

@@ -1,0 +1,5 @@
+pkg.name: targets/ipc-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,--wrap=os_arch_os_init
+    - -Wl,-Map=%.map

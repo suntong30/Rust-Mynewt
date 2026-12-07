@@ -1,0 +1,6 @@
+$ MYNEWT_KERNEL_STAGE=eventq scripts/run.py c sched-run
+$ cd /tmp/tmpkf9m6mmq && '/root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf'
+sched-trace 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m4/logs/c-sched-run.log

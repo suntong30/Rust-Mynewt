@@ -1,0 +1,2 @@
+$ scripts/check-core.py
+PASS native and Renode comparisons, signed sanity deadline, eight saved registers, TIMER0 and EGU2 exception paths

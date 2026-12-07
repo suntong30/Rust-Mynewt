@@ -1,0 +1,2 @@
+$ scripts/emulate.py rust smoke
+PASS Renode rust/smoke: ['0x1', '0x81018280'] (/root/开源贡献/rust-mynewt/artifacts/m5/logs/rust-smoke-renode.log)

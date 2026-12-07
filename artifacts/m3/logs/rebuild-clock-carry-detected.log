@@ -1,0 +1,4 @@
+$ cd /tmp/tmpifz2ro5t && '/root/开源贡献/rust-mynewt/.work/rebuild-nouhtwfn/.work/m3/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf'
+lifecycle failure at 187, events=5
+
+exit=-4

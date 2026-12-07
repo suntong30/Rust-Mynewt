@@ -1,0 +1,9 @@
+$ scripts/audit.py
+c/blinky 255 translation units, 83 live kernel globals, text/data/bss=['17656', '612', '9104']
+c/smoke 247 translation units, 86 live kernel globals, text/data/bss=['11136', '604', '8936']
+rust/smoke 247 translation units, 86 live kernel globals, text/data/bss=['11216', '604', '8944']
+c/smoke-opt 247 translation units, 84 live kernel globals, text/data/bss=['9636', '604', '8936']
+rust/smoke-opt 247 translation units, 84 live kernel globals, text/data/bss=['9672', '604', '8944']
+c/smoke-native 174 translation units, 94 live kernel globals, text/data/bss=['66596', '1696', '539912']
+rust/smoke-native 174 translation units, 94 live kernel globals, text/data/bss=['66708', '1696', '539912']
+PASS  ELF, live map ranges, archive content, caller, layouts, C/ASM flags and syscfg

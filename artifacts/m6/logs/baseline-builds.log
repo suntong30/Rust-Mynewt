@@ -1,0 +1,162 @@
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/smoke/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-smoke.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-smoke-opt.log
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_ring_buffer.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/blinky/app/apps/blinky/blinky.elf
+Target successfully built: targets/blinky
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-blinky.log
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-smoke-native.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/sched/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-sched.log
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-sched-native.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/sched-opt/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-sched-opt.log
+Archiving @apache-mynewt-core_sys_sysview_vendor.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/sched-trace/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-trace
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-sched-trace.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-lifecycle.log
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-lifecycle-native.log
+Archiving @apache-mynewt-core_sys_sysview_vendor.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/lifecycle-opt/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-lifecycle-opt.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/ipc/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-ipc.log
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/ipc-native/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-ipc-native.log
+Archiving @apache-mynewt-core_sys_sysview_vendor.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/ipc-opt/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-ipc-opt.log
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory/app/apps/memory/memory.elf
+Target successfully built: targets/memory
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-memory.log
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf
+Target successfully built: targets/memory-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-memory-native.log
+Archiving @apache-mynewt-core_sys_sysview_vendor.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory-opt/app/apps/memory/memory.elf
+Target successfully built: targets/memory-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-memory-opt.log
+Archiving @apache-mynewt-core_util_rwlock.a
+Archiving @apache-mynewt-core_util_taskpool.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Executing test: /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Passed tests: [kernel/os/selftest]
+All tests passed
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-selftest.log

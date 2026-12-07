@@ -1,0 +1,1 @@
+PASS core: 35 upstream cases, 17 scheduler events, 29 lifecycle events, 28 IPC events and memory stress on native and two ARM profiles, six diagnostic controls, ABI/map audit

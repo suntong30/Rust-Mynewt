@@ -1,0 +1,8 @@
+# Same target dependency as the upstream unittest target, in Newt list form.
+pkg.name: targets/unittest
+pkg.type: target
+pkg.deps:
+    - "@apache-mynewt-core/sys/sysinit"
+pkg.lflags:
+    # The pinned native GNU ld expands % to the actual test ELF path.
+    - '-Wl,-Map=%.map'

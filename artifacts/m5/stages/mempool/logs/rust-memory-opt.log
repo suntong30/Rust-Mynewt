@@ -1,0 +1,14 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust' && newt -j 6 build memory-opt
+Building target targets/memory-opt
+Using overlay targets/memory-opt/local.overlay.yml
+Compiling apps/memory/src/main.c
+Archiving apps_memory.a
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing integration/marker/./build.py
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust/bin/targets/memory-opt/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust/bin/targets/memory-opt/app/apps/memory/memory.elf
+Target successfully built: targets/memory-opt
+
+exit=0

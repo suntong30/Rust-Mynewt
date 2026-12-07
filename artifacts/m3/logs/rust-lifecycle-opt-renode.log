@@ -1,0 +1,116 @@
+$ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/lifecycle-opt/renode/renode.config' '/root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/lifecycle-opt/renode/run.resc'
+20:07:38.3963 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+Renode, version 1.16.1 (d66b0c2a-202602160923)
+
+
+(monitor) i @/root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/lifecycle-opt/renode/run.resc
+
+20:07:38.5655 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/lifecycle-opt/renode/run.resc
+20:07:38.5808 [INFO] System bus created.
+20:07:39.3597 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/lifecycle-opt/renode/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+20:07:39.4213 [INFO] sysbus: Loading block of 75808 bytes length at 0x0.
+20:07:39.4236 [INFO] sysbus: Loading block of 92 bytes length at 0x12820.
+20:07:39.4237 [INFO] sysbus: Loading block of 14644 bytes length at 0x1287C.
+20:07:39.4237 [INFO] sysbus: Loading block of 4 bytes length at 0x1287C.
+20:07:39.4237 [INFO] sysbus: Loading block of 1672 bytes length at 0x20000000.
+20:07:39.8835 [INFO] cpu: Guessing VectorTableOffset value to be 0xC000.
+20:07:39.8930 [INFO] machine-0: Machine started.
+20:07:39.9207 [WARNING] sysbus: [cpu: 0xC77E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+20:07:39.9210 [WARNING] sysbus: [cpu: 0xC77E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000. (5)
+20:07:39.9211 [WARNING] sysbus: [cpu: 0xC8AE] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000104, returning 0x00000000.
+20:07:39.9211 [WARNING] sysbus: [cpu: 0xC8E0] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+20:07:39.9244 [WARNING] sysbus: [cpu: 0xC6C6] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+20:07:39.9284 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+20:07:39.9343 [WARNING] wdt: Write to a dummy implementation of the Config register, value: 0x1
+20:07:39.9433 [WARNING] timer0: Unhandled write to offset 0x508 (BitMode), value 0x3.
+20:07:39.9493 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+20:07:39.9494 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+20:07:39.9494 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+20:07:39.9494 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+20:07:39.9556 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-15, 20-31] when writing value 0xFFFFFFFF.
+20:07:39.9560 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1-15, 20-31] when writing value 0xFFFFFFFF. Tags: OVRFLW (0x1), RESERVED (0x3FFF).
+20:07:39.9580 [WARNING] sysbus: [cpu: 0x1145C] ReadDoubleWord from non existing peripheral at 0xE0001000.
+20:07:39.9582 [WARNING] sysbus: [cpu: 0x11468] WriteDoubleWord to non existing peripheral at 0xE0001000, value 0x1.
+20:07:39.9583 [WARNING] sysbus: [cpu: 0xD5F0] ReadDoubleWord from non existing peripheral at 0xE0001004.
+20:07:40.1454 [INFO] machine-0: Machine paused.
+20:07:40.1468 [INFO] machine-0: Machine resumed.
+20:07:40.3477 [INFO] machine-0: Machine paused.
+0x00000000
+
+0x00000001
+
+0x00000018
+
+0x00000014
+
+0x0000001D
+
+0x00000001
+
+0x00000002
+
+0x00000003
+
+0x00000004
+
+0x00000005
+
+0x00000006
+
+0x00000007
+
+0x00000008
+
+0x00000009
+
+0x0000000A
+
+0x0000000B
+
+0x0000000C
+
+0x0000000D
+
+0x0000000E
+
+0x0000000F
+
+0x0000000B
+
+0x00000010
+
+0x0000000C
+
+0x0000000D
+
+0x0000000E
+
+0x0000000F
+
+0x0000000B
+
+0x00000010
+
+0x0000000C
+
+0x0000000D
+
+0x0000000E
+
+0x0000000F
+
+0x00000010
+
+0x00000011
+
+0x00000000
+
+0x00000000
+
+0x00000000
+
+Renode is quitting
+
+20:07:40.3811 [INFO] machine-0: Disposed.
+
+exit=0

@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=mempool scripts/run.py c ipc-native
+$ cd '/root/开源贡献/rust-mynewt/.work/m5/c' && newt -j 6 build ipc-native
+Building target targets/ipc-native
+Using overlay targets/ipc-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/ipc-native/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/stages/mempool/logs/c-ipc-native.log

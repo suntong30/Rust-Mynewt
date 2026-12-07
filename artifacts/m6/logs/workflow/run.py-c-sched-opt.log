@@ -1,0 +1,10 @@
+$ scripts/run.py c sched-opt
+Building target targets/sched-opt
+Using overlay targets/sched-opt/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/sched-opt/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-sched-opt.log

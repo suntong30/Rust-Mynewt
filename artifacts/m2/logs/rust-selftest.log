@@ -1,0 +1,12 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m2/rust' && newt -j 6 test @apache-mynewt-core/kernel/os
+Using overlay targets/unittest/local.overlay.yml
+Testing package @apache-mynewt-core/kernel/os/selftest
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/unittest/kernel_os_selftest/rust-abi    Finished `dev` profile [optimized + debuginfo] target(s) in 0.01s
+
+Executing test: /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Passed tests: [kernel/os/selftest]
+All tests passed
+
+exit=0

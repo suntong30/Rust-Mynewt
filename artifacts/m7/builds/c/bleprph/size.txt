@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+ 133918	   1768	  26864	 162550	  27af6	/root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf

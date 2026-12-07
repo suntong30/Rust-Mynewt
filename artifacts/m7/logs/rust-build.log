@@ -1,0 +1,18 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/rust' && newt -j 6 --overlay newlib.overlay.yml build bleprph
+Building target targets/bleprph
+Using overlay targets/bleprph/local.overlay.yml
+Using overlay newlib.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Archiving @apache-mynewt-core_mgmt_imgmgr.list
+Archiving @apache-mynewt-core_sys_config.list
+Archiving @apache-mynewt-core_sys_id.list
+Archiving @apache-mynewt-core_sys_log_full.list
+Archiving @apache-mynewt-core_sys_stats_full.list
+Executing integration/marker/./build.py
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf
+Target successfully built: targets/bleprph
+
+exit=0

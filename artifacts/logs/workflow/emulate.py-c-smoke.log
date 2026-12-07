@@ -1,0 +1,2 @@
+$ scripts/emulate.py c smoke
+PASS Renode c/smoke: ['0x1'] (/root/开源贡献/rust-mynewt/artifacts/logs/c-smoke-renode.log)

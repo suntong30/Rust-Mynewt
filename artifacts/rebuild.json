@@ -1,0 +1,77 @@
+{
+  "fresh-c-blinky": {
+    "command": "scripts/run.py c blinky",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b"
+  },
+  "fresh-c-smoke": {
+    "command": "scripts/run.py c smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "8f24d6932f890da4dbc19037c85ee77fb2ca859f3163fbabd6fc66fc7bfe5f31"
+  },
+  "fresh-rust-smoke": {
+    "command": "scripts/run.py rust smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "5fcc70ee2f052665174ed88ae7aad282ce6380248dbc38b1c78623fec50ad381"
+  },
+  "fresh-c-smoke-opt": {
+    "command": "scripts/run.py c smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "da0b33f762e9cb46b2084b7e82b11275cd71caa0d283e01ed452d1cd817b3bea"
+  },
+  "fresh-rust-smoke-opt": {
+    "command": "scripts/run.py rust smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "b3adad93b026b7f5af6c43c81fa37c57368ad3679cdb2b71a4005f5b9086a5cd"
+  },
+  "native-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "native-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "rust-source-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-rust-detected": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 252,
+    "expected": "trap"
+  },
+  "header-mismatch-detected": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 1,
+    "expected": "layout"
+  },
+  "restored-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  }
+}

@@ -1,0 +1,7 @@
+pkg.name: apps/kernel_smoke
+pkg.type: app
+pkg.deps:
+    - "@apache-mynewt-core/kernel/os"
+    - "@apache-mynewt-core/sys/console/stub"
+    - "@apache-mynewt-core/sys/log/stub"
+    - integration/marker

@@ -1,0 +1,10 @@
+$ scripts/run.py rust host-test
+running 2 tests
+test tests::marker_preserves_bits_across_rotation ... ok
+test tests::marker_uses_the_configured_tick_rate ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m4/logs/rust-host-test.log

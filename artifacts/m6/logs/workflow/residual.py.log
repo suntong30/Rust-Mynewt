@@ -1,0 +1,2 @@
+$ scripts/residual.py
+PASS 21 candidate source/object/map and adapter allowlists; original GCC ABI flags match

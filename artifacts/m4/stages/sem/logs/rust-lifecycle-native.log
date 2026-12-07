@@ -1,0 +1,11 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m4/stages/sem/rust' && newt -j 6 build lifecycle-native
+Building target targets/lifecycle-native
+Using overlay targets/lifecycle-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m4/stages/sem/rust/bin/targets/lifecycle-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m4/stages/sem/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle-native
+
+exit=0

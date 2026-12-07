@@ -1,0 +1,12 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m2/rust' && newt -j 6 build sched
+Building target targets/sched
+Using overlay targets/sched/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.01s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/sched/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m2/rust/bin/targets/sched/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched
+
+exit=0

@@ -1,0 +1,12 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust' && newt -j 6 build smoke-native
+Building target targets/smoke-native
+Using overlay targets/smoke-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.41s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust/bin/targets/smoke-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-native
+
+exit=0

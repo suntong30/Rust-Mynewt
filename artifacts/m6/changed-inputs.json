@@ -1,0 +1,198 @@
+{
+  "baseline": "artifacts/m5/toolchain.json",
+  "candidate": "artifacts/m6/toolchain.json",
+  "build_inputs": {
+    "abi/core.h": {
+      "m5": null,
+      "m6": "547cdcddd429f69c3294619fce12e73ca93b198a7c200f7d19a6122c57c90216"
+    },
+    "abi/ownership.json": {
+      "m5": "49d8261433d5ba67426354834c46953ff399073d788a2d4fd4fc43e0bc448884",
+      "m6": "ad4a52db824e7effe84a99974c84a1a03cb1b76651592a329942b49bd3e6ea4f"
+    },
+    "abi/probe.h": {
+      "m5": "099faa9f3c5b335bc3aa6d5ec8401748f4740b36ea31c7ffd28698bdb854572d",
+      "m6": "df3a8685e86b7cbdc9c44725c0c6c2c352e04816b1e61321cc57fe496548b72a"
+    },
+    "apps/core_test/pkg.yml": {
+      "m5": null,
+      "m6": "628acac76b9920b55776132ca165f67eac2f7546d7ee59e2bcabef3d0f2fbf84"
+    },
+    "apps/core_test/src/arch/cortex_m4/registers.s": {
+      "m5": null,
+      "m6": "f070794f655d0e8381eb7358f9278bd0fce8ecb4a8ae4abf1c2d3a24a10d7f25"
+    },
+    "apps/core_test/src/main.c": {
+      "m5": null,
+      "m6": "fb39eef218214719909fcb2bd62ba271d40259ff84481185a45d6c4ee5e60103"
+    },
+    "rust/Cargo.toml": {
+      "m5": "16736a8955669924e932e2c142211c21c0d024a0b380d618be53880973bd73cf",
+      "m6": "25a71f2cdacf52485d006bca74dc19677950bbd5ea0a63f426c07d45a9050082"
+    },
+    "rust/src/cortex_m4.rs": {
+      "m5": null,
+      "m6": "262f288fed781d26d8132e0fc1ef9bd4eb80a3473ec5c552949518c1df2aca45"
+    },
+    "rust/src/cputime.rs": {
+      "m5": null,
+      "m6": "547f0df3488a84a4ad8332a042d5b7c16c59c81c29a7c51559268a7f64986daa"
+    },
+    "rust/src/device.rs": {
+      "m5": null,
+      "m6": "bfc2d9b72f6ef6ebbd4bed6d21513fc5a19a033c9d077307346f9bb62673ec07"
+    },
+    "rust/src/endian.rs": {
+      "m5": null,
+      "m6": "46a40b47067a323001822500795d03816f91c5e7f7e623292216586343bdeea5"
+    },
+    "rust/src/heap.rs": {
+      "m5": null,
+      "m6": "aa2c0d02f7800ba12572f00b401a79dc9765c77fdbd846b38a1f2537cce21a59"
+    },
+    "rust/src/init.rs": {
+      "m5": null,
+      "m6": "00d1c6318b37b8acdb99fadb4db5e737f4ea5d8d0cf57b8e518c7ff726562c28"
+    },
+    "rust/src/lib.rs": {
+      "m5": "8980930a9941fafd6366b442386b79b9cd638ee9ce0c53da84d042209d2fc271",
+      "m6": "b18cc1c54c165598ac7d273af53964041c1a094e422e0f687968931effac3628"
+    },
+    "rust/src/mempool.rs": {
+      "m5": "d820fe0a82de84649f541cd84469cf20dd3448caf8bcccdd2892fd23ccb18ebf",
+      "m6": "5f9ce928e68e35e8bbd6a6e88d6a99aac0ec12a70b8f7bf747e974c63f556ea1"
+    },
+    "rust/src/msys.rs": {
+      "m5": "653f95eca3cf219bfed2da2db9aa99323509c5767fe13227650a5fb074ace5ef",
+      "m6": "2cddb5209f7fa06afc2e0568ceaa9814fc004b57f6d03b7185b000d18b40b2f9"
+    },
+    "rust/src/sanity.rs": {
+      "m5": null,
+      "m6": "c4fd1184e2cd144ca43039c7004837fa83044dd3697375775372b89a38461633"
+    },
+    "rust/src/sched.rs": {
+      "m5": "e9aa85f6ac28f332e0355413b54f186f74eba8d2fae8c13af0444569a44f0a38",
+      "m6": "c662aecd3655b0e15905bcda50e5a8f35bc8c99d70caa3d2d6d9ab42a3724cc8"
+    },
+    "rust/src/stacktrace.rs": {
+      "m5": null,
+      "m6": "8964579dfbec61800ce192b64a2f43affdf6c665e8d10676c764bb392dcad831"
+    },
+    "scripts/abi.py": {
+      "m5": "61e2dc8ef4ff6a8571b2793a98bfa6efc12925d61ac16ca387ce477a1e40b4d4",
+      "m6": "aab5c96416dcd3b99d02a30a0a5ef0a33abec1a6d18ecd03b46d97ef1d500b8f"
+    },
+    "scripts/audit.py": {
+      "m5": "64bdf4b0ffb4d6b8448b76a97468c8eea69b01cfd4e8844af5517b63db0e3772",
+      "m6": "e1638b104e1519452ef3358823f22781173fb75bc9fde713d5009e9bfb74af65"
+    },
+    "scripts/check-core.py": {
+      "m5": null,
+      "m6": "f98d2a7644a0bad372bd3a43a6b51a7d9a965120aa70ae577202a0c7e4362a7e"
+    },
+    "scripts/check-memory-diagnostics.py": {
+      "m5": "f8fed397e8cce7d67b3fa87b23d3dffb2923fc8562d62002f876afdfa18528ab",
+      "m6": "bc429feffbc342e9a9f1919323e8026d72b0c176af53b35752788934135aaf76"
+    },
+    "scripts/check-rebuild.py": {
+      "m5": "3247576b70c42f3d9ea0ae16ad6e264e6c30ccb4d2ac56cfa53dbcc586edfc45",
+      "m6": "3745a2a7760c5f07961709f714f9b70fee52e11c1ae8e482080dbcab0977fd2c"
+    },
+    "scripts/check-stage.py": {
+      "m5": "44a2cbaa3a011ac13d741ab625d0a837fb0506dffdbcdd213cc98d50910cc8b3",
+      "m6": "406b2e84ccde0bd3503d6d6e04f410e5d5c92e016adae0bc3e0066f65a97b706"
+    },
+    "scripts/common.py": {
+      "m5": "5777a6bf2cb53f3c6c1c47d8325be2fb49046337eefc1345b7ac1bfc7f291ed3",
+      "m6": "202b55e1cf98f7314216f071779d3c0855db77e59ef28dfbd2c53b2207e71ead"
+    },
+    "scripts/emulate.py": {
+      "m5": "4366e30f3f135f0b22f25a1091b2667e38d01e8c1a0b071b13f4233fd3ff92d8",
+      "m6": "7aa2925f3225d56ed9960076c48209b9ca97f97c6cfd2b059e7505d78cd436a0"
+    },
+    "scripts/inventory.py": {
+      "m5": "3361b2ac87691531a46ef2e7f067be77923d975490e26e67e0f2d256d0e17e76",
+      "m6": "d4723bc6244dca251931769e0f37c5b8ef663f17866c4c7f729f832ef06b9aed"
+    },
+    "scripts/residual.py": {
+      "m5": null,
+      "m6": "03289534e8aa7d65814598799f4d671c6c01007bc3e31f725d665644119be498"
+    },
+    "scripts/run.py": {
+      "m5": "789b074439b20957abed26deca4dd4234079906c57bae04084cd731081b3e43b",
+      "m6": "e114704a89325b3c5c952ededf1b1971cbb2fa8bf89ce5070e789f0541c684e5"
+    },
+    "scripts/unsafe-inventory.py": {
+      "m5": "51ae178660e033b5948570d7c1ea3bb1beb8f6bcc9cab11e8d53adbd35434c10",
+      "m6": "fe622ea2b7f1c383ca2911594121f95cd3180dc7ab0fa8e7f65aa363d0c4e2ba"
+    },
+    "scripts/verify.py": {
+      "m5": "274eb3ccf39b9f83bde0bdb58250558762b4e7eb8aa86cab3db6cbc6b50d9227",
+      "m6": "34038040ee4cfbed1d2dec337ee99e999a1fb288507888ea0f0ac70fee27223f"
+    },
+    "targets/core-check-native/pkg.yml": {
+      "m5": null,
+      "m6": "4d05aa5a293c60ac32acecd0d6c3e50dfb2f237718a89db1f9816c14bcfeba0c"
+    },
+    "targets/core-check-native/syscfg.yml": {
+      "m5": null,
+      "m6": "eb76cf9a4d8dab46616800cb77dabc889be2beb44124781d2d276eaf86822341"
+    },
+    "targets/core-check-native/target.yml": {
+      "m5": null,
+      "m6": "5da0bd06a8ad95daba01026fb2367c1f2485ceeb50c66ed0311375fe7312c22e"
+    },
+    "targets/core-check-opt/pkg.yml": {
+      "m5": null,
+      "m6": "5827ef3cd87ac1eb04ba392adaf0d6accd21654f27fe59d4f54c11f496a7e2b8"
+    },
+    "targets/core-check-opt/syscfg.yml": {
+      "m5": null,
+      "m6": "a47ef4c7ae2cdf54fd335e511d8a4f91e26e995261377d0b5875753463d6404f"
+    },
+    "targets/core-check-opt/target.yml": {
+      "m5": null,
+      "m6": "407f0625430c838426abbec89e7b6dc5f414df3eaac8b932443a37146237f7ed"
+    },
+    "targets/core-check/pkg.yml": {
+      "m5": null,
+      "m6": "4f779bf0600e6df6605b844f57602af9ec5d91d54e27f0f07d838f1a92878130"
+    },
+    "targets/core-check/syscfg.yml": {
+      "m5": null,
+      "m6": "a47ef4c7ae2cdf54fd335e511d8a4f91e26e995261377d0b5875753463d6404f"
+    },
+    "targets/core-check/target.yml": {
+      "m5": null,
+      "m6": "8c4783cb63c123258567553c0f5beeb57c44b941fbef769f699d21efc67dafc7"
+    },
+    "variants/rust/core.overlay.yml": {
+      "m5": null,
+      "m6": "77c1cd3a212a7b5fe7f40c3cf2a4b055feac9a10ba69f148aaaf44c40b45ab69"
+    },
+    "variants/rust/marker/build.py": {
+      "m5": "dc090165dcf469b6f4fc42094cc9e5aedc2f9867ce0e74e91ce0a0f214f68b79",
+      "m6": "fade4dcea3f78a50e11ab1d22893d842baaa9e85b0d6ff23daa5e0f8bcef03ef"
+    },
+    "variants/rust/marker/include/core_platform.h": {
+      "m5": null,
+      "m6": "107c96747efbdbd444bd136ce4e5eef765df638dc3911c29f1816242a850d86d"
+    },
+    "variants/rust/marker/src/core_platform.c": {
+      "m5": null,
+      "m6": "7c92e60b55617faed9cbd9a0f07bded8d59d46c137375e2079f506a8d0a7b5d0"
+    },
+    "variants/rust/target.overlay.yml": {
+      "m5": "68bb31fcaeb2b5d8d7c160f8226e5523e770f74741dfe29bf85ea27a07462301",
+      "m6": "77c1cd3a212a7b5fe7f40c3cf2a4b055feac9a10ba69f148aaaf44c40b45ab69"
+    }
+  },
+  "documentation": [
+    ".gitignore",
+    "README.md",
+    "docs/BASELINE.md",
+    "docs/MODULES.md",
+    "docs/PROGRESS.md",
+    "docs/M6-AUDIT.md"
+  ]
+}

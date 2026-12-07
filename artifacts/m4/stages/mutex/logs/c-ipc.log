@@ -1,0 +1,9 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m4/c' && newt -j 6 build ipc
+Building target targets/ipc
+Using overlay targets/ipc/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/ipc/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc
+
+exit=0

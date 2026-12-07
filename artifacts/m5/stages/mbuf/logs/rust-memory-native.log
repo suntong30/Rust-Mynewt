@@ -1,0 +1,13 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust' && newt -j 6 build memory-native
+Building target targets/memory-native
+Using overlay targets/memory-native/local.overlay.yml
+Compiling apps/memory/src/main.c
+Archiving apps_memory.a
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust/bin/targets/memory-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust/bin/targets/memory-native/app/apps/memory/memory.elf
+Target successfully built: targets/memory-native
+
+exit=0

@@ -1,0 +1,5 @@
+# The native debug GCC's -Og diagnoses tlv.c's checked out-parameter.
+# Use the firmware's -Os for this dependency in both native application tests.
+pkgs:
+    "@mcuboot/boot/bootutil":
+        pkg.cflags: [-Os]

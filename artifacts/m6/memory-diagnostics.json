@@ -1,0 +1,38 @@
+{
+  "c/poison": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=poison /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "*p == os_mem_poison",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/c-memory-poison.log"
+  },
+  "c/guard": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=guard /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "*tgt == OS_MEMPOOL_GUARD_PATTERN",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/c-memory-guard.log"
+  },
+  "c/duplicate": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=duplicate /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "block != (struct os_memblock *)block_addr",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/c-memory-duplicate.log"
+  },
+  "rust/poison": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=poison /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "Mynewt kernel invariant",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/rust-memory-poison.log"
+  },
+  "rust/guard": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=guard /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "Mynewt kernel invariant",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/rust-memory-guard.log"
+  },
+  "rust/duplicate": {
+    "command": "RUST_MYNEWT_MEMORY_FAULT=duplicate /root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf",
+    "exit": -6,
+    "diagnostic": "Mynewt kernel invariant",
+    "log": "/root/\u5f00\u6e90\u8d21\u732e/rust-mynewt/artifacts/m6/logs/rust-memory-duplicate.log"
+  }
+}

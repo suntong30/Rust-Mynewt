@@ -1,0 +1,10 @@
+$ MYNEWT_M3_STAGE=time scripts/run.py c lifecycle
+Building target targets/lifecycle
+Using overlay targets/lifecycle/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m3/c/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m3/stages/time/logs/c-lifecycle.log

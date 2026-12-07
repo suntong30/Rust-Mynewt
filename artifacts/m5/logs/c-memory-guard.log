@@ -1,0 +1,4 @@
+$ RUST_MYNEWT_MEMORY_FAULT=guard /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/memory-native/app/apps/memory/memory.elf
+memory.elf: repos/apache-mynewt-core/kernel/os/src/os_mempool.c:109: os_mempool_guard_check: Assertion `*tgt == OS_MEMPOOL_GUARD_PATTERN' failed.
+
+exit=-6

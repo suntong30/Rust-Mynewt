@@ -1,0 +1,22 @@
+
+/root/开源贡献/rust-mynewt/.work/m4/stages/sem/rust/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c2e4 <PendSV_Handler>:
+    c2e4:	4b17      	ldr	r3, [pc, #92]	; (c344 <os_default_irq_asm+0x2a>)
+    c2e6:	681a      	ldr	r2, [r3, #0]
+    c2e8:	4b17      	ldr	r3, [pc, #92]	; (c348 <os_default_irq_asm+0x2e>)
+    c2ea:	6819      	ldr	r1, [r3, #0]
+    c2ec:	4291      	cmp	r1, r2
+    c2ee:	bf08      	it	eq
+    c2f0:	4770      	bxeq	lr
+    c2f2:	f3ef 8c09 	mrs	ip, PSP
+    c2f6:	e92c 0ff0 	stmdb	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c2fa:	f8c1 c000 	str.w	ip, [r1]
+    c2fe:	601a      	str	r2, [r3, #0]
+    c300:	f8d2 c000 	ldr.w	ip, [r2]
+    c304:	e8bc 0ff0 	ldmia.w	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c308:	f38c 8809 	msr	PSP, ip
+    c30c:	4770      	bx	lr

@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  26544	    628	 113368	 140540	  224fc	/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory-opt/app/apps/memory/memory.elf

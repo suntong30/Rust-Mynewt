@@ -1,0 +1,4 @@
+$ cd /tmp/tmpui_er62r && '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf'
+lifecycle failure at 261, events=6
+
+exit=-4

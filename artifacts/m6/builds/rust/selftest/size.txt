@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+ 158083	   5328	1220488	1383899	 151ddb	/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf

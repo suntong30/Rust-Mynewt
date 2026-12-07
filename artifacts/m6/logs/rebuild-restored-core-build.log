@@ -1,0 +1,12 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust' && newt -j 6 build core-check-native
+Building target targets/core-check-native
+Using overlay targets/core-check-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.55s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/core-check-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/core-check-native/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check-native
+
+exit=0

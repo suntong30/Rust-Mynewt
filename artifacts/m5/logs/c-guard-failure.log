@@ -1,0 +1,4 @@
+$ RUST_MYNEWT_TEST_BAD_GUARD=1 /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+scheduler_test.elf: repos/apache-mynewt-core/kernel/os/src/os_sched.c:75: os_sched_ctx_sw_hook: Assertion `stack[i] == OS_STACK_PATTERN' failed.
+
+exit=-6

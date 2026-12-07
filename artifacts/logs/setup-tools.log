@@ -1,0 +1,19 @@
+apache-mynewt-core 5501b24b427b9893a119c695050ca0d6689be9a9
+nordic-nrfx 1b7bedb5c7f379a3ec3ece851796e94d7e5d0b2c
+arm-CMSIS_5 2b7495b8535bdcb306dac29b9ded4cfb679d7e5c
+mcuboot 725d63c9d5bc1bb572d802e7a768daf504186daf
+mbedtls 068ff080b369adfac81509f9b57b2afabaf82dc5
+newt dd1194d9db76b640ce2093281433f03c475e3363
+blinky f452aa962e5541404e21d41d5887df854e4dd2a8
+SHA256 9e9b755d63b36acf30c12a9a3fc379243714c1c6d3dd72861da637f336ebb35b go1.25.5.tar.gz
+SHA256 20a06e644b0d9bd2fbdbfd52d42540bdde820ea7df86e92e533c073da0cdd43c rustup-init
+info: syncing channel updates for '1.86.0-x86_64-unknown-linux-gnu'
+
+  1.86.0-x86_64-unknown-linux-gnu unchanged - rustc 1.86.0 (05f9846f8 2025-03-31)
+
+info: component 'rust-std' for target 'thumbv7em-none-eabi' is up to date
+     Ignored package `bindgen-cli v0.71.1` is already installed, use --force to override
+SHA256 8bbd6143ffe1b830381b795f60030687c62840a6dde7edd15baa73e58d2a5ee5 universal-ctags.deb
+SHA256 e00a073034c202face868928bb4fca7ec7fe417e1d463da6c8e2cec4c39ac641 jansson.deb
+SHA256 00e113cdbd0f5354cf2f64bbe3f5a070d8958409542fca66e45ac97d982938c0 renode.tar.gz
+SHA256 e5249c6a4a4bc66adbf644b97cff3b497cfdb9727eac0b3f77be576d2edd7db4 NRF52840.svd.gz

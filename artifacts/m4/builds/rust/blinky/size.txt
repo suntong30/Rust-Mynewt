@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  23428	    612	   9088	  33128	   8168	/root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/blinky/app/apps/blinky/blinky.elf

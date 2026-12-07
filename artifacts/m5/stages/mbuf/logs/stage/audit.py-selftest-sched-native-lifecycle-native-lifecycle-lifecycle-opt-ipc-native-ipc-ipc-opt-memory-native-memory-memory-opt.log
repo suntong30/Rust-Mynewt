@@ -1,0 +1,13 @@
+$ MYNEWT_KERNEL_STAGE=mbuf scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt memory-native memory memory-opt
+selftest 72 live Rust kernel exports, 210 Newt objects
+sched-native 60 live Rust kernel exports, 166 Newt objects
+lifecycle-native 71 live Rust kernel exports, 167 Newt objects
+lifecycle 60 live Rust kernel exports, 240 Newt objects
+lifecycle-opt 61 live Rust kernel exports, 244 Newt objects
+ipc-native 62 live Rust kernel exports, 167 Newt objects
+ipc 48 live Rust kernel exports, 240 Newt objects
+ipc-opt 51 live Rust kernel exports, 244 Newt objects
+memory-native 77 live Rust kernel exports, 167 Newt objects
+memory 71 live Rust kernel exports, 240 Newt objects
+memory-opt 73 live Rust kernel exports, 244 Newt objects
+PASS mbuf: ELF/map, 103 archive exports, static heads, source exclusion and target ABI

@@ -1,0 +1,3 @@
+syscfg.vals:
+    OS_CTX_SW_STACK_CHECK: 1
+    OS_CRASH_STACKTRACE: 1

@@ -1,0 +1,442 @@
+{
+  "kernel_package": "@apache-mynewt-core_kernel_os.a",
+  "allowed_common_c": [
+    "endian.c",
+    "os.c",
+    "os_cputime.c",
+    "os_cputime_1mhz.c",
+    "os_cputime_high.c",
+    "os_cputime_pwr2.c",
+    "os_dev.c",
+    "os_error.c",
+    "os_heap.c",
+    "os_sanity.c",
+    "os_stacktrace.c"
+  ],
+  "allowed_arch": {
+    "arm": [
+      "arch/cortex_m4/os_arch_arm.c",
+      "arch/cortex_m4/os_fault.c",
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s"
+    ],
+    "native": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s"
+    ]
+  },
+  "smoke_marker": "rust_mynewt_marker",
+  "replaced_c_providers": [
+    "os_sched.o",
+    "os_task.o",
+    "os_time.o",
+    "os_callout.o",
+    "os_sem.o",
+    "os_mutex.o",
+    "os_eventq.o",
+    "os_mempool.o",
+    "os_mbuf.o",
+    "os_msys.o"
+  ],
+  "required_core_examples": [
+    "g_current_task",
+    "g_os_run_list",
+    "g_os_sleep_list",
+    "os_sched_ctx_sw_hook",
+    "os_pkg_init",
+    "os_task_init",
+    "os_time_get",
+    "os_sem_pend"
+  ],
+  "required_arm_examples": [
+    "SVC_Handler",
+    "PendSV_Handler",
+    "os_arch_save_sr",
+    "os_arch_restore_sr",
+    "memcpy",
+    "memset"
+  ],
+  "modules": {
+    "os_sched.c": {
+      "functions": [
+        "os_sched",
+        "os_sched_ctx_sw_hook",
+        "os_sched_get_current_task",
+        "os_sched_insert",
+        "os_sched_next_task",
+        "os_sched_os_timer_exp",
+        "os_sched_remove",
+        "os_sched_resort",
+        "os_sched_resume",
+        "os_sched_set_current_task",
+        "os_sched_sleep",
+        "os_sched_suspend",
+        "os_sched_wakeup",
+        "os_sched_wakeup_ticks"
+      ],
+      "data": [
+        "g_current_task",
+        "g_os_last_ctx_sw_time",
+        "g_os_run_list",
+        "g_os_sleep_list"
+      ]
+    },
+    "os_task.c": {
+      "functions": [
+        "os_task_count",
+        "os_task_info_get",
+        "os_task_info_get_next",
+        "os_task_init",
+        "os_task_remove",
+        "os_task_stacktop_get"
+      ],
+      "data": [
+        "g_os_task_list",
+        "g_task_id"
+      ]
+    },
+    "os_time.c": {
+      "functions": [
+        "os_get_uptime",
+        "os_get_uptime_usec",
+        "os_gettimeofday",
+        "os_settimeofday",
+        "os_time_advance",
+        "os_time_change_listen",
+        "os_time_change_remove",
+        "os_time_delay",
+        "os_time_get",
+        "os_time_is_set",
+        "os_time_ms_to_ticks",
+        "os_time_ticks_to_ms"
+      ],
+      "data": [
+        "g_os_time"
+      ]
+    },
+    "os_callout.c": {
+      "functions": [
+        "os_callout_init",
+        "os_callout_remaining_ticks",
+        "os_callout_reset",
+        "os_callout_stop",
+        "os_callout_tick",
+        "os_callout_wakeup_ticks"
+      ],
+      "data": [
+        "g_callout_list"
+      ]
+    },
+    "os_sem.c": {
+      "functions": [
+        "os_sem_init",
+        "os_sem_pend",
+        "os_sem_release"
+      ],
+      "data": []
+    },
+    "os_mutex.c": {
+      "functions": [
+        "os_mutex_init",
+        "os_mutex_pend",
+        "os_mutex_release"
+      ],
+      "data": []
+    },
+    "os_eventq.c": {
+      "functions": [
+        "os_eventq_designate",
+        "os_eventq_dflt_get",
+        "os_eventq_get",
+        "os_eventq_get_no_wait",
+        "os_eventq_init",
+        "os_eventq_inited",
+        "os_eventq_loop",
+        "os_eventq_poll",
+        "os_eventq_put",
+        "os_eventq_remove",
+        "os_eventq_run",
+        "os_eventq_task_handler"
+      ],
+      "data": []
+    },
+    "os_mempool.c": {
+      "functions": [
+        "os_memblock_from",
+        "os_memblock_get",
+        "os_memblock_put",
+        "os_memblock_put_from_cb",
+        "os_mempool_clear",
+        "os_mempool_ext_init",
+        "os_mempool_get",
+        "os_mempool_info_get_next",
+        "os_mempool_init",
+        "os_mempool_is_sane",
+        "os_mempool_module_init",
+        "os_mempool_unregister"
+      ],
+      "data": [
+        "g_os_mempool_list"
+      ]
+    },
+    "os_mbuf.c": {
+      "functions": [
+        "os_mbuf_adj",
+        "os_mbuf_append",
+        "os_mbuf_appendfrom",
+        "os_mbuf_cmpf",
+        "os_mbuf_cmpm",
+        "os_mbuf_concat",
+        "os_mbuf_copydata",
+        "os_mbuf_copyinto",
+        "os_mbuf_dup",
+        "os_mbuf_extend",
+        "os_mbuf_free",
+        "os_mbuf_free_chain",
+        "os_mbuf_get",
+        "os_mbuf_get_pkthdr",
+        "os_mbuf_len",
+        "os_mbuf_off",
+        "os_mbuf_pack_chains",
+        "os_mbuf_pool_init",
+        "os_mbuf_prepend",
+        "os_mbuf_prepend_pullup",
+        "os_mbuf_pullup",
+        "os_mbuf_trim_front",
+        "os_mbuf_widen",
+        "os_mqueue_get",
+        "os_mqueue_init",
+        "os_mqueue_put"
+      ],
+      "data": []
+    },
+    "os_msys.c": {
+      "functions": [
+        "os_msys_count",
+        "os_msys_get",
+        "os_msys_get_pkthdr",
+        "os_msys_init",
+        "os_msys_num_free",
+        "os_msys_register",
+        "os_msys_reset"
+      ],
+      "data": [],
+      "selftest_functions": [
+        "get_msys_pool_list"
+      ]
+    }
+  },
+  "core_modules": {
+    "endian.c": {
+      "functions": [
+        "get_be16",
+        "get_be24",
+        "get_be32",
+        "get_be64",
+        "get_le16",
+        "get_le24",
+        "get_le32",
+        "get_le64",
+        "put_be16",
+        "put_be24",
+        "put_be32",
+        "put_be64",
+        "put_le16",
+        "put_le24",
+        "put_le32",
+        "put_le64",
+        "swap_buf",
+        "swap_in_place"
+      ],
+      "data": []
+    },
+    "os.c": {
+      "functions": [
+        "os_idle_task",
+        "os_init",
+        "os_init_idle_task",
+        "os_pkg_init",
+        "os_reboot",
+        "os_start",
+        "os_started",
+        "os_system_reset"
+      ],
+      "data": [
+        "g_idle_task",
+        "g_os_idle_ctr",
+        "g_os_main_task",
+        "g_os_started"
+      ]
+    },
+    "os_cputime.c": {
+      "rtc_omit": ["os_cputime_delay_nsecs"],
+      "functions": [
+        "os_cputime_delay_nsecs",
+        "os_cputime_delay_ticks",
+        "os_cputime_delay_usecs",
+        "os_cputime_get32",
+        "os_cputime_init",
+        "os_cputime_timer_init",
+        "os_cputime_timer_relative",
+        "os_cputime_timer_start",
+        "os_cputime_timer_stop"
+      ],
+      "data": []
+    },
+    "os_cputime_1mhz.c": {
+      "rtc_omit": ["os_cputime_nsecs_to_ticks", "os_cputime_ticks_to_nsecs"],
+      "functions": [
+        "os_cputime_nsecs_to_ticks",
+        "os_cputime_ticks_to_nsecs"
+      ],
+      "data": []
+    },
+    "os_cputime_high.c": {
+      "functions": [],
+      "data": []
+    },
+    "os_cputime_pwr2.c": {
+      "rtc_functions": ["os_cputime_usecs_to_ticks", "os_cputime_ticks_to_usecs"],
+      "functions": [],
+      "data": []
+    },
+    "os_dev.c": {
+      "functions": [
+        "os_dev_close",
+        "os_dev_create",
+        "os_dev_initialize_all",
+        "os_dev_lookup",
+        "os_dev_open",
+        "os_dev_reset",
+        "os_dev_resume",
+        "os_dev_resume_all",
+        "os_dev_suspend",
+        "os_dev_suspend_all",
+        "os_dev_walk"
+      ],
+      "data": []
+    },
+    "os_error.c": {
+      "functions": [
+        "os_error_to_sys"
+      ],
+      "data": []
+    },
+    "os_heap.c": {
+      "functions": [
+        "os_free",
+        "os_malloc",
+        "os_realloc"
+      ],
+      "data": []
+    },
+    "os_sanity.c": {
+      "functions": [
+        "os_sanity_check_init",
+        "os_sanity_check_register",
+        "os_sanity_check_reset",
+        "os_sanity_init",
+        "os_sanity_run",
+        "os_sanity_task_checkin"
+      ],
+      "data": [
+        "g_os_sanity_check_list",
+        "g_os_sanity_check_mu"
+      ]
+    },
+    "os_stacktrace.c": {
+      "functions": [],
+      "data": [],
+      "stacktrace_functions": [
+        "os_stacktrace"
+      ]
+    },
+    "arch/cortex_m4/os_arch_arm.c": {
+      "functions": [
+        "os_arch_ctx_sw",
+        "os_arch_in_critical",
+        "os_arch_init",
+        "os_arch_os_init",
+        "os_arch_os_start",
+        "os_arch_restore_sr",
+        "os_arch_save_sr",
+        "os_arch_start",
+        "os_arch_task_stack_init",
+        "timer_handler"
+      ],
+      "data": [
+        "os_flags"
+      ]
+    },
+    "arch/cortex_m4/os_fault.c": {
+      "functions": [
+        "__assert_func",
+        "os_default_irq"
+      ],
+      "data": []
+    }
+  },
+  "core_residual": {
+    "arm": [
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s"
+    ],
+    "native": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s"
+    ]
+  },
+  "allowed_platform_symbols": {
+    "arm": {
+      "core_platform.c": [
+        "rust_mynewt_arch_boot",
+        "rust_mynewt_console_blocking",
+        "rust_mynewt_drop_irq_priority",
+        "rust_mynewt_fault_bfar",
+        "rust_mynewt_fault_cfsr",
+        "rust_mynewt_fault_hfsr",
+        "rust_mynewt_fault_icsr",
+        "rust_mynewt_fault_mmfar",
+        "rust_mynewt_idle_trace",
+        "rust_mynewt_pend_nmi",
+        "rust_mynewt_pend_switch",
+        "rust_mynewt_printf",
+        "rust_mynewt_rtt_init",
+        "rust_mynewt_set_priority",
+        "rust_mynewt_set_vector",
+        "rust_mynewt_sysinit_active",
+        "rust_mynewt_trap_divzero"
+      ],
+      "sched_platform.c": [
+        "rust_mynewt_kernel_assert_failed",
+        "rust_mynewt_sched_assert_critical",
+        "rust_mynewt_sched_assert_failed",
+        "rust_mynewt_sched_trace_remove",
+        "rust_mynewt_sched_trace_sleep",
+        "rust_mynewt_sched_trace_wakeup",
+        "rust_mynewt_sysinit_check",
+        "rust_mynewt_task_trace_created"
+      ]
+    },
+    "native": {
+      "core_platform.c": [
+        "rust_mynewt_arch_boot",
+        "rust_mynewt_console_blocking",
+        "rust_mynewt_idle_trace",
+        "rust_mynewt_printf",
+        "rust_mynewt_rtt_init",
+        "rust_mynewt_sysinit_active"
+      ],
+      "sched_platform.c": [
+        "rust_mynewt_kernel_assert_failed",
+        "rust_mynewt_sched_assert_critical",
+        "rust_mynewt_sched_assert_failed",
+        "rust_mynewt_sched_trace_remove",
+        "rust_mynewt_sched_trace_sleep",
+        "rust_mynewt_sched_trace_wakeup",
+        "rust_mynewt_sysinit_check",
+        "rust_mynewt_task_trace_created"
+      ]
+    }
+  }
+}

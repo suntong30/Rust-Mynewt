@@ -1,0 +1,78 @@
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .image_header 00000020  0000c000  0000c000  0000c000  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .interrupts   00000200  0000c020  0000c020  0000c020  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .vector_relocation 00000200  20000000  20000000  00040000  2**0
+                  ALLOC
+  3 .rtt          00000000  20000200  20000200  000306b4  2**0
+                  CONTENTS
+  4 .text         0002199c  0000c220  0000c220  0000c220  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  5 .ARM          00000018  0002dbbc  0002dbbc  0002dbbc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .copy.table   00000024  0002dbd4  0002dbd4  0002dbd4  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  7 .text_ram     00000000  20000200  20000200  000306b4  2**0
+                  CONTENTS
+  8 .data         000004b4  20000200  0002dc00  00030200  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  9 .zero.table   00000008  0002dbf8  0002dbf8  0002dbf8  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+ 10 .bss          000066c8  200006b8  0002e0b4  000306b8  2**3
+                  ALLOC
+ 11 .noinit       00000024  20006d80  0002e0b4  00036d80  2**2
+                  ALLOC
+ 12 .heap         00000004  20006da4  0002e0b4  00036da4  2**0
+                  ALLOC
+ 13 .ARM.attributes 0000002e  00000000  00000000  000306b4  2**0
+                  CONTENTS, READONLY
+ 14 .comment      000000d3  00000000  00000000  000306e2  2**0
+                  CONTENTS, READONLY
+ 15 .svc_table    00000004  00000000  00000000  000307b5  2**0
+                  CONTENTS, READONLY
+ 16 .debug_line   00087161  00000000  00000000  000307b9  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 17 .debug_info   001807d9  00000000  00000000  000b791a  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 18 .debug_abbrev 000279a6  00000000  00000000  002380f3  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 19 .debug_aranges 000060e8  00000000  00000000  0025faa0  2**3
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 20 .debug_str    0005c0bf  00000000  00000000  00265b88  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 21 .debug_ranges 00026098  00000000  00000000  002c1c47  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 22 .debug_frame  00011da4  00000000  00000000  002e7ce0  2**2
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 23 .debug_loc    0006332a  00000000  00000000  002f9a84  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+
+
+Elf file type is EXEC (Executable file)
+Entry point 0xc221
+There are 7 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000000 0x00000000 0x00000000 0x2dc00 0x2dc00 RWE 0x10000
+  LOAD           0x030200 0x20000200 0x0002dc00 0x004b4 0x004b4 RW  0x10000
+  LOAD           0x0006b8 0x200006b8 0x0002e0b4 0x00000 0x066c8 RW  0x10000
+  LOAD           0x006d80 0x20006d80 0x0002e0b4 0x00000 0x00024 RW  0x10000
+  LOAD           0x006da4 0x20006da4 0x0002e0b4 0x00000 0x00004 RW  0x10000
+  LOAD           0x000000 0x20000000 0x20000000 0x00000 0x00200 RW  0x10000
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RWE 0x10
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .image_header .interrupts .text .ARM .copy.table .zero.table 
+   01     .data 
+   02     .bss 
+   03     .noinit 
+   04     .heap 
+   05     .vector_relocation 
+   06     

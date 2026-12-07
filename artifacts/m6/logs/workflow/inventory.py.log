@@ -1,0 +1,3 @@
+$ scripts/inventory.py
+ctags-universal: Notice: No options will be read from files or environment
+Indexed 148 tracked files, 25 target kernel objects, 254 identifiers.

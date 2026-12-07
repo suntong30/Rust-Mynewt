@@ -1,0 +1,7 @@
+$ MYNEWT_M3_STAGE=callout scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt
+selftest 32 live Rust kernel exports, 215 Newt objects
+sched-native 33 live Rust kernel exports, 171 Newt objects
+lifecycle-native 45 live Rust kernel exports, 172 Newt objects
+lifecycle 45 live Rust kernel exports, 245 Newt objects
+lifecycle-opt 46 live Rust kernel exports, 249 Newt objects
+PASS callout: ELF/map, 46 archive exports, static heads, source exclusion and target ABI

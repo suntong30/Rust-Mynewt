@@ -1,0 +1,13 @@
+pkg.name: integration/marker
+pkg.type: lib
+pkg.pre_link_cmds:
+    './build.py': 1
+# ARM libcore references __aeabi_memset. Request the baseline memset before
+# the linker scans baselibc so the later Newlib EABI helper binds to it.
+pkg.lflags.!MCU_NATIVE:
+    - '-Wl,--undefined=memset'
+pkg.lflags.BSP_SIMULATED:
+    - '-Wl,-T,integration/marker/native-abort.ld'
+# Newt's native unittest path bypasses all pre-link hooks.
+pkg.lflags.SELFTEST:
+    - '-Bintegration/marker/selftest-tools/'

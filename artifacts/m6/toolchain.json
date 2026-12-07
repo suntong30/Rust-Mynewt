@@ -1,0 +1,354 @@
+{
+  "system": "Linux-5.15.0-139-generic-x86_64-with-glibc2.10",
+  "python": "3.8.8 (default, Apr 13 2021, 19:58:26) \n[GCC 7.3.0]",
+  "versions": {
+    "arm_gcc": "arm-none-eabi-gcc (15:9-2019-q4-0ubuntu1) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]",
+    "arm_linker": "GNU ld (2.34-4ubuntu1+13ubuntu1) 2.34",
+    "native_gcc": "gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "native_linker": "GNU ld (GNU Binutils) 2.36.1",
+    "clang": "clang version 10.0.0-4ubuntu1",
+    "libclang_package": "1:10.0.0-4ubuntu1",
+    "rustc": "rustc 1.86.0 (05f9846f8 2025-03-31)",
+    "cargo": "cargo 1.86.0 (adf9b6ad1 2025-02-28)",
+    "bindgen": "bindgen 0.71.1",
+    "go": "go version go1.25.5 linux/amd64"
+  },
+  "newt": "Apache Newt 1.16.0-dev / dd1194d9db76b640ce2093281433f03c475e3363 / unknown",
+  "go_module_build_info": [
+    "\tpath\tmynewt.apache.org/newt/newt",
+    "\tmod\tmynewt.apache.org/newt\tv0.0.0-20261125111448-dd1194d9db76\t",
+    "\tdep\tgithub.com/NickBall/go-aes-key-wrap\tv0.0.0-20170929221519-1c3aa3e4dfc5\th1:5BIUS5hwyLM298mOf8e8TEgD3cCYqc86uaJdQCYZo/o=",
+    "\tdep\tgithub.com/apache/mynewt-artifact\tv0.0.25\th1:YZKLLGHzlKyISxg5Fnu4UzTZUEA3994vHkHcrxl2f1I=",
+    "\tdep\tgithub.com/kardianos/osext\tv0.0.0-20190222173326-2bc1f35cddc0\th1:iQTw/8FWTuc7uiaSepXwyf3o52HaUYcV+Tu66S3F5GA=",
+    "\tdep\tgithub.com/kballard/go-shellquote\tv0.0.0-20180428030007-95032a82bc51\th1:Z9n2FFNUXsshfwJMBgNA0RU6/i7WVaAegv3PtuIHPMs=",
+    "\tdep\tgithub.com/otiai10/copy\tv1.9.0\th1:7KFNiCgZ91Ru4qW4CWPf/7jqtxLagGRmIxWldPP9VY4=",
+    "\tdep\tgithub.com/pkg/errors\tv0.9.1\th1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=",
+    "\tdep\tgithub.com/sirupsen/logrus\tv1.9.1\th1:Ou41VVR3nMWWmTiEUnj0OlsgOSCUFgsPAOl6jRIcVtQ=",
+    "\tdep\tgithub.com/spf13/cast\tv1.5.0\th1:rj3WzYc11XZaIZMPKmwP96zkFEnnAmV8s6XbB2aY32w=",
+    "\tdep\tgithub.com/spf13/cobra\tv1.6.1\th1:o94oiPyS4KD1mPy2fmcYYHHfCxLqYjJOhGsCHFZtEzA=",
+    "\tdep\tgithub.com/spf13/pflag\tv1.0.5\th1:iy+VFUOCP1a+8yFto/drg2CJ5u0yRoB7fZw3DKv/JXA=",
+    "\tdep\tgolang.org/x/crypto\tv0.52.0\th1:RMs7fP2rXdep0CftQlK8Uf+kibLm7qkCcradZWYz988=",
+    "\tdep\tgolang.org/x/sys\tv0.45.0\th1:dO4czNzziLiiXplLQgBCEpCvXQ3dnkn0SdaZSYdQ+FY=",
+    "\tdep\tgolang.org/x/term\tv0.43.0\th1:S4RLU2sB31O/NCl+zFN9Aru9A/Cq2aqKpTZJ6B+DwT4=",
+    "\tbuild\t-buildmode=exe",
+    "\tbuild\t-compiler=gc",
+    "\tbuild\t-trimpath=true",
+    "\tbuild\tCGO_ENABLED=1",
+    "\tbuild\tGOARCH=amd64",
+    "\tbuild\tGOOS=linux",
+    "\tbuild\tGOAMD64=v1",
+    "\tbuild\tvcs=git",
+    "\tbuild\tvcs.revision=dd1194d9db76b640ce2093281433f03c475e3363",
+    "\tbuild\tvcs.time=2026-11-25T11:14:48Z",
+    "\tbuild\tvcs.modified=false"
+  ],
+  "rust_release": [
+    "rustc 1.86.0 (05f9846f8 2025-03-31)",
+    "binary: rustc",
+    "commit-hash: 05f9846f893b09a1be1fc8560e33fc3c815cfecb",
+    "commit-date: 2025-03-31",
+    "host: x86_64-unknown-linux-gnu",
+    "release: 1.86.0",
+    "LLVM version: 19.1.7"
+  ],
+  "rust_targets": [
+    "i686-unknown-linux-gnu",
+    "thumbv7em-none-eabi",
+    "thumbv7em-none-eabihf",
+    "x86_64-unknown-linux-gnu"
+  ],
+  "rust_host": "x86_64-unknown-linux-gnu",
+  "renode": [
+    "Renode v1.16.1.17033",
+    "  build: d66b0c2a-202602160923",
+    "  build type: Release",
+    "  runtime: .NET 8.0.12"
+  ],
+  "libclang": "/usr/lib/x86_64-linux-gnu/libclang-10.so.1",
+  "binutils": {
+    "git": [
+      "/usr/bin/git",
+      "git version 2.25.1"
+    ],
+    "gcc": [
+      "/usr/bin/gcc",
+      "gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0"
+    ],
+    "as": [
+      "/usr/local/bin/as",
+      "GNU assembler (GNU Binutils) 2.36.1"
+    ],
+    "ld": [
+      "/usr/local/bin/ld",
+      "GNU ld (GNU Binutils) 2.36.1"
+    ],
+    "ar": [
+      "/usr/local/bin/ar",
+      "GNU ar (GNU Binutils) 2.36.1"
+    ],
+    "nm": [
+      "/usr/bin/nm",
+      "GNU nm (GNU Binutils for Ubuntu) 2.34"
+    ],
+    "objdump": [
+      "/usr/local/bin/objdump",
+      "GNU objdump (GNU Binutils) 2.36.1"
+    ],
+    "objcopy": [
+      "/usr/local/bin/objcopy",
+      "GNU objcopy (GNU Binutils) 2.36.1"
+    ],
+    "readelf": [
+      "/usr/bin/readelf",
+      "GNU readelf (GNU Binutils for Ubuntu) 2.34"
+    ],
+    "arm-none-eabi-gcc": [
+      "/usr/bin/arm-none-eabi-gcc",
+      "arm-none-eabi-gcc (15:9-2019-q4-0ubuntu1) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]"
+    ],
+    "arm-none-eabi-as": [
+      "/usr/bin/arm-none-eabi-as",
+      "GNU assembler (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-ld": [
+      "/usr/bin/arm-none-eabi-ld",
+      "GNU ld (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-ar": [
+      "/usr/bin/arm-none-eabi-ar",
+      "GNU ar (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-nm": [
+      "/usr/bin/arm-none-eabi-nm",
+      "GNU nm (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-objdump": [
+      "/usr/bin/arm-none-eabi-objdump",
+      "GNU objdump (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-objcopy": [
+      "/usr/bin/arm-none-eabi-objcopy",
+      "GNU objcopy (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ],
+    "arm-none-eabi-readelf": [
+      "/usr/bin/arm-none-eabi-readelf",
+      "GNU readelf (2.34-4ubuntu1+13ubuntu1) 2.34"
+    ]
+  },
+  "worktrees": {
+    "c": "/root/开源贡献/rust-mynewt/.work/m6/c",
+    "rust": "/root/开源贡献/rust-mynewt/.work/m6/rust"
+  },
+  "local_input_sha256": {
+    "apps/core_test/pkg.yml": "628acac76b9920b55776132ca165f67eac2f7546d7ee59e2bcabef3d0f2fbf84",
+    "apps/core_test/src/arch/cortex_m4/registers.s": "f070794f655d0e8381eb7358f9278bd0fce8ecb4a8ae4abf1c2d3a24a10d7f25",
+    "apps/core_test/src/main.c": "fb39eef218214719909fcb2bd62ba271d40259ff84481185a45d6c4ee5e60103",
+    "apps/ipc/expected-trace.json": "5d3da6b0296e056a8454ce9c02d416dd813fc6d4fa6c9ed3edc598bbe49aa9fb",
+    "apps/ipc/pkg.yml": "de102cd6c441a5c4a1c8da19a8e921a22bea8f5c853d799aa6162b7325d4b2a6",
+    "apps/ipc/src/main.c": "77028a9632bfd5501b966618b0592d55dce9c4dc1970b30ed66fab6f02ce4295",
+    "apps/ipc/src/trace.c": "eb899da0f4957f595ada590368303c137245f49b321a89a86648a65cfc73c158",
+    "apps/kernel_smoke/pkg.yml": "8c95b1c064ddde8310cf7450bc6ba1faa407a7956ddd25f2da4fe1168c97435b",
+    "apps/kernel_smoke/src/main.c": "f2e50ff33a3d28543055b32422c39f359b304d27b153baa12e613d5a89046b10",
+    "apps/lifecycle/expected-trace.json": "2d04738cbe494a1ff3076887ec61dc69116474c5ef79c4a64ea84b4182b26c53",
+    "apps/lifecycle/pkg.yml": "ca82958c27715c4cfa72a2c1ada5f4391fcc8a3ab8d2e35094b56f6c8683cb2f",
+    "apps/lifecycle/src/main.c": "461ad9c0a82f05ad932231e6feb3570ce3b6e54843ae77aef7f457f629cf8370",
+    "apps/lifecycle/src/trace.c": "cc3b6cb040075640544f9c94ab4882c9db07f77d9452d63acbebce2ced87e63f",
+    "apps/memory/expected-stress.json": "888830680c12454ea4bbd88d5d2227644d492566adfc8acca1ee7d9d235a43fa",
+    "apps/memory/pkg.yml": "952e79a39014c16aa03bece5bf14392285e412d19efdeeadf7eb99d4ddef470b",
+    "apps/memory/src/main.c": "7377279980e3b660797f7f12f438ce90e89274f23c7b619b9b6178ccecbbe1e7",
+    "apps/memory/src/trace.c": "15bf8e59491485d4aa73e12cd14131f0fda545f5df835a524af3102758f3f275",
+    "apps/scheduler_test/expected-trace.json": "09bbcf0af0b744f36259df91a8211beb2cc79b0d644b7bfe793b3160d0b06ba6",
+    "apps/scheduler_test/pkg.yml": "f2968b1d1b63cc0505a6d16a365f22b04d93b93b707f6a93117c6fed01810740",
+    "apps/scheduler_test/src/main.c": "edea34be62e51af2f57d1e8b6bc793a91165689db7cb290c4906ffe1f9340b5f",
+    "targets/blinky/pkg.yml": "f5f7cfada74a05ff9004822417fd14a37f565d9fd5cb73d9e9a0a5a61e15cd91",
+    "targets/blinky/target.yml": "61b7a50e515389df63dfd70af2e6e310d968e065962f8bd1be5a26cd23384a50",
+    "targets/core-check/pkg.yml": "4f779bf0600e6df6605b844f57602af9ec5d91d54e27f0f07d838f1a92878130",
+    "targets/core-check/syscfg.yml": "a47ef4c7ae2cdf54fd335e511d8a4f91e26e995261377d0b5875753463d6404f",
+    "targets/core-check/target.yml": "8c4783cb63c123258567553c0f5beeb57c44b941fbef769f699d21efc67dafc7",
+    "targets/core-check-native/pkg.yml": "4d05aa5a293c60ac32acecd0d6c3e50dfb2f237718a89db1f9816c14bcfeba0c",
+    "targets/core-check-native/syscfg.yml": "eb76cf9a4d8dab46616800cb77dabc889be2beb44124781d2d276eaf86822341",
+    "targets/core-check-native/target.yml": "5da0bd06a8ad95daba01026fb2367c1f2485ceeb50c66ed0311375fe7312c22e",
+    "targets/core-check-opt/pkg.yml": "5827ef3cd87ac1eb04ba392adaf0d6accd21654f27fe59d4f54c11f496a7e2b8",
+    "targets/core-check-opt/syscfg.yml": "a47ef4c7ae2cdf54fd335e511d8a4f91e26e995261377d0b5875753463d6404f",
+    "targets/core-check-opt/target.yml": "407f0625430c838426abbec89e7b6dc5f414df3eaac8b932443a37146237f7ed",
+    "targets/ipc/pkg.yml": "3a6dc7e5b27fbe78a8c70c5848a203d0f8ef569231a3bdffd885baf5427af689",
+    "targets/ipc/syscfg.yml": "eb76cf9a4d8dab46616800cb77dabc889be2beb44124781d2d276eaf86822341",
+    "targets/ipc/target.yml": "6eef0cd2b0dad2375759bece12b99b9480b42f0f670708713153c99dd9c1c0fa",
+    "targets/ipc-native/pkg.yml": "1ffc095e0fc5f77b4f4162e426f5810ddd00da1a09c1e7d495a665506954c141",
+    "targets/ipc-native/syscfg.yml": "dcc68331142b63052e561327fe5e417db807855b1019b8de85db1d88f047af39",
+    "targets/ipc-native/target.yml": "2b4d6c9495350415bcc2bc854817f64c2d64588fbf6c9245aadf99599f534bee",
+    "targets/ipc-opt/pkg.yml": "1f5fd5f75c518577eeceac5ccc18b8f22583517d34162038c66b15f35689e442",
+    "targets/ipc-opt/syscfg.yml": "3e4e01a4bff047f075293dba6237ce355a532da939fe689e4e3db5ecba20c191",
+    "targets/ipc-opt/target.yml": "70aa79b14c152294925deb4d000862f5cd748cdd75672e99e632d1a636e22182",
+    "targets/lifecycle/pkg.yml": "c4be37616bd88bd7917e86c89b20d75c2541c1184b40ddbf88a5fdf7f98940ff",
+    "targets/lifecycle/syscfg.yml": "f772b3ff6d87b7b005739cd8b8f003531c58078e68d147a8619c05ac477f108a",
+    "targets/lifecycle/target.yml": "a0d075b2fa540ad74d8904414e69b81f44545a5e7b1caac8c3342af4ac771ee1",
+    "targets/lifecycle-native/pkg.yml": "ab4edb8a8762e4275db1b7c3146ef7cdc5a9396a66a9f05b5d4f4db7f766d269",
+    "targets/lifecycle-native/syscfg.yml": "824d16da52d833be288ea3699de4d586c1a5e833084aa301389fd3420229648c",
+    "targets/lifecycle-native/target.yml": "cb1711cc99f94fa7af3f891c5bc91a24ba152eb34e98deb0965c1b435f8518d2",
+    "targets/lifecycle-opt/pkg.yml": "0df260da1c84017cb13aec430523bcded528d4c84ac632ee9264e3910429190e",
+    "targets/lifecycle-opt/syscfg.yml": "54701c7d2b4cd806260e041a54e82b8f4bc5447b62a92e6d9845aeb8fea00dfc",
+    "targets/lifecycle-opt/target.yml": "292c1a3c573431b414c391c71a384c95fd7647e77ab20c9b18bd0a94ac70c01e",
+    "targets/memory/pkg.yml": "6bb38f3c32cf3c62fa91549f58fc1b22dbc2d3f353907f5d90d9efe0ab3b6e4a",
+    "targets/memory/syscfg.yml": "083d8989e193518454178d8948d38ea654b0fd4b3d16a4b0c95e4dd3bad2fe66",
+    "targets/memory/target.yml": "485812c4e8f327def2736c9bb9e3ffcdfb461a29eada8958ab0e093019e5930c",
+    "targets/memory-native/pkg.yml": "bbb7df36bc8a8fa2feee6b13c9e352ec4b0ba477764ce516101bda5efe78b741",
+    "targets/memory-native/syscfg.yml": "77a3e12d2da179ca3725a21aa7a68c4124cdc94cfd83c52250336441dec5a336",
+    "targets/memory-native/target.yml": "acc0f75b15280ce0c93488231c47591d9670ac742850255f33f8d1ad43f6abbe",
+    "targets/memory-opt/pkg.yml": "a935b46a4b43b6527598734f7248ac3d7b884555911d670ea8c2b890548f6b42",
+    "targets/memory-opt/syscfg.yml": "9c791eaf8aabdacdbebf68af6f45c49180b1a5c5df239aa637c7c05c64d986a9",
+    "targets/memory-opt/target.yml": "92780e0e5bde1c18ba6c69e80032deefca2ac0cb382a0c93e5869b25e93b8117",
+    "targets/sched/pkg.yml": "b88c4067051b7bd9ba5171509534c612e8b29a1dc1b4deefb3358d70d0761e71",
+    "targets/sched/target.yml": "28578804fdbd0808950c471d7d3d75c3072e206a0533dead4386af7c3b1a9b23",
+    "targets/sched-native/pkg.yml": "89d1e5cf6d9eb0b4c78d2ac6d9c21448d8001addc79f0bc6b029e64d58e49ef3",
+    "targets/sched-native/syscfg.yml": "eb76cf9a4d8dab46616800cb77dabc889be2beb44124781d2d276eaf86822341",
+    "targets/sched-native/target.yml": "6232f1529f197ccc28b0445c5f2760385ab4bb683bcfb837cb9b7e4cb298dd8e",
+    "targets/sched-opt/pkg.yml": "a267a8e9b86acff1bb1644aeffb338b9adf9c7d590d6c182fb926b9ac0c5f000",
+    "targets/sched-opt/syscfg.yml": "037494f7093cc6772ffc26eb9f3aa755795ea38efa7815dd16cedd2d5030ab7d",
+    "targets/sched-opt/target.yml": "6336d881d69a008d50491d537b3576cee57f0db319eae6d2a826739293c4506d",
+    "targets/sched-trace/pkg.yml": "3286a08430d20d8a3d65b274bfbf65526af598cf1c2668eb8d0db82b42feaa3e",
+    "targets/sched-trace/syscfg.yml": "1e8e0ad6063d9dd0c2e0ec01710355d023909785a3dec0765fde41d2f3f53821",
+    "targets/sched-trace/target.yml": "6336d881d69a008d50491d537b3576cee57f0db319eae6d2a826739293c4506d",
+    "targets/smoke/pkg.yml": "e644d3f5eb6e59371dee00952109223e7f7d37522be56e54e6741a5e2e6bf1e7",
+    "targets/smoke/target.yml": "cb98f02335456652992a1fe075bdce34914409e9370fb384b9087bcd66e1b337",
+    "targets/smoke-native/pkg.yml": "ea3a6a5cc3915f2cc6d2c13dba4e63410aa205439ddcd92c626f1596d6de6c41",
+    "targets/smoke-native/target.yml": "43e5b83dbf24a5e2d753ae88fcf3e6ccb342d9b9e3a63b135ce21d2d653209db",
+    "targets/smoke-opt/pkg.yml": "03561801cdb69e79866c2c5d88d704b4465c707b0fafd9b0a18771ec92fd5f5e",
+    "targets/smoke-opt/target.yml": "7fb8063b54b1c09d8514a6bdd2fb3c4f744ebee8ae0c0faee9e6b27a3e29d7c0",
+    "targets/unittest/pkg.yml": "8fc8f93a4c2c2d7b08fac2f1210c1e524f56028f7e54724234b1427f362982d4",
+    "targets/unittest/target.yml": "c8afe5e4b58c7a5e32a1dbacd7194440438568fa9c8e9f672885330122b3b2d8",
+    "variants/c/marker/include/marker_mode.h": "c9fcba55b5c01d92730d31afafc284d4537a0c3a8691581ad49f54018fae8fc9",
+    "variants/c/marker/pkg.yml": "6c010b793ca94fecea323734188ab518ec6ec339ed764f49b24c7cffd77beea6",
+    "variants/c/target.overlay.yml": "4dbed0de560e4a62e3c714f015fb7da0fddc58b16ac6acb5137845a92d7715f4",
+    "variants/rust/callout.overlay.yml": "06c14641595f646195a554f72daed847b569f22501f25d7d080f6681f73b55c3",
+    "variants/rust/core.overlay.yml": "77c1cd3a212a7b5fe7f40c3cf2a4b055feac9a10ba69f148aaaf44c40b45ab69",
+    "variants/rust/eventq.overlay.yml": "171ba3ac4cf26d2ce8963d051a137eec22c851c43a4be0ab2ac7e454e20d384d",
+    "variants/rust/marker/build.py": "26ea49d4b9a765e485d2131cdba9e0afd209db0979a49eb59130a8dbfcf7874e",
+    "variants/rust/marker/include/core_platform.h": "107c96747efbdbd444bd136ce4e5eef765df638dc3911c29f1816242a850d86d",
+    "variants/rust/marker/include/marker_mode.h": "eab43093d6b951063431fc91ac4bcc02542fbe5dfc4f008f27792277a35dd020",
+    "variants/rust/marker/include/sched_platform.h": "3ed3149f066f18c9283bbd236e98b4b1e433e3e4fddf4a04aeb0b9d41643f986",
+    "variants/rust/marker/native-abort.ld": "7a51ecad1b8769f21eb7c690bdf687b55c005417ff03897934f986a381a3bc71",
+    "variants/rust/marker/pkg.yml": "301a432b3d979a3c0acf02746f25b4490b1645d49c1501b6f34b9b03cd0af08c",
+    "variants/rust/marker/selftest-tools/ld": "22fca0efb9ea0ab42f624170bc085d14cbaf571b810ec0cce893af73a4732811",
+    "variants/rust/marker/src/core_platform.c": "7c92e60b55617faed9cbd9a0f07bded8d59d46c137375e2079f506a8d0a7b5d0",
+    "variants/rust/marker/src/sched_platform.c": "8c350a02a40944ad6ed9bb7946a6f504e895eb8da160e90db95f291ccfec9bc9",
+    "variants/rust/mbuf.overlay.yml": "b74c1bf94c37367533cf375ddc474f9d565689a1eb920109ba2852cc2669056b",
+    "variants/rust/mempool.overlay.yml": "29a7a375df6cd0613a6447e9337e39f10943108d4a685dee75a4fba79fd7ab83",
+    "variants/rust/msys.overlay.yml": "68bb31fcaeb2b5d8d7c160f8226e5523e770f74741dfe29bf85ea27a07462301",
+    "variants/rust/mutex.overlay.yml": "ac6d4194f3ae71264976ed1923de3dab9b85acc7dacb2fbb618b480a1247ff0b",
+    "variants/rust/sem.overlay.yml": "b9945eed74c9ce87d3558f01ba07173e0fa199d601e487a2a06cee9e2e7344af",
+    "variants/rust/target.overlay.yml": "77c1cd3a212a7b5fe7f40c3cf2a4b055feac9a10ba69f148aaaf44c40b45ab69",
+    "variants/rust/task.overlay.yml": "09b108a695feaaf76ef51b7a57a4227d8718920780b5fa1f229118a22d8b403b",
+    "variants/rust/time.overlay.yml": "ab2dd57d769db9b42ba11688ec8f482f3b95cad25c19a29a8ba1d5fc61a234d0",
+    "rust/Cargo.lock": "7a4487fc6f4b921e42367267858a1abd3a22219eb049e0a20211a69e676113c6",
+    "rust/Cargo.toml": "25a71f2cdacf52485d006bca74dc19677950bbd5ea0a63f426c07d45a9050082",
+    "rust/src/callout.rs": "02590a8851e4fcd45dbc63ef9760cd50b93525d88cff09ab49bf31b8d9596243",
+    "rust/src/cortex_m4.rs": "262f288fed781d26d8132e0fc1ef9bd4eb80a3473ec5c552949518c1df2aca45",
+    "rust/src/cputime.rs": "da89c5d1172c6657eccd7081c25d122bee2d0dad7c35be01f48bd674431a8486",
+    "rust/src/device.rs": "bfc2d9b72f6ef6ebbd4bed6d21513fc5a19a033c9d077307346f9bb62673ec07",
+    "rust/src/endian.rs": "46a40b47067a323001822500795d03816f91c5e7f7e623292216586343bdeea5",
+    "rust/src/eventq.rs": "6213d78a016f5c7f9a72bdf256da05618f51a53193eb151af1bdd3fd25fabb30",
+    "rust/src/heap.rs": "aa2c0d02f7800ba12572f00b401a79dc9765c77fdbd846b38a1f2537cce21a59",
+    "rust/src/init.rs": "00d1c6318b37b8acdb99fadb4db5e737f4ea5d8d0cf57b8e518c7ff726562c28",
+    "rust/src/lib.rs": "b18cc1c54c165598ac7d273af53964041c1a094e422e0f687968931effac3628",
+    "rust/src/mbuf.rs": "50f81e4296dfb501866fa1451292f04623c052fcc4e9b886c0069b9a228e2307",
+    "rust/src/mempool.rs": "5f9ce928e68e35e8bbd6a6e88d6a99aac0ec12a70b8f7bf747e974c63f556ea1",
+    "rust/src/msys.rs": "2cddb5209f7fa06afc2e0568ceaa9814fc004b57f6d03b7185b000d18b40b2f9",
+    "rust/src/mutex.rs": "39384a006c4453022fa9eef75d2734b882fd1cba89edd2c35825ec6963cd5763",
+    "rust/src/sanity.rs": "c4fd1184e2cd144ca43039c7004837fa83044dd3697375775372b89a38461633",
+    "rust/src/sched.rs": "c662aecd3655b0e15905bcda50e5a8f35bc8c99d70caa3d2d6d9ab42a3724cc8",
+    "rust/src/sem.rs": "7cfe3fd7b047287fb008996840108311e341cbd1ec945a0ec2c80b812c6e6383",
+    "rust/src/stacktrace.rs": "8964579dfbec61800ce192b64a2f43affdf6c665e8d10676c764bb392dcad831",
+    "rust/src/tailq.rs": "2ee3eca6d326e2d6906d7d8e5772c62c3e039f5d3d83eb0536f9e5604589f3b9",
+    "rust/src/task.rs": "89d84588ded88b379c60f181c10e27c5b61cb8dcd9dcf1e3bbc6fd6b4f4241d1",
+    "rust/src/time.rs": "1153262d9a466ba678c6064ef7d3dcc0963f9577e02382ee00cd720d052a876a",
+    "rust/src/wait.rs": "3e5a43f1590064759c5b39b87ab45ba6d29fa68a2937c3d280b56899913e33ff",
+    "abi/core.h": "5f1490a92dce9b0002c85122bfe465de9d2798d558801bae6c6ce94d5d53c455",
+    "abi/ownership.json": "ad4a52db824e7effe84a99974c84a1a03cb1b76651592a329942b49bd3e6ea4f",
+    "abi/probe.h": "df3a8685e86b7cbdc9c44725c0c6c2c352e04816b1e61321cc57fe496548b72a",
+    "scripts/abi.py": "8194369eec244625e49b3a026c06e2f3366a401bd44e1c5e99b879425b2a8753",
+    "scripts/audit.py": "e1638b104e1519452ef3358823f22781173fb75bc9fde713d5009e9bfb74af65",
+    "scripts/bootstrap.py": "bc6379b18b824c23e4fbd5a9733164d5ecdb48535d00a63b905697d87b00ec4b",
+    "scripts/check-core.py": "f98d2a7644a0bad372bd3a43a6b51a7d9a965120aa70ae577202a0c7e4362a7e",
+    "scripts/check-memory-diagnostics.py": "bc429feffbc342e9a9f1919323e8026d72b0c176af53b35752788934135aaf76",
+    "scripts/check-rebuild.py": "abab1514483748297c15245106b56866096e014ff188c566e2575c44e86cbb81",
+    "scripts/check-scheduling.py": "79e6f0ac6c05f549ec1d3ccf9bc9221ea2f982221e2dbc839c65914e35801cc8",
+    "scripts/check-stage.py": "406b2e84ccde0bd3503d6d6e04f410e5d5c92e016adae0bc3e0066f65a97b706",
+    "scripts/common.py": "202b55e1cf98f7314216f071779d3c0855db77e59ef28dfbd2c53b2207e71ead",
+    "scripts/doctor.py": "5ce18ccf020756d0140475c9dfa29925d8d06244e1ff5f97aab18b627fcede73",
+    "scripts/emulate.py": "7aa2925f3225d56ed9960076c48209b9ca97f97c6cfd2b059e7505d78cd436a0",
+    "scripts/inventory.py": "d4723bc6244dca251931769e0f37c5b8ef663f17866c4c7f729f832ef06b9aed",
+    "scripts/m7.py": "c86b7fa11acc23777ce08b43fa356f07895247b48f0a638f7670d3152910c26a",
+    "scripts/residual.py": "03289534e8aa7d65814598799f4d671c6c01007bc3e31f725d665644119be498",
+    "scripts/run.py": "e114704a89325b3c5c952ededf1b1971cbb2fa8bf89ce5070e789f0541c684e5",
+    "scripts/setup-tools.py": "4c4832d0cb09e853ae37548654c7523ad42ced72ab7e877031c4b84a78f26e3b",
+    "scripts/unsafe-inventory.py": "fe622ea2b7f1c383ca2911594121f95cd3180dc7ab0fa8e7f65aa363d0c4e2ba",
+    "scripts/verify.py": "34038040ee4cfbed1d2dec337ee99e999a1fb288507888ea0f0ac70fee27223f",
+    "project.yml": "c80145044b70d6aeb81417e9053b004b43d87611aaced8c508905bc02bf41ff0",
+    "dependencies.json": "5c00ecc23751055945e3cce2b27c389416198123db546e0772e6188081dd5b8c",
+    "rust-toolchain.toml": "26e3117711aeb8acac809949648a946f43bfe6748083ead3c31d99a888a329db",
+    "toolchain.lock.json": "4869b63322c8544ff519b498e395628bac1370ff179f80bcbf40e9d5ae511ce4"
+  },
+  "debian_packages": [
+    "binutils-arm-none-eabi 2.34-4ubuntu1+13ubuntu1",
+    "gcc-9 9.4.0-1ubuntu1~20.04.2",
+    "gcc-arm-none-eabi 15:9-2019-q4-0ubuntu1",
+    "libc6 2.31-0ubuntu9.12",
+    "libc6-dev 2.31-0ubuntu9.12",
+    "libclang1-10 1:10.0.0-4ubuntu1",
+    "libnewlib-arm-none-eabi 3.3.0-0ubuntu1",
+    "libnewlib-dev 3.3.0-0ubuntu1"
+  ],
+  "repositories": {
+    "apache-mynewt-core": {
+      "url": "https://github.com/apache/mynewt-core.git",
+      "commit": "5501b24b427b9893a119c695050ca0d6689be9a9",
+      "tree": "28c5ac241fd5bb569fb680178e317bfb20c0d2f8",
+      "clean": true
+    },
+    "nordic-nrfx": {
+      "url": "https://github.com/NordicSemiconductor/nrfx.git",
+      "commit": "1b7bedb5c7f379a3ec3ece851796e94d7e5d0b2c",
+      "tree": "1659ad17a9e53c8253ccb5afaf45ab7eb184d0e6",
+      "clean": true
+    },
+    "arm-CMSIS_5": {
+      "url": "https://github.com/ARM-software/CMSIS_5.git",
+      "commit": "2b7495b8535bdcb306dac29b9ded4cfb679d7e5c",
+      "tree": "b88e747b2a2309b81ea77831481a58393465cd7b",
+      "clean": true
+    },
+    "mcuboot": {
+      "url": "https://github.com/mcu-tools/mcuboot.git",
+      "commit": "725d63c9d5bc1bb572d802e7a768daf504186daf",
+      "tree": "d3fd0a0be20695bc1b5800a94dbbd811357dbf4d",
+      "clean": true
+    },
+    "mbedtls": {
+      "url": "https://github.com/Mbed-TLS/mbedtls.git",
+      "commit": "068ff080b369adfac81509f9b57b2afabaf82dc5",
+      "tree": "3a13c7bc778b6cb79a839bab2dfe5b01883f32ca",
+      "clean": true
+    },
+    "newt": {
+      "url": "https://github.com/apache/mynewt-newt.git",
+      "commit": "dd1194d9db76b640ce2093281433f03c475e3363",
+      "tree": "14a2ff28fdf6abc89eecd05b8f222be370d39cac",
+      "clean": true
+    },
+    "blinky": {
+      "url": "https://github.com/apache/mynewt-blinky.git",
+      "commit": "f452aa962e5541404e21d41d5887df854e4dd2a8",
+      "tree": "5ec4fb902150ba2895da364f58bdf91f0db5ad4f",
+      "clean": true
+    }
+  },
+  "usb_products": [
+    "ITE Device",
+    "3-Port USB 2.1 Hub",
+    "3-Port USB 3.1 Hub",
+    "xHCI Host Controller",
+    "xHCI Host Controller"
+  ],
+  "mismatches": {}
+}

@@ -1,0 +1,3 @@
+$ cd /tmp/tmppwrjz4ku && '/root/开源贡献/rust-mynewt/.work/rebuild-tpn8sjsy/.work/m2/rust/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf'
+
+exit=-4

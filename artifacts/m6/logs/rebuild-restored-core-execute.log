@@ -1,0 +1,4 @@
+$ cd /tmp/tmpmblqe2a8 && '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/core-check-native/app/apps/core_test/core_test.elf'
+core-check PASS
+
+exit=0

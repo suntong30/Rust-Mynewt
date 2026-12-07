@@ -1,0 +1,3541 @@
+{
+  "c/selftest": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_last_ctx_sw_time": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_run_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sleep_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_task_list": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "g_os_time": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "g_task_id": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "get_msys_pool_list": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_stop": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_poll": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_cmpf": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_concat": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_dup": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_extend": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pack_chains": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pullup": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_widen": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_from": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_clear": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_ext_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_unregister": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_num_free": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sched": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_ctx_sw_hook": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_get_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_insert": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_next_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_os_timer_exp": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_remove": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_set_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_sleep": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_pend": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_release": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_settimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_task_init": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_remove": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_stacktop_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_time_advance": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_listen": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_remove": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_delay": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_get": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_is_set": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sched.c",
+      "os_sem.c",
+      "os_stacktrace.c",
+      "os_task.c",
+      "os_time.c"
+    ],
+    "compiled_units": 218,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x653b8",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x653b4",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x24030",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x24020",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x653c0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "g_os_time": {
+        "address": "0x65410",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "g_task_id": {
+        "address": "0x653d0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_sched": {
+        "address": "0x5a41",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x5652",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x56c0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x55cd",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x5a35",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0x598d",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x57cd",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x5a84",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x56cc",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x56d8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x5899",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x59d6",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_settimeofday": {
+        "address": "0x602c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_task_init": {
+        "address": "0x5af0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_remove": {
+        "address": "0x5c83",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0x5adf",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_time_advance": {
+        "address": "0x5e2a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0x5ec5",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0x5f3f",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_delay": {
+        "address": "0x5e86",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_get": {
+        "address": "0x5e1f",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_is_set": {
+        "address": "0x5fba",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_get_uptime",
+      "os_get_uptime_usec",
+      "os_gettimeofday",
+      "os_sched_resume",
+      "os_sched_suspend",
+      "os_task_count",
+      "os_task_info_get",
+      "os_task_info_get_next",
+      "os_time_ms_to_ticks",
+      "os_time_ticks_to_ms"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x24030",
+        "first": "0x0",
+        "last": "0x24030"
+      },
+      "g_os_sleep_list": {
+        "address": "0x24020",
+        "first": "0x0",
+        "last": "0x24020"
+      }
+    },
+    "syscfg_sha256": "fff120e4eebfe74029fbdf21268604dba43e3cf3a1a6600d83d168ef31ed5fbc",
+    "elf_sha256": "09e30564192e9050aee9ccd8e935e854e0e8252b6c71322bec64c949cb3b71f8",
+    "size": [
+      "135899",
+      "1712",
+      "1220584"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {},
+    "map": "artifacts/m3/stages/time/builds/c/selftest/@apache-mynewt-core_kernel_os_selftest.elf.map"
+  },
+  "rust/selftest": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "get_msys_pool_list": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_stop": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_poll": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_cmpf": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_concat": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_dup": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_extend": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pack_chains": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pullup": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_widen": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_from": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_clear": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_ext_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_unregister": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_num_free": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_pend": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_release": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_last_ctx_sw_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_run_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_sleep_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_task_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_task_id": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_ctx_sw_hook": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_get_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_insert": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_next_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_set_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_sleep": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_settimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_init": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_advance": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_change_listen": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_change_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_delay": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sem.c",
+      "os_stacktrace.c"
+    ],
+    "compiled_units": 216,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x14ebe0",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x14ebe8",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x27038",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x27048",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x14ebf0",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_time": {
+        "address": "0x14ec00",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_task_id": {
+        "address": "0x14ebec",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched": {
+        "address": "0x13f70",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x13df0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x13f40",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x13d40",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x13f60",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x14090",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x14300",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x13f50",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x13fb0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x14150",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x142b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_settimeofday": {
+        "address": "0x14a00",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_init": {
+        "address": "0x143b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_remove": {
+        "address": "0x145f0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_advance": {
+        "address": "0x14690",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0x148b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0x14980",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_delay": {
+        "address": "0x14840",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_get": {
+        "address": "0x14680",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_get_uptime",
+      "os_get_uptime_usec",
+      "os_gettimeofday",
+      "os_sched_os_timer_exp",
+      "os_sched_resume",
+      "os_sched_suspend",
+      "os_task_count",
+      "os_task_info_get",
+      "os_task_info_get_next",
+      "os_task_stacktop_get",
+      "os_time_is_set",
+      "os_time_ms_to_ticks",
+      "os_time_ticks_to_ms"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x27038",
+        "first": "0x0",
+        "last": "0x27038"
+      },
+      "g_os_sleep_list": {
+        "address": "0x27048",
+        "first": "0x0",
+        "last": "0x27048"
+      }
+    },
+    "syscfg_sha256": "fff120e4eebfe74029fbdf21268604dba43e3cf3a1a6600d83d168ef31ed5fbc",
+    "elf_sha256": "0f5476831737812489bf92214fb99bb33cdf241815ef0d5b3c84a95abe95d3d9",
+    "size": [
+      "143891",
+      "2624",
+      "1220584"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {
+      "member": "rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o",
+      "member_sha256": "275b4731e139ef02eb7acb711fe59f5b105443324b8c6fe616b50c418d271e38",
+      "layout_checks": 191
+    },
+    "map": "artifacts/m3/stages/time/builds/rust/selftest/@apache-mynewt-core_kernel_os_selftest.elf.map"
+  },
+  "c/sched-native": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_last_ctx_sw_time": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_run_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sleep_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_task_list": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "g_os_time": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "g_task_id": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sched": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_ctx_sw_hook": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_get_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_insert": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_next_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_os_timer_exp": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_remove": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resume": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_set_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_sleep": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_suspend": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_pend": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_release": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_task_count": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_init": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_remove": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_stacktop_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_time_advance": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_delay": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_get": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sched.c",
+      "os_sem.c",
+      "os_stacktrace.c",
+      "os_task.c",
+      "os_time.c"
+    ],
+    "compiled_units": 174,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x555b8",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x555b4",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x140a0",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x14090",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x555c0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "g_os_time": {
+        "address": "0x55610",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "g_task_id": {
+        "address": "0x555d0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_sched": {
+        "address": "0x6376",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x5f67",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x5fd5",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x5ee2",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x636a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0x62c2",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x6102",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x6401",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resume": {
+        "address": "0x63b9",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x5fe1",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x600d",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0x5fed",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x61ce",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x630b",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_task_count": {
+        "address": "0x645c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_init": {
+        "address": "0x6479",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_remove": {
+        "address": "0x660c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0x6468",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_time_advance": {
+        "address": "0x674a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_delay": {
+        "address": "0x67a6",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_get": {
+        "address": "0x673f",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_get_uptime",
+      "os_get_uptime_usec",
+      "os_gettimeofday",
+      "os_settimeofday",
+      "os_task_info_get",
+      "os_task_info_get_next",
+      "os_time_change_listen",
+      "os_time_change_remove",
+      "os_time_is_set",
+      "os_time_ms_to_ticks",
+      "os_time_ticks_to_ms"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x140a0",
+        "first": "0x0",
+        "last": "0x140a0"
+      },
+      "g_os_sleep_list": {
+        "address": "0x14090",
+        "first": "0x0",
+        "last": "0x14090"
+      }
+    },
+    "syscfg_sha256": "1963ce4989ad2667b71c62627c466468f16146aca709592e2eb4e8b46d05fd04",
+    "elf_sha256": "85b869494f6f4dab8a1e5f2b932d66805d0883cd1646ac40c32220571549465a",
+    "size": [
+      "71012",
+      "1672",
+      "638920"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {},
+    "map": "artifacts/m3/stages/time/builds/c/sched-native/scheduler_test.elf.map"
+  },
+  "rust/sched-native": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_pend": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_sem_release": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_last_ctx_sw_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_run_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_sleep_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_task_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_task_id": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_ctx_sw_hook": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_get_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_insert": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_next_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_os_timer_exp": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_resume": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_set_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_sleep": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_suspend": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_count": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_init": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_advance": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_delay": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sem.c",
+      "os_stacktrace.c"
+    ],
+    "compiled_units": 172,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x57768",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x57770",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x16098",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x160a8",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x57778",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_time": {
+        "address": "0x57788",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_task_id": {
+        "address": "0x57774",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched": {
+        "address": "0x71d0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x7050",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x71a0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x6fa0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x71c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0x75a0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x7380",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x7670",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_resume": {
+        "address": "0x7230",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x71b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x72a0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0x7210",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x7440",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x7620",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_count": {
+        "address": "0x7720",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_init": {
+        "address": "0x7730",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_remove": {
+        "address": "0x7970",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_advance": {
+        "address": "0x7a10",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_delay": {
+        "address": "0x7bc0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_get": {
+        "address": "0x7a00",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_get_uptime",
+      "os_get_uptime_usec",
+      "os_gettimeofday",
+      "os_settimeofday",
+      "os_task_info_get",
+      "os_task_info_get_next",
+      "os_task_stacktop_get",
+      "os_time_change_listen",
+      "os_time_change_remove",
+      "os_time_is_set",
+      "os_time_ms_to_ticks",
+      "os_time_ticks_to_ms"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x16098",
+        "first": "0x0",
+        "last": "0x16098"
+      },
+      "g_os_sleep_list": {
+        "address": "0x160a8",
+        "first": "0x0",
+        "last": "0x160a8"
+      }
+    },
+    "syscfg_sha256": "1963ce4989ad2667b71c62627c466468f16146aca709592e2eb4e8b46d05fd04",
+    "elf_sha256": "ecbd7ec720b3033f50a4fb047330ec89a8fd185e6e74a3873f8bd00c34975644",
+    "size": [
+      "77788",
+      "2424",
+      "638920"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {
+      "member": "rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o",
+      "member_sha256": "b8aba47f54b81fb97df4bbab002a1120ed30f70cbced43551ae84aa7ec965db7",
+      "layout_checks": 191
+    },
+    "map": "artifacts/m3/stages/time/builds/rust/sched-native/scheduler_test.elf.map"
+  },
+  "c/lifecycle-native": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_last_ctx_sw_time": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_run_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sleep_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_task_list": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "g_os_time": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "g_task_id": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_get_uptime": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_get_uptime_usec": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_gettimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sched": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_ctx_sw_hook": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_get_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_insert": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_next_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_os_timer_exp": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_remove": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resume": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_set_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_sleep": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_suspend": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_settimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_task_count": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get_next": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_init": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_remove": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_stacktop_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_time_advance": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_listen": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_remove": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_delay": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_get": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_is_set": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ms_to_ticks": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ticks_to_ms": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sched.c",
+      "os_sem.c",
+      "os_stacktrace.c",
+      "os_task.c",
+      "os_time.c"
+    ],
+    "compiled_units": 175,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x575d8",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x575d4",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x160a0",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x16090",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x575e0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "g_os_time": {
+        "address": "0x57630",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "g_task_id": {
+        "address": "0x575f0",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_get_uptime": {
+        "address": "0x6dd7",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0x6e4c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0x6c4e",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_sched": {
+        "address": "0x65ce",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x61bf",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x622d",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x613a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x65c2",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0x651a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x635a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x6659",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resume": {
+        "address": "0x6611",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x6239",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x6265",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0x6245",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x6426",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x6563",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_settimeofday": {
+        "address": "0x6d16",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_task_count": {
+        "address": "0x66b4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get": {
+        "address": "0x68cf",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0x6956",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_init": {
+        "address": "0x66d1",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_remove": {
+        "address": "0x6864",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0x66c0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_time_advance": {
+        "address": "0x6abe",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0x6b59",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0x6bd3",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_delay": {
+        "address": "0x6b1a",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_get": {
+        "address": "0x6ab3",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_is_set": {
+        "address": "0x6ca4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0x6e93",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0x6ed8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      }
+    },
+    "migrated_gc": [],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x160a0",
+        "first": "0x0",
+        "last": "0x160a0"
+      },
+      "g_os_sleep_list": {
+        "address": "0x16090",
+        "first": "0x0",
+        "last": "0x16090"
+      }
+    },
+    "syscfg_sha256": "de4df63c19cdbf20f150be1cce8a6fbe16708a038fed1149dcd5815bb97b837b",
+    "elf_sha256": "48409e8f37c6d13a0aedd8348e54a4c2877535c3353bf783752c1ee2aaba5db4",
+    "size": [
+      "76877",
+      "1712",
+      "606424"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {},
+    "map": "artifacts/m3/stages/time/builds/c/lifecycle-native/lifecycle.elf.map"
+  },
+  "rust/lifecycle-native": {
+    "owners": {
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_frame_init": "@apache-mynewt-core_kernel_os.a(os_arch_stack_frame.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_arch_task_start": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_adj": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_append": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copydata": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_copyinto": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_free_chain": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_off": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_memblock_get": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_memblock_put_from_cb": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_get_pkthdr": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sem_init": "@apache-mynewt-core_kernel_os.a(os_sem.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_tick_idle": "@apache-mynewt-core_kernel_os.a(os_arch.o)",
+      "g_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_last_ctx_sw_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_run_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_sleep_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_task_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_os_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "g_task_id": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_get_uptime": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_get_uptime_usec": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_gettimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_ctx_sw_hook": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_get_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_insert": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_next_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_resume": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_set_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_sleep": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_suspend": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_sched_wakeup_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_settimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_count": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_info_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_info_get_next": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_init": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_task_stacktop_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_advance": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_change_listen": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_change_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_delay": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_is_set": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_ms_to_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)",
+      "os_time_ticks_to_ms": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+    },
+    "kernel_sources": [
+      "arch/sim/os_arch.c",
+      "arch/sim/os_arch_stack_frame.s",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sem.c",
+      "os_stacktrace.c"
+    ],
+    "compiled_units": 173,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x5a788",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x5a790",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x19098",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x190a8",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x5a798",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_os_time": {
+        "address": "0x5a7a8",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "g_task_id": {
+        "address": "0x5a794",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_get_uptime": {
+        "address": "0x9450",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0x9500",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0x9380",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched": {
+        "address": "0x84f0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0x8370",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0x84c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_insert": {
+        "address": "0x82c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0x84e0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_remove": {
+        "address": "0x86a0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_resort": {
+        "address": "0x8910",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_resume": {
+        "address": "0x8550",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0x84d0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0x85c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0x8530",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0x8760",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0x88c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_settimeofday": {
+        "address": "0x9200",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_count": {
+        "address": "0x89c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_info_get": {
+        "address": "0x8ce0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0x8e20",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_init": {
+        "address": "0x8a10",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_remove": {
+        "address": "0x8c50",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0x89d0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_advance": {
+        "address": "0x8e80",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0x90a0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0x9170",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_delay": {
+        "address": "0x9030",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_get": {
+        "address": "0x8e70",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_is_set": {
+        "address": "0x91f0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0x9590",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0x95b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_sched_os_timer_exp"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x19098",
+        "first": "0x0",
+        "last": "0x19098"
+      },
+      "g_os_sleep_list": {
+        "address": "0x190a8",
+        "first": "0x0",
+        "last": "0x190a8"
+      }
+    },
+    "syscfg_sha256": "de4df63c19cdbf20f150be1cce8a6fbe16708a038fed1149dcd5815bb97b837b",
+    "elf_sha256": "bf43134167914f99f165cda1686716f9eb725c69cabe260d48450af4fa5300f0",
+    "size": [
+      "85837",
+      "2816",
+      "606424"
+    ],
+    "global_bytes": {
+      "g_current_task": 8,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 16,
+      "g_os_sleep_list": 16,
+      "g_os_task_list": 16,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/sim/os_arch.c": "03b96a0e2c4d87cc8eebfa86461844fb4abdbb7650c60e25f712b03bc343e77c",
+      "arch/sim/os_arch_stack_frame.s": "413f4e5f50355a55d328754cbc6d6c8edd05370d59f90196a6a520ed3697d522"
+    },
+    "cargo": {
+      "member": "rust_mynewt_kernel-f55dac0ad756ee0f.akzp2i8v3v8geikkso3bls8cy.rcgu.o",
+      "member_sha256": "5a441185d99b5e4a0008e419797a9b4ae960be149e3d5d9f1b6264a3ce2d2df9",
+      "layout_checks": 191
+    },
+    "map": "artifacts/m3/stages/time/builds/rust/lifecycle-native/lifecycle.elf.map"
+  },
+  "c/lifecycle": {
+    "owners": {
+      "PendSV_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SVC_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SysTick_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__aeabi_unwind_cpp_pr0": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_last_ctx_sw_time": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_run_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sleep_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_task_list": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "g_os_time": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "g_task_id": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init_task_stack": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_default_irq": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "os_default_irq_asm": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_flags": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_get_uptime": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_get_uptime_usec": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_gettimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sched": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_ctx_sw_hook": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_get_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_insert": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_next_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_os_timer_exp": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_remove": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resume": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_set_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_sleep": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_suspend": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_set_env": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_settimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_task_count": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get_next": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_init": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_remove": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_stacktop_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_time_advance": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_listen": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_remove": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_delay": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_get": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_is_set": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ms_to_ticks": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ticks_to_ms": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "timer_handler": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "memcpy": "@apache-mynewt-core_libc_baselibc.a(memcpy.o)",
+      "memset": "@apache-mynewt-core_libc_baselibc.a(memset.o)"
+    },
+    "kernel_sources": [
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s",
+      "arch/cortex_m4/os_arch_arm.c",
+      "arch/cortex_m4/os_fault.c",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sched.c",
+      "os_sem.c",
+      "os_stacktrace.c",
+      "os_task.c",
+      "os_time.c"
+    ],
+    "compiled_units": 248,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x20002210",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x20002214",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x2000020c",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x20000214",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x2000221c",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "g_os_time": {
+        "address": "0x20002258",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "g_task_id": {
+        "address": "0x20002224",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_get_uptime": {
+        "address": "0xde0c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0xde48",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0xdd00",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_sched": {
+        "address": "0xd8ac",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0xd5e8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0xd644",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_insert": {
+        "address": "0xd594",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0xd8a0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0xd81c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_remove": {
+        "address": "0xd710",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resort": {
+        "address": "0xd90c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resume": {
+        "address": "0xd8dc",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0xd650",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0xd674",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0xd65c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0xd794",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0xd858",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_settimeofday": {
+        "address": "0xdd98",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_task_count": {
+        "address": "0xd950",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get": {
+        "address": "0xda98",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0xdaf4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_init": {
+        "address": "0xd968",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_remove": {
+        "address": "0xda4c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0xd95c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_time_advance": {
+        "address": "0xdc0c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0xdc80",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0xdcd0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_delay": {
+        "address": "0xdc58",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_get": {
+        "address": "0xdc00",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_is_set": {
+        "address": "0xdd38",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0xde96",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0xdec0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      }
+    },
+    "migrated_gc": [],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x2000020c",
+        "first": "0x0",
+        "last": "0x2000020c"
+      },
+      "g_os_sleep_list": {
+        "address": "0x20000214",
+        "first": "0x0",
+        "last": "0x20000214"
+      }
+    },
+    "syscfg_sha256": "22b6be6b1ac2039d5e19e1810134495ad5d9cdca26d18129d15358ac83d0868a",
+    "elf_sha256": "e5f6f119a011da9cdc9040e07aa70ad6d93738f7f979cd85ae96a44b683c6f6d",
+    "size": [
+      "18036",
+      "616",
+      "13568"
+    ],
+    "global_bytes": {
+      "g_current_task": 4,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 8,
+      "g_os_sleep_list": 8,
+      "g_os_task_list": 8,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/cortex_m4/m4/HAL_CM4.s": "971bf140f08f8f069ce6b62c0f34a62d3039efe528362e846af2cfd429391e96",
+      "arch/cortex_m4/m4/SVC_Table.s": "4a4a7ef2efa26a18fcce9d5d30650926e199fc3135dfee0a048c5a40892bd367",
+      "arch/cortex_m4/os_arch_arm.c": "c000b2f5ab03abf36c500538eb0ad844c4fe3da3d196399420f30859884ad064",
+      "arch/cortex_m4/os_fault.c": "85d826a1fe04d2da47d7344aeea469a570eb82952f4f4a589ad0b6cfddbcb87c"
+    },
+    "cargo": {},
+    "map": "artifacts/m3/stages/time/builds/c/lifecycle/lifecycle.elf.map"
+  },
+  "rust/lifecycle": {
+    "owners": {
+      "PendSV_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SVC_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SysTick_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__aeabi_unwind_cpp_pr0": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init_task_stack": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_default_irq": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "os_default_irq_asm": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_inited": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_flags": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_set_env": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "timer_handler": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "g_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_os_last_ctx_sw_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_os_run_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_os_sleep_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_os_task_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_os_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "g_task_id": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_get_uptime": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_get_uptime_usec": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_gettimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_ctx_sw_hook": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_get_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_insert": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_next_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_resume": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_set_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_sleep": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_suspend": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_wakeup": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_sched_wakeup_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_settimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_count": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_info_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_info_get_next": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_init": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_task_stacktop_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_advance": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_change_listen": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_change_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_delay": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_is_set": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_ms_to_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "os_time_ticks_to_ms": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)",
+      "memcpy": "@apache-mynewt-core_libc_baselibc.a(memcpy.o)",
+      "memset": "@apache-mynewt-core_libc_baselibc.a(memset.o)"
+    },
+    "kernel_sources": [
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s",
+      "arch/cortex_m4/os_arch_arm.c",
+      "arch/cortex_m4/os_fault.c",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sem.c",
+      "os_stacktrace.c"
+    ],
+    "compiled_units": 246,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x20002214",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x20002218",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x20000210",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x20000218",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x20002220",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_os_time": {
+        "address": "0x20002228",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "g_task_id": {
+        "address": "0x2000221c",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_get_uptime": {
+        "address": "0xe7e8",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0xe88c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0xe72c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched": {
+        "address": "0xda4c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0xd924",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0xda28",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_insert": {
+        "address": "0xd8a8",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0xda40",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_remove": {
+        "address": "0xdba4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_resort": {
+        "address": "0xdda2",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_resume": {
+        "address": "0xdaa4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0xda34",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0xdaf6",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0xda86",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0xdc58",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0xdd64",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_settimeofday": {
+        "address": "0xe5c6",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_count": {
+        "address": "0xde28",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_info_get": {
+        "address": "0xe06c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0xe27e",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_init": {
+        "address": "0xde66",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_remove": {
+        "address": "0xdffe",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0xde34",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_advance": {
+        "address": "0xe2c0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0xe4b0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0xe54a",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_delay": {
+        "address": "0xe45c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_get": {
+        "address": "0xe2b4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_is_set": {
+        "address": "0xe5ac",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0xe91e",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0xe93a",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o)"
+      }
+    },
+    "migrated_gc": [
+      "os_sched_os_timer_exp"
+    ],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x20000210",
+        "first": "0x0",
+        "last": "0x20000210"
+      },
+      "g_os_sleep_list": {
+        "address": "0x20000218",
+        "first": "0x0",
+        "last": "0x20000218"
+      }
+    },
+    "syscfg_sha256": "22b6be6b1ac2039d5e19e1810134495ad5d9cdca26d18129d15358ac83d0868a",
+    "elf_sha256": "719bcba63e17532ed853463cb423dc1f1b5bfe5a9db7a66d2cfb26791cfd7dc5",
+    "size": [
+      "24332",
+      "616",
+      "13560"
+    ],
+    "global_bytes": {
+      "g_current_task": 4,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 8,
+      "g_os_sleep_list": 8,
+      "g_os_task_list": 8,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/cortex_m4/m4/HAL_CM4.s": "971bf140f08f8f069ce6b62c0f34a62d3039efe528362e846af2cfd429391e96",
+      "arch/cortex_m4/m4/SVC_Table.s": "4a4a7ef2efa26a18fcce9d5d30650926e199fc3135dfee0a048c5a40892bd367",
+      "arch/cortex_m4/os_arch_arm.c": "c000b2f5ab03abf36c500538eb0ad844c4fe3da3d196399420f30859884ad064",
+      "arch/cortex_m4/os_fault.c": "85d826a1fe04d2da47d7344aeea469a570eb82952f4f4a589ad0b6cfddbcb87c"
+    },
+    "cargo": {
+      "member": "rust_mynewt_kernel-4da3dfef518b4005.ajiwae9u3y5mnjpu8a1azlhbh.rcgu.o",
+      "member_sha256": "30a2487f5a130aea8c0820a342510efcd23525a80afd4215490023e2b2efb010",
+      "layout_checks": 191
+    },
+    "map": "artifacts/m3/stages/time/builds/rust/lifecycle/lifecycle.elf.map"
+  },
+  "c/lifecycle-opt": {
+    "owners": {
+      "PendSV_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SVC_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SysTick_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__aeabi_unwind_cpp_pr0": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_last_ctx_sw_time": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_run_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sleep_list": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_task_list": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "g_os_time": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "g_task_id": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init_task_stack": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_default_irq": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "os_default_irq_asm": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_flags": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_get_uptime": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_get_uptime_usec": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_gettimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sched": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_ctx_sw_hook": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_get_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_insert": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_next_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_os_timer_exp": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_remove": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resort": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_resume": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_set_current_task": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_sleep": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_suspend": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_sched_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_sched.o)",
+      "os_set_env": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_settimeofday": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_task_count": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_info_get_next": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_init": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_remove": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_task_stacktop_get": "@apache-mynewt-core_kernel_os.a(os_task.o)",
+      "os_time_advance": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_listen": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_change_remove": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_delay": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_get": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_is_set": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ms_to_ticks": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "os_time_ticks_to_ms": "@apache-mynewt-core_kernel_os.a(os_time.o)",
+      "timer_handler": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "memcpy": "@apache-mynewt-core_libc_baselibc.a(memcpy.o)",
+      "memset": "@apache-mynewt-core_libc_baselibc.a(memset.o)"
+    },
+    "kernel_sources": [
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s",
+      "arch/cortex_m4/os_arch_arm.c",
+      "arch/cortex_m4/os_fault.c",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sched.c",
+      "os_sem.c",
+      "os_stacktrace.c",
+      "os_task.c",
+      "os_time.c"
+    ],
+    "compiled_units": 252,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x20002728",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x2000272c",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x20000694",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x200006ac",
+        "type": "D",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x20002734",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "g_os_time": {
+        "address": "0x20002770",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "g_task_id": {
+        "address": "0x2000273c",
+        "type": "B",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_get_uptime": {
+        "address": "0xddec",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0xde2c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0xdce8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_sched": {
+        "address": "0xd5d4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0xd564",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0xd5bc",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_insert": {
+        "address": "0xd4d8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0xd930",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0xd8b4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_remove": {
+        "address": "0xd744",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resort": {
+        "address": "0xd93c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_resume": {
+        "address": "0xd620",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0xd5c8",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0xd648",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0xd604",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0xd810",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0xd8f0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_sched.o)"
+      },
+      "os_settimeofday": {
+        "address": "0xdd3c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_task_count": {
+        "address": "0xd994",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get": {
+        "address": "0xdb04",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0xdb60",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_init": {
+        "address": "0xd9a0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_remove": {
+        "address": "0xdabe",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0xdab4",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_task.o)"
+      },
+      "os_time_advance": {
+        "address": "0xdbcc",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0xdc74",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0xdcac",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_delay": {
+        "address": "0xdc4c",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_get": {
+        "address": "0xdbc0",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_is_set": {
+        "address": "0xdd24",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0xde58",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0xde72",
+        "type": "T",
+        "provider": "@apache-mynewt-core_kernel_os.a(os_time.o)"
+      }
+    },
+    "migrated_gc": [],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x20000694",
+        "first": "0x0",
+        "last": "0x20000694"
+      },
+      "g_os_sleep_list": {
+        "address": "0x200006ac",
+        "first": "0x0",
+        "last": "0x200006ac"
+      }
+    },
+    "syscfg_sha256": "38d34aed6e1676c50cccccd78b7e4f05876f94e822fd07b91ab0ee33581f6936",
+    "elf_sha256": "73b843acec2e05a2beaa78e43636f8df8ca97588adca641d7ace5fa5f9cc4707",
+    "size": [
+      "23600",
+      "648",
+      "16320"
+    ],
+    "global_bytes": {
+      "g_current_task": 4,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 24,
+      "g_os_sleep_list": 24,
+      "g_os_task_list": 8,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/cortex_m4/m4/HAL_CM4.s": "755f8ce6f05b8acea17169e1e16f26eb06257d501020d1b4be59e99cdb646d66",
+      "arch/cortex_m4/m4/SVC_Table.s": "4a4a7ef2efa26a18fcce9d5d30650926e199fc3135dfee0a048c5a40892bd367",
+      "arch/cortex_m4/os_arch_arm.c": "84a48d9bd77885e8ab84df983026b68192c30e46960e74d8c06a364310c34f25",
+      "arch/cortex_m4/os_fault.c": "9f217533712255ee9f1a52c19762523c868fde2b7b86f9c69add30a3ae52b60a"
+    },
+    "cargo": {},
+    "map": "artifacts/m3/stages/time/builds/c/lifecycle-opt/lifecycle.elf.map"
+  },
+  "rust/lifecycle-opt": {
+    "owners": {
+      "PendSV_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SVC_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "SysTick_Handler": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__aeabi_unwind_cpp_pr0": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "__assert_func": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "g_callout_list": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "g_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_idle_ctr": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_main_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "g_os_mempool_list": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "g_os_sanity_check_list": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_sanity_check_mu": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "g_os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_arch_ctx_sw": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_in_critical": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_init_task_stack": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_arch_os_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_os_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_restore_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_save_sr": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_start": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_arch_task_stack_init": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_callout_init": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_remaining_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_reset": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_stop": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_tick": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_callout_wakeup_ticks": "@apache-mynewt-core_kernel_os.a(os_callout.o)",
+      "os_cputime_get32": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_init": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_cputime_timer_relative": "@apache-mynewt-core_kernel_os.a(os_cputime.o)",
+      "os_default_irq": "@apache-mynewt-core_kernel_os.a(os_fault.o)",
+      "os_default_irq_asm": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_dev_create": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_initialize_all": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_dev_reset": "@apache-mynewt-core_kernel_os.a(os_dev.o)",
+      "os_eventq_dflt_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_get_no_wait": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_init": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_loop": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_put": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_remove": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_eventq_run": "@apache-mynewt-core_kernel_os.a(os_eventq.o)",
+      "os_flags": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "os_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_init_idle_task": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_mbuf_pool_init": "@apache-mynewt-core_kernel_os.a(os_mbuf.o)",
+      "os_mempool_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_mempool_module_init": "@apache-mynewt-core_kernel_os.a(os_mempool.o)",
+      "os_msys_init": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_register": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_msys_reset": "@apache-mynewt-core_kernel_os.a(os_msys.o)",
+      "os_mutex_init": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_pend": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_mutex_release": "@apache-mynewt-core_kernel_os.a(os_mutex.o)",
+      "os_pkg_init": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_sanity_check_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_check_register": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_init": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_sanity_run": "@apache-mynewt-core_kernel_os.a(os_sanity.o)",
+      "os_set_env": "@apache-mynewt-core_kernel_os.a(HAL_CM4.o)",
+      "os_start": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "os_started": "@apache-mynewt-core_kernel_os.a(os.o)",
+      "timer_handler": "@apache-mynewt-core_kernel_os.a(os_arch_arm.o)",
+      "g_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_os_last_ctx_sw_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_os_run_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_os_sleep_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_os_task_list": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_os_time": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "g_task_id": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_get_uptime": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_get_uptime_usec": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_gettimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_ctx_sw_hook": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_get_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_insert": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_next_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_os_timer_exp": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_resort": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_resume": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_set_current_task": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_sleep": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_suspend": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_wakeup": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_sched_wakeup_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_settimeofday": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_count": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_info_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_info_get_next": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_init": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_task_stacktop_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_advance": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_change_listen": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_change_remove": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_delay": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_get": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_is_set": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_ms_to_ticks": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "os_time_ticks_to_ms": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)",
+      "memcpy": "@apache-mynewt-core_libc_baselibc.a(memcpy.o)",
+      "memset": "@apache-mynewt-core_libc_baselibc.a(memset.o)"
+    },
+    "kernel_sources": [
+      "arch/cortex_m4/m4/HAL_CM4.s",
+      "arch/cortex_m4/m4/SVC_Table.s",
+      "arch/cortex_m4/os_arch_arm.c",
+      "arch/cortex_m4/os_fault.c",
+      "endian.c",
+      "os.c",
+      "os_callout.c",
+      "os_cputime.c",
+      "os_cputime_1mhz.c",
+      "os_cputime_high.c",
+      "os_cputime_pwr2.c",
+      "os_dev.c",
+      "os_error.c",
+      "os_eventq.c",
+      "os_heap.c",
+      "os_mbuf.c",
+      "os_mempool.c",
+      "os_msys.c",
+      "os_mutex.c",
+      "os_sanity.c",
+      "os_sem.c",
+      "os_stacktrace.c"
+    ],
+    "compiled_units": 250,
+    "migrated": {
+      "g_current_task": {
+        "address": "0x20002c4c",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_os_last_ctx_sw_time": {
+        "address": "0x20002c50",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_os_run_list": {
+        "address": "0x20000698",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_os_sleep_list": {
+        "address": "0x200006b0",
+        "type": "D",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_os_task_list": {
+        "address": "0x20002c58",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_os_time": {
+        "address": "0x20002c60",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "g_task_id": {
+        "address": "0x20002c54",
+        "type": "B",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_get_uptime": {
+        "address": "0xf094",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_get_uptime_usec": {
+        "address": "0xf116",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_gettimeofday": {
+        "address": "0xf004",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched": {
+        "address": "0xe858",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_ctx_sw_hook": {
+        "address": "0xe7d4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_get_current_task": {
+        "address": "0xe834",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_insert": {
+        "address": "0xe782",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_next_task": {
+        "address": "0xe84c",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_os_timer_exp": {
+        "address": "0xea3a",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_remove": {
+        "address": "0xe962",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_resort": {
+        "address": "0xeab0",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_resume": {
+        "address": "0xe8ac",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_set_current_task": {
+        "address": "0xe840",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_sleep": {
+        "address": "0xe8da",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_suspend": {
+        "address": "0xe88e",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_wakeup": {
+        "address": "0xe9d2",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_sched_wakeup_ticks": {
+        "address": "0xea84",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_settimeofday": {
+        "address": "0xeec4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_count": {
+        "address": "0xeade",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_info_get": {
+        "address": "0xec1e",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_info_get_next": {
+        "address": "0xec94",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_init": {
+        "address": "0xeaf4",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_remove": {
+        "address": "0xebd2",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_task_stacktop_get": {
+        "address": "0xeaea",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_advance": {
+        "address": "0xecc2",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_change_listen": {
+        "address": "0xee28",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_change_remove": {
+        "address": "0xee66",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_delay": {
+        "address": "0xedf8",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_get": {
+        "address": "0xecb6",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_is_set": {
+        "address": "0xeeaa",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_ms_to_ticks": {
+        "address": "0xf148",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      },
+      "os_time_ticks_to_ms": {
+        "address": "0xf164",
+        "type": "T",
+        "provider": "librust_mynewt_kernel.a(rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o)"
+      }
+    },
+    "migrated_gc": [],
+    "reset_heads": {
+      "g_os_run_list": {
+        "address": "0x20000698",
+        "first": "0x0",
+        "last": "0x20000698"
+      },
+      "g_os_sleep_list": {
+        "address": "0x200006b0",
+        "first": "0x0",
+        "last": "0x200006b0"
+      }
+    },
+    "syscfg_sha256": "38d34aed6e1676c50cccccd78b7e4f05876f94e822fd07b91ab0ee33581f6936",
+    "elf_sha256": "b79e0f8949ebdd920914ebc71cc9f5a663d726272b5773a467e4a1d1809a2db8",
+    "size": [
+      "26000",
+      "648",
+      "16320"
+    ],
+    "global_bytes": {
+      "g_current_task": 4,
+      "g_os_last_ctx_sw_time": 4,
+      "g_os_run_list": 24,
+      "g_os_sleep_list": 24,
+      "g_os_task_list": 8,
+      "g_os_time": 4,
+      "g_task_id": 1
+    },
+    "arch_object_sha256": {
+      "arch/cortex_m4/m4/HAL_CM4.s": "755f8ce6f05b8acea17169e1e16f26eb06257d501020d1b4be59e99cdb646d66",
+      "arch/cortex_m4/m4/SVC_Table.s": "4a4a7ef2efa26a18fcce9d5d30650926e199fc3135dfee0a048c5a40892bd367",
+      "arch/cortex_m4/os_arch_arm.c": "84a48d9bd77885e8ab84df983026b68192c30e46960e74d8c06a364310c34f25",
+      "arch/cortex_m4/os_fault.c": "9f217533712255ee9f1a52c19762523c868fde2b7b86f9c69add30a3ae52b60a"
+    },
+    "cargo": {
+      "member": "rust_mynewt_kernel-7fbea1f0bfb0e5a6.rust_mynewt_kernel.37b383eabcf58036-cgu.0.rcgu.o",
+      "member_sha256": "dbd537058d8d3ae06c303cd4ee52c352f2b9fb581d7ea415a9674532ea933789",
+      "layout_checks": 201
+    },
+    "map": "artifacts/m3/stages/time/builds/rust/lifecycle-opt/lifecycle.elf.map"
+  }
+}

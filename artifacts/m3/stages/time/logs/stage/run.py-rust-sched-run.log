@@ -1,0 +1,6 @@
+$ MYNEWT_M3_STAGE=time scripts/run.py rust sched-run
+$ cd /tmp/tmp7zuyl0sw && '/root/开源贡献/rust-mynewt/.work/m3/stages/time/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf'
+sched-trace 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m3/stages/time/logs/rust-sched-run.log

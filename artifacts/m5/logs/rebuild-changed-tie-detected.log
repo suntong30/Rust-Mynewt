@@ -1,0 +1,4 @@
+$ cd /tmp/tmpqp38pey9 && '/root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf'
+scheduler check failed at line 136, events=0
+
+exit=-4

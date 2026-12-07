@@ -1,0 +1,43 @@
+PASS scripts/doctor.py
+PASS scripts/run.py rust host-test
+PASS scripts/check-stage.py sem
+PASS scripts/check-stage.py mutex
+PASS scripts/check-stage.py eventq
+PASS scripts/run.py c blinky
+PASS scripts/run.py c smoke
+PASS scripts/run.py c smoke-opt
+PASS scripts/run.py c selftest
+PASS scripts/run.py c smoke-native
+PASS scripts/run.py c native-run
+PASS scripts/run.py c sched
+PASS scripts/run.py c sched-opt
+PASS scripts/run.py c sched-trace
+PASS scripts/run.py c sched-native
+PASS scripts/run.py c sched-run
+PASS scripts/run.py rust blinky
+PASS scripts/run.py rust smoke
+PASS scripts/run.py rust smoke-opt
+PASS scripts/run.py rust selftest
+PASS scripts/run.py rust smoke-native
+PASS scripts/run.py rust native-run
+PASS scripts/run.py rust sched
+PASS scripts/run.py rust sched-opt
+PASS scripts/run.py rust sched-trace
+PASS scripts/run.py rust sched-native
+PASS scripts/run.py rust sched-run
+PASS scripts/audit.py
+PASS scripts/inventory.py
+PASS scripts/emulate.py c blinky
+PASS scripts/emulate.py c smoke
+PASS scripts/emulate.py c smoke-opt
+PASS scripts/emulate.py c sched
+PASS scripts/emulate.py c sched-opt
+PASS scripts/emulate.py c sched-trace
+PASS scripts/emulate.py rust blinky
+PASS scripts/emulate.py rust smoke
+PASS scripts/emulate.py rust smoke-opt
+PASS scripts/emulate.py rust sched
+PASS scripts/emulate.py rust sched-opt
+PASS scripts/emulate.py rust sched-trace
+PASS scripts/check-scheduling.py
+PASS scripts/check-rebuild.py

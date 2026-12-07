@@ -1,0 +1,21 @@
+{
+  "boot_and_service_registration": true,
+  "advertisements_with_name_and_ans": 6,
+  "example_frame": "d6be898e4020b979b8783ed6020106030311180f096e696d626c652d626c6570727068020a00",
+  "peripheral_connections": 3,
+  "central_connections": 3,
+  "disconnect_reasons": [
+    "520",
+    "520",
+    "520"
+  ],
+  "reconnect_both": true,
+  "central_discovery_errors": [
+    "7",
+    "7"
+  ],
+  "central_read_callbacks": [],
+  "central_write_callbacks": [],
+  "central_subscribe_callbacks": [],
+  "service_discovery": "FAIL"
+}

@@ -1,0 +1,9 @@
+2026-12-07T12:05:49.419215+00:00 $ scripts/check-stage.py task
+PASS task: 35 upstream cases, 17 scheduler events, 29 lifecycle events, native and two ARM profiles; ABI/map audit
+2026-12-07T12:06:28.357211+00:00 exit=0
+2026-12-07T12:06:28.357271+00:00 $ scripts/check-stage.py time
+PASS time: 35 upstream cases, 17 scheduler events, 29 lifecycle events, native and two ARM profiles; ABI/map audit
+2026-12-07T12:07:06.700361+00:00 exit=0
+2026-12-07T12:07:06.700439+00:00 $ scripts/check-stage.py callout
+PASS callout: 35 upstream cases, 17 scheduler events, 29 lifecycle events, native and two ARM profiles; ABI/map audit
+2026-12-07T12:07:45.107284+00:00 exit=0

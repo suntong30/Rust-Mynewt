@@ -1,0 +1,4 @@
+$ cd /tmp/tmpwteq_ygz && '/root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust/bin/targets/memory-native/app/apps/memory/memory.elf'
+memory assertion at 145 pool=0 chains=0
+
+exit=-4

@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=msys scripts/run.py c ipc-opt
+Building target targets/ipc-opt
+Using overlay targets/ipc-opt/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/ipc-opt/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/logs/c-ipc-opt.log

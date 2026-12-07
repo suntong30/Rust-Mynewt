@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   9672	    604	   8944	  19220	   4b14	/root/开源贡献/rust-mynewt/.work/rust/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf

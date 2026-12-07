@@ -1,0 +1,4 @@
+$ cd /tmp/tmpjc7d87jx && '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf'
+scheduler check failed at line 136, events=0
+
+exit=-4

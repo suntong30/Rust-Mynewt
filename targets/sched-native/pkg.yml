@@ -1,0 +1,4 @@
+pkg.name: targets/sched-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,-Map=bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf.map

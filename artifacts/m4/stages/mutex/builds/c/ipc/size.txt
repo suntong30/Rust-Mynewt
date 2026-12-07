@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  15928	    612	  22088	  38628	   96e4	/root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/ipc/app/apps/ipc/ipc.elf

@@ -1,0 +1,3 @@
+$ MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust memory-opt
+memory-stress 8192 512 1825172437 3410075885 2159743266 471231933
+PASS Renode rust/memory-opt: ['0x0', '0x1', '0x2000', '0x200', '0x6cc9ebd5', '0xcb41a0ed', '0x80bb1122', '0x1c166dbd'] (/root/开源贡献/rust-mynewt/artifacts/m5/stages/mempool/logs/rust-memory-opt-renode.log)

@@ -1,0 +1,192 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/c' && newt -j 6 test @apache-mynewt-core/kernel/os
+Testing package @apache-mynewt-core/kernel/os/selftest
+Compiling repos/mbedtls/library/aria.c
+Compiling repos/mbedtls/library/aesni.c
+Compiling repos/mbedtls/library/aesce.c
+Compiling repos/mbedtls/library/asn1write.c
+Compiling repos/mbedtls/library/asn1parse.c
+Compiling repos/mbedtls/library/aes.c
+Compiling repos/mbedtls/library/base64.c
+Compiling repos/mbedtls/library/bignum.c
+Compiling repos/mbedtls/library/bignum_core.c
+Compiling repos/mbedtls/library/bignum_mod.c
+Compiling repos/mbedtls/library/bignum_mod_raw.c
+Compiling repos/mbedtls/library/camellia.c
+Compiling repos/mbedtls/library/ccm.c
+Compiling repos/mbedtls/library/block_cipher.c
+Compiling repos/mbedtls/library/chacha20.c
+Compiling repos/mbedtls/library/chachapoly.c
+Compiling repos/mbedtls/library/cmac.c
+Compiling repos/mbedtls/library/cipher.c
+Compiling repos/mbedtls/library/cipher_wrap.c
+Compiling repos/mbedtls/library/ctr_drbg.c
+Compiling repos/mbedtls/library/constant_time.c
+Compiling repos/mbedtls/library/des.c
+Compiling repos/mbedtls/library/debug.c
+Compiling repos/mbedtls/library/ecdh.c
+Compiling repos/mbedtls/library/dhm.c
+Compiling repos/mbedtls/library/ecdsa.c
+Compiling repos/mbedtls/library/ecjpake.c
+Compiling repos/mbedtls/library/ecp.c
+Compiling repos/mbedtls/library/ecp_curves_new.c
+Compiling repos/mbedtls/library/ecp_curves.c
+Compiling repos/mbedtls/library/entropy.c
+Compiling repos/mbedtls/library/error.c
+Compiling repos/mbedtls/library/entropy_poll.c
+Compiling repos/mbedtls/library/gcm.c
+Compiling repos/mbedtls/library/hkdf.c
+Compiling repos/mbedtls/library/lmots.c
+Compiling repos/mbedtls/library/lms.c
+Compiling repos/mbedtls/library/hmac_drbg.c
+Compiling repos/mbedtls/library/md.c
+Compiling repos/mbedtls/library/md5.c
+Compiling repos/mbedtls/library/memory_buffer_alloc.c
+Compiling repos/mbedtls/library/mps_reader.c
+Compiling repos/mbedtls/library/mps_trace.c
+Compiling repos/mbedtls/library/net_sockets.c
+Compiling repos/mbedtls/library/nist_kw.c
+Compiling repos/mbedtls/library/oid.c
+Compiling repos/mbedtls/library/padlock.c
+Compiling repos/mbedtls/library/pem.c
+Compiling repos/mbedtls/library/pk.c
+Compiling repos/mbedtls/library/pk_ecc.c
+Compiling repos/mbedtls/library/pk_wrap.c
+Compiling repos/mbedtls/library/pkcs12.c
+Compiling repos/mbedtls/library/pkcs7.c
+Compiling repos/mbedtls/library/pkcs5.c
+Compiling repos/mbedtls/library/pkparse.c
+Compiling repos/mbedtls/library/pkwrite.c
+Compiling repos/mbedtls/library/platform.c
+Compiling repos/mbedtls/library/platform_util.c
+Compiling repos/mbedtls/library/poly1305.c
+Compiling repos/mbedtls/library/psa_crypto_cipher.c
+Compiling repos/mbedtls/library/psa_crypto_aead.c
+Compiling repos/mbedtls/library/psa_crypto.c
+Compiling repos/mbedtls/library/psa_crypto_client.c
+Compiling repos/mbedtls/library/psa_crypto_driver_wrappers_no_static.c
+Compiling repos/mbedtls/library/psa_crypto_ecp.c
+Compiling repos/mbedtls/library/psa_crypto_ffdh.c
+Compiling repos/mbedtls/library/psa_crypto_hash.c
+Compiling repos/mbedtls/library/psa_crypto_mac.c
+Compiling repos/mbedtls/library/psa_crypto_pake.c
+Compiling repos/mbedtls/library/psa_crypto_rsa.c
+Compiling repos/mbedtls/library/psa_crypto_se.c
+Compiling repos/mbedtls/library/psa_crypto_random.c
+Compiling repos/mbedtls/library/psa_crypto_slot_management.c
+Compiling repos/mbedtls/library/psa_its_file.c
+Compiling repos/mbedtls/library/psa_crypto_storage.c
+Compiling repos/mbedtls/library/ripemd160.c
+Compiling repos/mbedtls/library/psa_util.c
+Compiling repos/mbedtls/library/rsa_alt_helpers.c
+Compiling repos/mbedtls/library/rsa.c
+Compiling repos/mbedtls/library/sha1.c
+Compiling repos/mbedtls/library/sha256.c
+Compiling repos/mbedtls/library/sha3.c
+Compiling repos/mbedtls/library/sha512.c
+Compiling repos/mbedtls/library/ssl_cache.c
+Compiling repos/mbedtls/library/ssl_ciphersuites.c
+Compiling repos/mbedtls/library/ssl_client.c
+Compiling repos/mbedtls/library/ssl_msg.c
+Compiling repos/mbedtls/library/ssl_ticket.c
+Compiling repos/mbedtls/library/ssl_debug_helpers_generated.c
+Compiling repos/mbedtls/library/ssl_cookie.c
+Compiling repos/mbedtls/library/ssl_tls.c
+Compiling repos/mbedtls/library/ssl_tls12_client.c
+Compiling repos/mbedtls/library/ssl_tls13_client.c
+Compiling repos/mbedtls/library/ssl_tls12_server.c
+Compiling repos/mbedtls/library/ssl_tls13_generic.c
+Compiling repos/mbedtls/library/ssl_tls13_keys.c
+Compiling repos/mbedtls/library/ssl_tls13_server.c
+Compiling repos/mbedtls/library/version.c
+Compiling repos/mbedtls/library/timing.c
+Compiling repos/mbedtls/library/threading.c
+Compiling repos/mbedtls/library/version_features.c
+Compiling repos/mbedtls/library/x509.c
+Compiling repos/mbedtls/library/x509_create.c
+Compiling repos/mbedtls/library/x509write.c
+Compiling repos/mbedtls/library/x509_csr.c
+Compiling repos/mbedtls/library/x509_crl.c
+Compiling repos/mbedtls/library/x509_crt.c
+Compiling repos/mbedtls/library/x509write_crt.c
+Compiling repos/mbedtls/library/x509write_csr.c
+Compiling repos/apache-mynewt-core/crypto/mbedtls/src/gcm_mynewt.c
+Compiling repos/apache-mynewt-core/hw/bsp/native/src/hal_bsp.c
+Compiling repos/apache-mynewt-core/hw/drivers/flash/enc_flash/src/enc_flash.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/src/mbed_entropy_alt.c
+Compiling repos/apache-mynewt-core/hw/drivers/flash/enc_flash/ef_mbedtls/src/ef_mbedtls.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/src/trng.c
+Compiling repos/apache-mynewt-core/hw/drivers/uart/src/uart.c
+Compiling repos/apache-mynewt-core/hw/hal/src/hal_common.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/trng_sw/src/trng_sw.c
+Compiling repos/apache-mynewt-core/hw/drivers/uart/uart_hal/src/uart_hal.c
+Compiling repos/apache-mynewt-core/hw/hal/src/hal_flash.c
+Compiling repos/apache-mynewt-core/hw/hal/src/sbrk.c
+Compiling repos/apache-mynewt-core/hw/hal/src/sbrk_sim.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_gpio.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_hw_id.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_i2c.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_reset_cause.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_system.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_timer.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_uart.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_watchdog.c
+In file included from repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:30:
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:97:42: error: pasting "hal_flash_dev_" and "(" does not give a valid preprocessing token
+   97 |                        HAL_FLASH_DEV_CAT(hal_flash_dev_, flash_id, _##name)) = { \
+      |                                          ^~~~~~~~~~~~~~
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:92:37: note: in definition of macro 'HAL_FLASH_DEV_CAT_'
+   92 | #define HAL_FLASH_DEV_CAT_(a, b, c) a##b##c
+      |                                     ^
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:97:24: note: in expansion of macro 'HAL_FLASH_DEV_CAT'
+   97 |                        HAL_FLASH_DEV_CAT(hal_flash_dev_, flash_id, _##name)) = { \
+      |                        ^~~~~~~~~~~~~~~~~
+repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:89:1: note: in expansion of macro 'HAL_FLASH_DEV'
+   89 | HAL_FLASH_DEV(native_flash, MYNEWT_VAL(MCU_FLASH_ID), &native_flash_dev);
+      | ^~~~~~~~~~~~~
+bin/targets/unittest/kernel_os_selftest/generated/include/syscfg/syscfg.h:584:35: error: pasting ")" and "_native_flash" does not give a valid preprocessing token
+  584 | #define MYNEWT_VAL_MCU_FLASH_ID (0)
+      |                                   ^
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:92:40: note: in definition of macro 'HAL_FLASH_DEV_CAT_'
+   92 | #define HAL_FLASH_DEV_CAT_(a, b, c) a##b##c
+      |                                        ^
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:97:24: note: in expansion of macro 'HAL_FLASH_DEV_CAT'
+   97 |                        HAL_FLASH_DEV_CAT(hal_flash_dev_, flash_id, _##name)) = { \
+      |                        ^~~~~~~~~~~~~~~~~
+repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:89:1: note: in expansion of macro 'HAL_FLASH_DEV'
+   89 | HAL_FLASH_DEV(native_flash, MYNEWT_VAL(MCU_FLASH_ID), &native_flash_dev);
+      | ^~~~~~~~~~~~~
+bin/targets/unittest/kernel_os_selftest/generated/include/syscfg/syscfg.h:15:49: note: in expansion of macro 'MYNEWT_VAL_MCU_FLASH_ID'
+   15 | #define MYNEWT_VAL(_name)                       MYNEWT_VAL_ ## _name
+      |                                                 ^~~~~~~~~~~
+repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:89:29: note: in expansion of macro 'MYNEWT_VAL'
+   89 | HAL_FLASH_DEV(native_flash, MYNEWT_VAL(MCU_FLASH_ID), &native_flash_dev);
+      |                             ^~~~~~~~~~
+In file included from repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:29,
+                 from repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:30:
+bin/targets/unittest/kernel_os_selftest/generated/include/syscfg/syscfg.h:584:34: error: expected declaration specifiers or '...' before numeric constant
+  584 | #define MYNEWT_VAL_MCU_FLASH_ID (0)
+      |                                  ^
+repos/apache-mynewt-core/kernel/os/include/os/link_tables.h:107:47: note: in definition of macro 'LINK_TABLE_ELEMENT'
+  107 |     const LINK_TABLE_ELEMENT_TYPE(table_name) elem LINK_TABLE_ELEMENT_SECTION( \
+      |                                               ^~~~
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:93:37: note: in expansion of macro 'HAL_FLASH_DEV_CAT_'
+   93 | #define HAL_FLASH_DEV_CAT(a, b, c)  HAL_FLASH_DEV_CAT_(a, b, c)
+      |                                     ^~~~~~~~~~~~~~~~~~
+repos/apache-mynewt-core/hw/hal/include/hal/hal_flash_int.h:97:24: note: in expansion of macro 'HAL_FLASH_DEV_CAT'
+   97 |                        HAL_FLASH_DEV_CAT(hal_flash_dev_, flash_id, _##name)) = { \
+      |                        ^~~~~~~~~~~~~~~~~
+repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:89:1: note: in expansion of macro 'HAL_FLASH_DEV'
+   89 | HAL_FLASH_DEV(native_flash, MYNEWT_VAL(MCU_FLASH_ID), &native_flash_dev);
+      | ^~~~~~~~~~~~~
+bin/targets/unittest/kernel_os_selftest/generated/include/syscfg/syscfg.h:15:49: note: in expansion of macro 'MYNEWT_VAL_MCU_FLASH_ID'
+   15 | #define MYNEWT_VAL(_name)                       MYNEWT_VAL_ ## _name
+      |                                                 ^~~~~~~~~~~
+repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c:89:29: note: in expansion of macro 'MYNEWT_VAL'
+   89 | HAL_FLASH_DEV(native_flash, MYNEWT_VAL(MCU_FLASH_ID), &native_flash_dev);
+      |                             ^~~~~~~~~~
+Error: Test failure(s):
+Passed tests: []
+Failed tests: [kernel/os/selftest]
+
+exit=1

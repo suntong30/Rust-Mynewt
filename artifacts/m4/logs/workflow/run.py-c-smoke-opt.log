@@ -1,0 +1,10 @@
+$ scripts/run.py c smoke-opt
+Building target targets/smoke-opt
+Using overlay targets/smoke-opt/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-opt
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m4/logs/c-smoke-opt.log

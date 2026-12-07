@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Run the normal Cargo hook at the native Newt selftest link boundary."""
+import json
+import os
+from pathlib import Path
+import shlex
+import shutil
+import subprocess
+import sys
+
+real = shutil.which("ld")
+if not real or Path(real).resolve() == Path(__file__).resolve():
+    sys.exit("Cannot locate the native GNU linker")
+
+
+def expand(args):
+    for arg in args:
+        if arg.startswith("@"):
+            yield from expand(shlex.split(Path(arg[1:]).read_text()))
+        else:
+            yield arg
+
+args = list(expand(sys.argv[1:]))
+if "-o" not in args:
+    os.execv(real, [real, *args])
+work = Path.cwd()
+test_root = work/"bin/targets/unittest"
+elf = Path(args[args.index("-o")+1]).resolve()
+parts = elf.relative_to(test_root).parts
+if len(parts) < 3 or parts[1] != "app":
+    sys.exit(f"Unexpected Newt selftest link: {elf}")
+target = test_root/parts[0]
+out = target/"user/pre_link/src"
+out.mkdir(parents=True, exist_ok=True)
+hook = Path(__file__).resolve().parents[1]/"build.py"
+subprocess.run([hook], check=True, env=dict(os.environ, MYNEWT_PROJECT_ROOT=str(work),
+               MYNEWT_BIN_DIR=str(target), MYNEWT_BUILD_PROFILE="debug", MYNEWT_USER_SRC_DIR=str(out)))
+end = args.index("--end-group")
+args[end:end] = [str(out/"librust_mynewt_kernel.a"), str(out/"librust_mynewt_core.a")]
+(target/"rust-abi/selftest-ld.json").write_text(json.dumps([real, *args], indent=2)+"\n")
+os.execv(real, [real, *args])

@@ -1,0 +1,5 @@
+$ RUST_MYNEWT_SANITY_EXPIRE=1 /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check-native/app/apps/core_test/core_test.elf
+testing expired sanity check
+core_test.elf: repos/apache-mynewt-core/kernel/os/src/os_sanity.c:174: os_sanity_run: Assertion `0' failed.
+
+exit=-6

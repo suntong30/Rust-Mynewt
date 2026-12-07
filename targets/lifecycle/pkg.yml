@@ -1,0 +1,5 @@
+pkg.name: targets/lifecycle
+pkg.type: target
+pkg.lflags:
+    - -Wl,--wrap=os_arch_os_init
+    - -Wl,--wrap=os_tick_idle

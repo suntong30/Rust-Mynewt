@@ -1,0 +1,2 @@
+$ scripts/check-rebuild.py
+PASS: five fresh ARM images, generated syscfg, Rust source, header mismatch and recovery.

@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=sem scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt
+selftest 35 live Rust kernel exports, 214 Newt objects
+sched-native 36 live Rust kernel exports, 170 Newt objects
+lifecycle-native 46 live Rust kernel exports, 171 Newt objects
+lifecycle 45 live Rust kernel exports, 244 Newt objects
+lifecycle-opt 46 live Rust kernel exports, 248 Newt objects
+ipc-native 32 live Rust kernel exports, 171 Newt objects
+ipc 29 live Rust kernel exports, 244 Newt objects
+ipc-opt 32 live Rust kernel exports, 248 Newt objects
+PASS sem: ELF/map, 49 archive exports, static heads, source exclusion and target ABI

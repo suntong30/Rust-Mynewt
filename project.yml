@@ -1,0 +1,13 @@
+project.name: rust-mynewt
+project.repositories.allowed: [apache-mynewt-core, nordic-nrfx, arm-CMSIS_5, mbedtls, mcuboot]
+project.repositories.ignored: [apache-mynewt-nimble, apache-mynewt-mcumgr]
+repository.apache-mynewt-core:
+    type: github
+    user: apache
+    repo: mynewt-core
+    vers: 5501b24b427b9893a119c695050ca0d6689be9a9-commit
+repository.mcuboot:
+    type: github
+    user: mcu-tools
+    repo: mcuboot
+    vers: 725d63c9d5bc1bb572d802e7a768daf504186daf-commit

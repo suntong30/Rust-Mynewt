@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  25344	    616	  13560	  39520	   9a60	/root/开源贡献/rust-mynewt/.work/m4/stages/mutex/rust/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf

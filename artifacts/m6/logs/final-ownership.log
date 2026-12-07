@@ -1,0 +1,22 @@
+blinky 62 live Rust kernel exports, 234 Newt objects
+smoke 63 live Rust kernel exports, 226 Newt objects
+smoke-opt 67 live Rust kernel exports, 226 Newt objects
+smoke-native 71 live Rust kernel exports, 155 Newt objects
+sched 70 live Rust kernel exports, 226 Newt objects
+sched-opt 74 live Rust kernel exports, 226 Newt objects
+sched-native 76 live Rust kernel exports, 155 Newt objects
+sched-trace 75 live Rust kernel exports, 230 Newt objects
+selftest 95 live Rust kernel exports, 199 Newt objects
+lifecycle 89 live Rust kernel exports, 227 Newt objects
+lifecycle-opt 93 live Rust kernel exports, 231 Newt objects
+lifecycle-native 90 live Rust kernel exports, 156 Newt objects
+ipc 77 live Rust kernel exports, 227 Newt objects
+ipc-opt 83 live Rust kernel exports, 231 Newt objects
+ipc-native 81 live Rust kernel exports, 156 Newt objects
+memory 102 live Rust kernel exports, 227 Newt objects
+memory-opt 107 live Rust kernel exports, 231 Newt objects
+memory-native 98 live Rust kernel exports, 156 Newt objects
+core-check 108 live Rust kernel exports, 227 Newt objects
+core-check-opt 109 live Rust kernel exports, 227 Newt objects
+core-check-native 115 live Rust kernel exports, 155 Newt objects
+PASS core: ELF/map, 189 configured exports, static storage, source exclusion and target ABI

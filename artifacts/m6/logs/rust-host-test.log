@@ -1,0 +1,28 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m6/rust' && cargo test --locked --offline --manifest-path '/root/开源贡献/rust-mynewt/rust/Cargo.toml' --lib
+warning: unexpected `cfg` condition name: `mynewt_stacktrace`
+   --> src/lib.rs:119:40
+    |
+119 | #[cfg(all(not(test), feature = "core", mynewt_stacktrace))]
+    |                                        ^^^^^^^^^^^^^^^^^
+    |
+    = help: expected names are: `docsrs`, `feature`, and `test` and 31 more
+    = help: consider using a Cargo feature instead
+    = help: or consider adding in `Cargo.toml` the `check-cfg` lint config for the lint:
+             [lints.rust]
+             unexpected_cfgs = { level = "warn", check-cfg = ['cfg(mynewt_stacktrace)'] }
+    = help: or consider adding `println!("cargo::rustc-check-cfg=cfg(mynewt_stacktrace)");` to the top of the `build.rs`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: `#[warn(unexpected_cfgs)]` on by default
+
+warning: `rust-mynewt-kernel` (lib test) generated 1 warning
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.00s
+     Running unittests src/lib.rs (/root/开源贡献/rust-mynewt/rust/target/debug/deps/rust_mynewt_kernel-63bd903665744908)
+
+running 2 tests
+test tests::marker_uses_the_configured_tick_rate ... ok
+test tests::marker_preserves_bits_across_rotation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+exit=0

@@ -1,0 +1,10 @@
+blinky 15 live Rust scheduler exports, 255 Newt objects
+smoke 15 live Rust scheduler exports, 247 Newt objects
+smoke-opt 15 live Rust scheduler exports, 247 Newt objects
+smoke-native 15 live Rust scheduler exports, 174 Newt objects
+sched 18 live Rust scheduler exports, 247 Newt objects
+sched-opt 18 live Rust scheduler exports, 247 Newt objects
+sched-native 18 live Rust scheduler exports, 174 Newt objects
+sched-trace 18 live Rust scheduler exports, 251 Newt objects
+selftest 16 live Rust scheduler exports, 218 Newt objects
+PASS ELF/map, all 18 scheduler exports, static head relocations, source exclusion and target ABI

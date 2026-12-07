@@ -1,0 +1,154 @@
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c2e4 <PendSV_Handler>:
+    c2e4:	4b17      	ldr	r3, [pc, #92]	; (c344 <os_default_irq_asm+0x2a>)
+    c2e6:	681a      	ldr	r2, [r3, #0]
+    c2e8:	4b17      	ldr	r3, [pc, #92]	; (c348 <os_default_irq_asm+0x2e>)
+    c2ea:	6819      	ldr	r1, [r3, #0]
+    c2ec:	4291      	cmp	r1, r2
+    c2ee:	bf08      	it	eq
+    c2f0:	4770      	bxeq	lr
+    c2f2:	f3ef 8c09 	mrs	ip, PSP
+    c2f6:	e92c 0ff0 	stmdb	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c2fa:	f8c1 c000 	str.w	ip, [r1]
+    c2fe:	601a      	str	r2, [r3, #0]
+    c300:	f8d2 c000 	ldr.w	ip, [r2]
+    c304:	e8bc 0ff0 	ldmia.w	ip!, {r4, r5, r6, r7, r8, r9, sl, fp}
+    c308:	f38c 8809 	msr	PSP, ip
+    c30c:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c29e <SVC_Handler>:
+    c29e:	f3ef 8009 	mrs	r0, PSP
+    c2a2:	6981      	ldr	r1, [r0, #24]
+    c2a4:	f811 1c02 	ldrb.w	r1, [r1, #-2]
+    c2a8:	b951      	cbnz	r1, c2c0 <SVC_User>
+    c2aa:	e890 100f 	ldmia.w	r0, {r0, r1, r2, r3, ip}
+    c2ae:	b510      	push	{r4, lr}
+    c2b0:	47e0      	blx	ip
+    c2b2:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+    c2b6:	f3ef 8c09 	mrs	ip, PSP
+    c2ba:	e88c 0007 	stmia.w	ip, {r0, r1, r2}
+    c2be:	4770      	bx	lr
+
+0000c2c0 <SVC_User>:
+    c2c0:	b510      	push	{r4, lr}
+    c2c2:	4a1e      	ldr	r2, [pc, #120]	; (c33c <os_default_irq_asm+0x22>)
+    c2c4:	6812      	ldr	r2, [r2, #0]
+    c2c6:	4291      	cmp	r1, r2
+    c2c8:	d809      	bhi.n	c2de <SVC_Done>
+    c2ca:	4c1d      	ldr	r4, [pc, #116]	; (c340 <os_default_irq_asm+0x26>)
+    c2cc:	f854 4021 	ldr.w	r4, [r4, r1, lsl #2]
+    c2d0:	e890 100f 	ldmia.w	r0, {r0, r1, r2, r3, ip}
+    c2d4:	47a0      	blx	r4
+    c2d6:	f3ef 8c09 	mrs	ip, PSP
+    c2da:	e88c 000f 	stmia.w	ip, {r0, r1, r2, r3}
+
+0000c2de <SVC_Done>:
+    c2de:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+    c2e2:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c30e <SysTick_Handler>:
+    c30e:	b510      	push	{r4, lr}
+    c310:	f005 fb45 	bl	1199e <timer_handler>
+    c314:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+    c318:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c284 <os_set_env>:
+    c284:	f380 8809 	msr	PSP, r0
+    c288:	482b      	ldr	r0, [pc, #172]	; (c338 <os_default_irq_asm+0x1e>)
+    c28a:	7800      	ldrb	r0, [r0, #0]
+    c28c:	3002      	adds	r0, #2
+    c28e:	f380 8814 	msr	CONTROL, r0
+    c292:	f3bf 8f6f 	isb	sy
+    c296:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000fa08 <os_arch_os_start>:
+    fa08:	4671      	mov	r1, lr
+    fa0a:	480b      	ldr	r0, [pc, #44]	; (fa38 <os_arch_os_start+0x30>)
+    fa0c:	6800      	ldr	r0, [r0, #0]
+    fa0e:	3804      	subs	r0, #4
+    fa10:	f7fc fc38 	bl	c284 <os_set_env>
+    fa14:	466b      	mov	r3, sp
+    fa16:	f023 0207 	bic.w	r2, r3, #7
+    fa1a:	4695      	mov	sp, r2
+    fa1c:	b40a      	push	{r1, r3}
+    fa1e:	f002 f83a 	bl	11a96 <_ZN18rust_mynewt_kernel9cortex_m413start_checked17h21593a1f75285dcaE>
+    fa22:	bc0a      	pop	{r1, r3}
+    fa24:	469d      	mov	sp, r3
+    fa26:	2800      	cmp	r0, #0
+    fa28:	d105      	bne.n	fa36 <os_arch_os_start+0x2e>
+    fa2a:	468e      	mov	lr, r1
+    fa2c:	f8df c00c 	ldr.w	ip, [pc, #12]	; fa3c <os_arch_os_start+0x34>
+    fa30:	df00      	svc	0
+    fa32:	2000      	movs	r0, #0
+    fa34:	4770      	bx	lr
+    fa36:	4708      	bx	r1
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0000c31a <os_default_irq_asm>:
+    c31a:	f01e 0f04 	tst.w	lr, #4
+    c31e:	bf0c      	ite	eq
+    c320:	f3ef 8308 	mrseq	r3, MSP
+    c324:	f3ef 8309 	mrsne	r3, PSP
+    c328:	e92d 4ff8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
+    c32c:	4668      	mov	r0, sp
+    c32e:	f005 fbe7 	bl	11b00 <os_default_irq>
+    c332:	e8bd 4ff8 	ldmia.w	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
+    c336:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00011980 <os_arch_save_sr>:
+   11980:	f3ef 8010 	mrs	r0, PRIMASK
+   11984:	b672      	cpsid	i
+   11986:	f000 0001 	and.w	r0, r0, #1
+   1198a:	4770      	bx	lr
+
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0001198c <os_arch_restore_sr>:
+   1198c:	b100      	cbz	r0, 11990 <os_arch_restore_sr+0x4>
+   1198e:	4770      	bx	lr
+   11990:	b662      	cpsie	i
+   11992:	4770      	bx	lr

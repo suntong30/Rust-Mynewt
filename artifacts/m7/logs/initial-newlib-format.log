@@ -1,0 +1,179 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/c' && newt -j 6 build bleprph
+Building target targets/bleprph
+Using overlay targets/bleprph/local.overlay.yml
+Compiling bin/targets/bleprph/generated/src/bleprph-sysdown-app.c
+Compiling bin/targets/bleprph/generated/src/bleprph-logcfg.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/main.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/phy.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/misc.c
+Compiling repos/apache-mynewt-nimble/apps/bleprph/src/gatt_svr.c
+Compiling bin/targets/bleprph/generated/src/bleprph-sysflash.c
+Compiling bin/targets/bleprph/generated/src/bleprph-sysinit-app.c
+Compiling repos/mcuboot/boot/bootutil/src/bootutil_public.c
+Compiling repos/mcuboot/boot/mynewt/flash_map_backend/src/flash_map_extended.c
+Compiling repos/mbedtls/library/aes.c
+Compiling repos/apache-mynewt-core/boot/split/src/split.c
+Compiling repos/apache-mynewt-core/boot/startup/src/interrupts.c
+Assembling repos/apache-mynewt-core/boot/startup/src/arch/cortex_m4/cortex_m4_startup.s
+Compiling repos/mbedtls/library/aesce.c
+Compiling repos/mbedtls/library/aesni.c
+Compiling repos/mbedtls/library/aria.c
+Compiling repos/mbedtls/library/asn1parse.c
+Compiling repos/mbedtls/library/asn1write.c
+Compiling repos/mbedtls/library/base64.c
+Compiling repos/mbedtls/library/bignum.c
+Compiling repos/mbedtls/library/bignum_core.c
+Compiling repos/mbedtls/library/bignum_mod.c
+Compiling repos/mbedtls/library/bignum_mod_raw.c
+Compiling repos/mbedtls/library/block_cipher.c
+Compiling repos/mbedtls/library/camellia.c
+Compiling repos/mbedtls/library/ccm.c
+Compiling repos/mbedtls/library/chacha20.c
+Compiling repos/mbedtls/library/chachapoly.c
+Compiling repos/mbedtls/library/cipher.c
+Compiling repos/mbedtls/library/cipher_wrap.c
+Compiling repos/mbedtls/library/cmac.c
+Compiling repos/mbedtls/library/constant_time.c
+Compiling repos/mbedtls/library/ctr_drbg.c
+Compiling repos/mbedtls/library/debug.c
+Compiling repos/mbedtls/library/des.c
+Compiling repos/mbedtls/library/dhm.c
+Compiling repos/mbedtls/library/ecdh.c
+Compiling repos/mbedtls/library/ecdsa.c
+Compiling repos/mbedtls/library/ecjpake.c
+Compiling repos/mbedtls/library/ecp.c
+Compiling repos/mbedtls/library/ecp_curves.c
+Compiling repos/mbedtls/library/ecp_curves_new.c
+Compiling repos/mbedtls/library/entropy.c
+Compiling repos/mbedtls/library/entropy_poll.c
+Compiling repos/mbedtls/library/error.c
+Compiling repos/mbedtls/library/gcm.c
+Compiling repos/mbedtls/library/hkdf.c
+Compiling repos/mbedtls/library/hmac_drbg.c
+Compiling repos/mbedtls/library/lmots.c
+Compiling repos/mbedtls/library/lms.c
+Compiling repos/mbedtls/library/md.c
+Compiling repos/mbedtls/library/md5.c
+Compiling repos/mbedtls/library/memory_buffer_alloc.c
+Compiling repos/mbedtls/library/mps_reader.c
+Compiling repos/mbedtls/library/mps_trace.c
+Compiling repos/mbedtls/library/net_sockets.c
+Compiling repos/mbedtls/library/nist_kw.c
+Compiling repos/mbedtls/library/oid.c
+Compiling repos/mbedtls/library/padlock.c
+Compiling repos/mbedtls/library/pem.c
+Compiling repos/mbedtls/library/pk.c
+Compiling repos/mbedtls/library/pk_ecc.c
+Compiling repos/mbedtls/library/pk_wrap.c
+Compiling repos/mbedtls/library/pkcs12.c
+Compiling repos/mbedtls/library/pkcs5.c
+Compiling repos/mbedtls/library/pkcs7.c
+Compiling repos/mbedtls/library/pkparse.c
+Compiling repos/mbedtls/library/pkwrite.c
+Compiling repos/mbedtls/library/platform.c
+Compiling repos/mbedtls/library/platform_util.c
+Compiling repos/mbedtls/library/poly1305.c
+Compiling repos/mbedtls/library/psa_crypto.c
+Compiling repos/mbedtls/library/psa_crypto_aead.c
+Compiling repos/mbedtls/library/psa_crypto_cipher.c
+Compiling repos/mbedtls/library/psa_crypto_client.c
+Compiling repos/mbedtls/library/psa_crypto_driver_wrappers_no_static.c
+Compiling repos/mbedtls/library/psa_crypto_ecp.c
+Compiling repos/mbedtls/library/psa_crypto_ffdh.c
+Compiling repos/mbedtls/library/psa_crypto_hash.c
+Compiling repos/mbedtls/library/psa_crypto_mac.c
+Compiling repos/mbedtls/library/psa_crypto_pake.c
+Compiling repos/mbedtls/library/psa_crypto_random.c
+Compiling repos/mbedtls/library/psa_crypto_rsa.c
+Compiling repos/mbedtls/library/psa_crypto_slot_management.c
+Compiling repos/mbedtls/library/psa_crypto_se.c
+Compiling repos/mbedtls/library/psa_crypto_storage.c
+Compiling repos/mbedtls/library/psa_its_file.c
+Compiling repos/mbedtls/library/psa_util.c
+Compiling repos/mbedtls/library/rsa.c
+Compiling repos/mbedtls/library/rsa_alt_helpers.c
+Compiling repos/mbedtls/library/ripemd160.c
+Compiling repos/mbedtls/library/sha1.c
+Compiling repos/mbedtls/library/sha256.c
+Compiling repos/mbedtls/library/sha3.c
+Compiling repos/mbedtls/library/sha512.c
+Compiling repos/mbedtls/library/ssl_cache.c
+Compiling repos/mbedtls/library/ssl_ciphersuites.c
+Compiling repos/mbedtls/library/ssl_client.c
+Compiling repos/mbedtls/library/ssl_cookie.c
+Compiling repos/mbedtls/library/ssl_debug_helpers_generated.c
+Compiling repos/mbedtls/library/ssl_ticket.c
+Compiling repos/mbedtls/library/ssl_msg.c
+Compiling repos/mbedtls/library/ssl_tls.c
+Compiling repos/mbedtls/library/ssl_tls12_client.c
+Compiling repos/mbedtls/library/ssl_tls12_server.c
+Compiling repos/mbedtls/library/ssl_tls13_client.c
+Compiling repos/mbedtls/library/ssl_tls13_generic.c
+Compiling repos/mbedtls/library/ssl_tls13_keys.c
+Compiling repos/mbedtls/library/ssl_tls13_server.c
+Compiling repos/mbedtls/library/threading.c
+Compiling repos/mbedtls/library/timing.c
+Compiling repos/mbedtls/library/version_features.c
+Compiling repos/mbedtls/library/x509.c
+Compiling repos/mbedtls/library/version.c
+Compiling repos/mbedtls/library/x509_create.c
+Compiling repos/mbedtls/library/x509_crl.c
+Compiling repos/mbedtls/library/x509_crt.c
+Compiling repos/mbedtls/library/x509_csr.c
+Compiling repos/mbedtls/library/x509write.c
+Compiling repos/mbedtls/library/x509write_crt.c
+Compiling repos/mbedtls/library/x509write_csr.c
+Compiling repos/apache-mynewt-core/crypto/mbedtls/src/gcm_mynewt.c
+Compiling repos/apache-mynewt-core/encoding/base64/src/base64.c
+Compiling repos/apache-mynewt-core/encoding/base64/src/hex.c
+Compiling repos/tinycbor/src/cborencoder.c
+Compiling repos/tinycbor/src/cborencoder_close_container_checked.c
+Compiling repos/apache-mynewt-core/encoding/cborattr/src/cborattr.c
+Compiling repos/tinycbor/src/cborerrorstrings.c
+Compiling repos/tinycbor/src/cborparser.c
+Compiling repos/tinycbor/src/cborparser_dup_string.c
+Compiling repos/apache-mynewt-core/encoding/tinycbor/src/cbor_cnt_writer.c
+Compiling repos/apache-mynewt-core/encoding/tinycbor/src/cbor_mbuf_reader.c
+Compiling repos/apache-mynewt-core/encoding/tinycbor/src/cbor_reader.c
+Compiling repos/apache-mynewt-core/encoding/tinycbor/src/cbor_mynewt.c
+Compiling repos/apache-mynewt-core/encoding/tinycbor/src/cbor_mbuf_writer.c
+Compiling repos/tinycbor/src/cborpretty.c
+Compiling repos/tinycbor/src/cborpretty_stdio.c
+Compiling repos/tinycbor/src/cborvalidation.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_append.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_area_info.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_elem_info.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_getnext.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_rotate.c
+Compiling repos/apache-mynewt-core/fs/fcb/src/fcb_walk.c
+Compiling repos/apache-mynewt-core/hw/bsp/nordic_pca10056/src/hal_bsp.c
+Compiling repos/apache-mynewt-core/hw/cmsis-core/src/arm_mpu.c
+Compiling repos/apache-mynewt-core/hw/cmsis-core/src/cmsis_nvic.c
+Compiling repos/apache-mynewt-core/hw/drivers/uart/src/uart.c
+Error: repos/tinycbor/src/cborpretty.c: In function 'value_to_pretty':
+repos/tinycbor/src/cborpretty.c:379:34: error: expected ')' before 'PRIu64'
+  379 |             err = stream(out, "%" PRIu64, val);
+      |                                  ^~~~~~~
+      |                                  )
+repos/tinycbor/src/cborpretty.c:379:32: error: spurious trailing '%' in format [-Werror=format=]
+  379 |             err = stream(out, "%" PRIu64, val);
+      |                                ^
+repos/tinycbor/src/cborpretty.c:384:39: error: expected ')' before 'PRIu64'
+  384 |                 err = stream(out, "-%" PRIu64, val);
+      |                                       ^~~~~~~
+      |                                       )
+repos/tinycbor/src/cborpretty.c:384:37: error: spurious trailing '%' in format [-Werror=format=]
+  384 |                 err = stream(out, "-%" PRIu64, val);
+      |                                     ^
+repos/tinycbor/src/cborpretty.c:455:30: error: expected ')' before 'PRIu64'
+  455 |         err = stream(out, "%" PRIu64 "%s(", tag, get_indicator(it, flags));
+      |                              ^~~~~~~
+      |                              )
+repos/tinycbor/src/cborpretty.c:455:28: error: spurious trailing '%' in format [-Werror=format=]
+  455 |         err = stream(out, "%" PRIu64 "%s(", tag, get_indicator(it, flags));
+      |                            ^
+cc1: all warnings being treated as errors
+
+
+exit=1

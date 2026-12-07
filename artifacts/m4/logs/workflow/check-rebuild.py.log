@@ -1,0 +1,2 @@
+$ scripts/check-rebuild.py
+PASS twenty fresh ARM images, configuration, ABI, scheduler, lifecycle, IPC fault injections and forbidden C provider

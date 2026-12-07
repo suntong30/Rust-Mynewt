@@ -1,0 +1,2 @@
+syscfg.vals:
+    OS_CTX_SW_STACK_CHECK: 1

@@ -1,0 +1,10 @@
+$ scripts/run.py rust sched-trace
+Executing integration/marker/./build.py
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi release, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/sched-trace/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/sched-trace/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-trace
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/logs/rust-sched-trace.log

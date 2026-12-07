@@ -1,0 +1,8 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m4/c' && newt -j 6 build ipc-native
+Building target targets/ipc-native
+Using overlay targets/ipc-native/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/ipc-native/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc-native
+
+exit=0

@@ -1,0 +1,2 @@
+$ scripts/check-stage.py sem
+PASS sem: 35 upstream cases, 17 scheduler events, 29 lifecycle events, 28 IPC events on native and two ARM profiles, ABI/map audit

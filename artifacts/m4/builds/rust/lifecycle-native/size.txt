@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  88125	   3800	 606392	 698317	  aa7cd	/root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf

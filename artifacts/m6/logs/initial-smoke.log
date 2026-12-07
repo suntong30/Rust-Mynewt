@@ -1,0 +1,26 @@
+note: function defined here
+   --> ./.work/m6/rust/bin/targets/smoke/rust-abi/bindings.rs:157:12
+    |
+157 |     pub fn realloc(
+    |            ^^^^^^^
+158 |         arg1: *mut ::core::ffi::c_void,
+159 |         arg2: ::core::ffi::c_uint,
+    |         ----
+help: you can convert a `usize` to a `u32` and panic if the converted value doesn't fit
+    |
+39  |     unsafe { locked(|| c::realloc(ptr, size.try_into().unwrap())) }
+    |                                            ++++++++++++++++++++
+
+Some errors have detailed explanations: E0308, E0425.
+For more information about an error, try `rustc --explain E0308`.
+error: could not compile `rust-mynewt-kernel` (lib) due to 10 previous errors
+Traceback (most recent call last):
+  File "/root/开源贡献/rust-mynewt/.work/m6/rust/integration/marker/build.py", line 40, in <module>
+    subprocess.run(args, env=dict(os.environ, CARGO_ENCODED_RUSTFLAGS="\x1f".join(flags),
+  File "/opt/conda/lib/python3.8/subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['cargo', 'build', '--locked', '--offline', '--manifest-path', '/root/开源贡献/rust-mynewt/rust/Cargo.toml', '--target', 'thumbv7em-none-eabi', '--target-dir', '/root/开源贡献/rust-mynewt/.work/m6/rust/bin/targets/smoke/cargo', '--no-default-features', '--features', 'core']' returned non-zero exit status 101.
+Error: command [/root/开源贡献/rust-mynewt/.work/m6/rust/integration/marker/build.py] exited with nonzero status 1
+
+exit=1
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/rust-smoke.log

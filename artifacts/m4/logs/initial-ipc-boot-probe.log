@@ -1,0 +1,4 @@
+$ cd /tmp/tmp9_ejxekd && '/root/开源贡献/rust-mynewt/.work/m4/c/bin/targets/ipc-native/app/apps/ipc/ipc.elf'
+ipc.elf: repos/apache-mynewt-core/kernel/sim/src/sim_sched_sig.c:110: sim_restore_sr: Assertion `os_arch_in_critical()' failed.
+
+exit=-6

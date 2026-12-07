@@ -1,0 +1,3 @@
+syscfg.vals:
+    OS_CTX_SW_STACK_CHECK: 1
+    OS_TASK_RUN_TIME_CPUTIME: 1

@@ -1,0 +1,4 @@
+$ cd /tmp/tmpqatq3l1q && '/root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/unittest/integration_gatt_test/app/integration/gatt_test/integration_gatt_test.elf'
+[pass] bleprph_native/bleprph_att_security 
+
+exit=0

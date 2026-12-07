@@ -1,0 +1,20 @@
+PASS scripts/doctor.py
+PASS scripts/run.py c blinky
+PASS scripts/run.py c smoke
+PASS scripts/run.py c smoke-opt
+PASS scripts/run.py c selftest
+PASS scripts/run.py c smoke-native
+PASS scripts/run.py c native-run
+PASS scripts/run.py rust host-test
+PASS scripts/run.py rust smoke
+PASS scripts/run.py rust smoke-opt
+PASS scripts/run.py rust smoke-native
+PASS scripts/run.py rust native-run
+PASS scripts/audit.py
+PASS scripts/inventory.py
+PASS scripts/emulate.py c blinky
+PASS scripts/emulate.py c smoke
+PASS scripts/emulate.py c smoke-opt
+PASS scripts/emulate.py rust smoke
+PASS scripts/emulate.py rust smoke-opt
+PASS scripts/check-rebuild.py

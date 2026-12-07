@@ -1,0 +1,30 @@
+$ scripts/check-rebuild.py
+Traceback (most recent call last):
+  File "/root/开源贡献/rust-mynewt/scripts/check-rebuild.py", line 149, in <module>
+    check(Path(scratch))
+  File "/root/开源贡献/rust-mynewt/scripts/check-rebuild.py", line 142, in check
+    raise RuntimeError("Restored C semaphore was not identified: "+details[-1200:])
+RuntimeError: Restored C semaphore was not identified: y.yml
+Compiling repos/apache-mynewt-core/kernel/os/src/os_sem.c
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Archiving @apache-mynewt-core_kernel_os.a
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/.work/rebuild-dhj0r7pc/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.06s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/rebuild-dhj0r7pc/.work/m4/rust/bin/targets/ipc/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/rebuild-dhj0r7pc/.work/m4/rust/bin/targets/ipc/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc
+
+exit=0
+Traceback (most recent call last):
+  File "scripts/audit.py", line 349, in <module>
+    main()
+  File "scripts/audit.py", line 323, in main
+    baseline, c_units, c_args, _ = audit("c", name)
+  File "scripts/audit.py", line 129, in audit
+    require(kern_src.resolve() == ROOT/"repos/apache-mynewt-core/kernel/os/src", "Kernel checkout mismatch")
+  File "scripts/audit.py", line 34, in require
+    raise ValueError(message)
+ValueError: Kernel checkout mismatch
+

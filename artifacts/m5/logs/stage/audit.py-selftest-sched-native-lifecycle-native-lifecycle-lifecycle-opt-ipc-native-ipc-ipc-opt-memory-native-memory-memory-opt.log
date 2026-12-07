@@ -1,0 +1,13 @@
+$ MYNEWT_KERNEL_STAGE=msys scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt memory-native memory memory-opt
+selftest 79 live Rust kernel exports, 209 Newt objects
+sched-native 62 live Rust kernel exports, 165 Newt objects
+lifecycle-native 73 live Rust kernel exports, 166 Newt objects
+lifecycle 61 live Rust kernel exports, 239 Newt objects
+lifecycle-opt 62 live Rust kernel exports, 243 Newt objects
+ipc-native 64 live Rust kernel exports, 166 Newt objects
+ipc 49 live Rust kernel exports, 239 Newt objects
+ipc-opt 52 live Rust kernel exports, 243 Newt objects
+memory-native 84 live Rust kernel exports, 166 Newt objects
+memory 78 live Rust kernel exports, 239 Newt objects
+memory-opt 80 live Rust kernel exports, 243 Newt objects
+PASS msys: ELF/map, 110 archive exports, static heads, source exclusion and target ABI

@@ -1,0 +1,273 @@
+{
+  "fresh-c-blinky": {
+    "command": "scripts/run.py c blinky",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b"
+  },
+  "fresh-c-smoke": {
+    "command": "scripts/run.py c smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "8f24d6932f890da4dbc19037c85ee77fb2ca859f3163fbabd6fc66fc7bfe5f31"
+  },
+  "fresh-c-smoke-opt": {
+    "command": "scripts/run.py c smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "da0b33f762e9cb46b2084b7e82b11275cd71caa0d283e01ed452d1cd817b3bea"
+  },
+  "fresh-c-sched": {
+    "command": "scripts/run.py c sched",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "af23f664bc885f650c7a16dd8cb45f63816d9ef6f9be29585c2b7f63978f36b7"
+  },
+  "fresh-c-sched-opt": {
+    "command": "scripts/run.py c sched-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "5960191391305f947bde311ee0de62e7537f2677fe003bcf35f631ce58214428"
+  },
+  "fresh-c-sched-trace": {
+    "command": "scripts/run.py c sched-trace",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "a2ad74c75612a91ed799ebb9f4dcfc7712dd54894a6a962ef8b18508702e05c9"
+  },
+  "fresh-c-lifecycle": {
+    "command": "scripts/run.py c lifecycle",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "f05a6ce83c5b52d8d9ac65cfc9cfba05a03b545200a8e884511f0a1a497ec5d1"
+  },
+  "fresh-c-lifecycle-opt": {
+    "command": "scripts/run.py c lifecycle-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "636e3212a8f98bf8108cc681c7f3935806a242be0ca2a215b0d62b5ee9b7d81f"
+  },
+  "fresh-c-ipc": {
+    "command": "scripts/run.py c ipc",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "53e39a46d58e0c65e9ffa1f45e8f90995e580eacba119edd496fbfb13ce8394c"
+  },
+  "fresh-c-ipc-opt": {
+    "command": "scripts/run.py c ipc-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "90d329abdb5c7fe72d6f405f2969d1b9e5d31764c922d641b198af1ae9dc9446"
+  },
+  "fresh-rust-blinky": {
+    "command": "scripts/run.py rust blinky",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "823be29d222e735e2b82e9db86a5b4dd555fced614f3918bb27d8450744a9476"
+  },
+  "fresh-rust-smoke": {
+    "command": "scripts/run.py rust smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "d501b8362f934a9947bba4920f0327eceacf29f9f4db3179a4d59894850abf4a"
+  },
+  "fresh-rust-smoke-opt": {
+    "command": "scripts/run.py rust smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "02c73b5b1d494658dbf8d4786d0bf09db3446ca041683b5b497cf33cf96bae9d"
+  },
+  "fresh-rust-sched": {
+    "command": "scripts/run.py rust sched",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "17453258544a5ccdff58d128bae0656682db1cae50fa94285ba3948813b41030"
+  },
+  "fresh-rust-sched-opt": {
+    "command": "scripts/run.py rust sched-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "ef0517e16183a73b816b1b3547863fe4e681bf4a9d7b450eafd49eb42adb51da"
+  },
+  "fresh-rust-sched-trace": {
+    "command": "scripts/run.py rust sched-trace",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "172f831a9f6cde347535e0a6768f89e25f6994dc1b5de9ca36b1eb31832cadb7"
+  },
+  "fresh-rust-lifecycle": {
+    "command": "scripts/run.py rust lifecycle",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "a5501db6ca5eadf6cd98ca0a0c0cc527f5cebe49bd695464a26c7a3f9c710803"
+  },
+  "fresh-rust-lifecycle-opt": {
+    "command": "scripts/run.py rust lifecycle-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "ca11cc9df3c589bc6a413db45be3b4b390ecfc869e767f8ced06359ccc6592fe"
+  },
+  "fresh-rust-ipc": {
+    "command": "scripts/run.py rust ipc",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "20907afebba7b8bd61e383a69c6be6045d2daf239da017f1105290b1f4d2b59a"
+  },
+  "fresh-rust-ipc-opt": {
+    "command": "scripts/run.py rust ipc-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "d2e067cd89ee56a612bb2a21ef32cfac95a93a8b3f05383cc0cf7cdedb4428bd"
+  },
+  "native-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "native-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "rust-source-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-rust-detected": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 252,
+    "expected": "trap"
+  },
+  "header-mismatch-detected": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 1,
+    "expected": "layout"
+  },
+  "restored-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-tie-build": {
+    "command": "scripts/run.py rust sched-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-tie-detected": {
+    "command": "scripts/run.py rust sched-run",
+    "exit": 252,
+    "expected": "priority-order"
+  },
+  "restored-sched-build": {
+    "command": "scripts/run.py rust sched-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-sched-execute": {
+    "command": "scripts/run.py rust sched-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "task-count-build": {
+    "command": "scripts/run.py rust lifecycle-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "task-count-detected": {
+    "command": "scripts/run.py rust lifecycle-run",
+    "exit": 252,
+    "expected": "lifecycle"
+  },
+  "clock-carry-build": {
+    "command": "scripts/run.py rust lifecycle-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "clock-carry-detected": {
+    "command": "scripts/run.py rust lifecycle-run",
+    "exit": 252,
+    "expected": "lifecycle"
+  },
+  "callout-zero-build": {
+    "command": "scripts/run.py rust lifecycle-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "callout-zero-detected": {
+    "command": "scripts/run.py rust lifecycle-run",
+    "exit": 252,
+    "expected": "lifecycle"
+  },
+  "restored-lifecycle-build": {
+    "command": "scripts/run.py rust lifecycle-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-lifecycle-execute": {
+    "command": "scripts/run.py rust lifecycle-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "ipc-equal-waiters-build": {
+    "command": "scripts/run.py rust ipc-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "ipc-equal-waiters-detected": {
+    "command": "scripts/run.py rust ipc-run",
+    "exit": 252,
+    "expected": "ipc"
+  },
+  "ipc-priority-restore-build": {
+    "command": "scripts/run.py rust ipc-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "ipc-priority-restore-detected": {
+    "command": "scripts/run.py rust ipc-run",
+    "exit": 252,
+    "expected": "ipc"
+  },
+  "ipc-poll-order-build": {
+    "command": "scripts/run.py rust ipc-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "ipc-poll-order-detected": {
+    "command": "scripts/run.py rust ipc-run",
+    "exit": 252,
+    "expected": "ipc"
+  },
+  "restored-ipc-build": {
+    "command": "scripts/run.py rust ipc-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-ipc-execute": {
+    "command": "scripts/run.py rust ipc-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "forbidden-c-sem": {
+    "command": "scripts/audit.py ipc",
+    "exit": 1,
+    "expected": "reject old os_sem.o",
+    "log": "artifacts/m4/logs/rebuild-forbidden-c-sem.log"
+  }
+}

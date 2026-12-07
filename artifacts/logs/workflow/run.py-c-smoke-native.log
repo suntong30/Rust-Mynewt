@@ -1,0 +1,9 @@
+$ scripts/run.py c smoke-native
+$ cd '/root/开源贡献/rust-mynewt/.work/c' && newt -j 6 build smoke-native
+Building target targets/smoke-native
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Linking /root/开源贡献/rust-mynewt/.work/c/bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/logs/c-smoke-native.log

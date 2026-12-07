@@ -1,0 +1,4 @@
+$ cd /tmp/tmpm_tbxg_r && '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/memory-native/app/apps/memory/memory.elf'
+memory assertion at 420 pool=0 chains=0
+
+exit=-4

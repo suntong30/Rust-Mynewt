@@ -1,0 +1,4 @@
+$ cd /tmp/tmpfg35abuc && '/root/开源贡献/rust-mynewt/.work/rebuild-etum_7hd/.work/m6/rust/bin/targets/lifecycle-native/app/apps/lifecycle/lifecycle.elf'
+lifecycle failure at 114, events=1
+
+exit=-4

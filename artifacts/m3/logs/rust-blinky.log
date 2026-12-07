@@ -1,0 +1,16 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m3/rust' && newt -j 6 build blinky
+Building target targets/blinky
+Using overlay targets/blinky/local.overlay.yml
+2026/12/07 20:01:57.116 [WARNING] Ignoring override of undefined settings:
+    STATS_IMPLEMENTATION
+Setting history (newest -> oldest):
+    STATS_IMPLEMENTATION: [apps/blinky:stub]
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/blinky/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m3/rust/bin/targets/blinky/app/apps/blinky/blinky.elf
+Target successfully built: targets/blinky
+
+exit=0

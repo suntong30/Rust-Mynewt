@@ -1,0 +1,27 @@
+# Applied to every candidate target, including the Newt unittest target.
+pkg.deps:
+    - integration/marker
+pkg.ignore_files:
+    - '(^|/)os_sched\.c$'
+    - '(^|/)os_task\.c$'
+    - '(^|/)os_time\.c$'
+    - '(^|/)os_callout\.c$'
+    - '(^|/)os_sem\.c$'
+    - '(^|/)os_mutex\.c$'
+    - '(^|/)os_eventq\.c$'
+    - '(^|/)os_mempool\.c$'
+    - '(^|/)os_mbuf\.c$'
+    - '(^|/)os_msys\.c$'
+    - 'kernel/os/src/os\.c$'
+    - 'kernel/os/src/os_sanity\.c$'
+    - 'kernel/os/src/os_cputime\.c$'
+    - 'kernel/os/src/os_cputime_1mhz\.c$'
+    - 'kernel/os/src/os_cputime_high\.c$'
+    - 'kernel/os/src/os_cputime_pwr2\.c$'
+    - 'kernel/os/src/os_dev\.c$'
+    - 'kernel/os/src/os_error\.c$'
+    - 'kernel/os/src/os_heap\.c$'
+    - 'kernel/os/src/os_stacktrace\.c$'
+    - 'kernel/os/src/endian\.c$'
+    - '(^|/)os_arch_arm\.c$'
+    - '(^|/)os_fault\.c$'

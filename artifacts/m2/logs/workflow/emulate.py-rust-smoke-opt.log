@@ -1,0 +1,2 @@
+$ scripts/emulate.py rust smoke-opt
+PASS Renode rust/smoke-opt: ['0x1', '0x81018280'] (/root/开源贡献/rust-mynewt/artifacts/m2/logs/rust-smoke-opt-renode.log)

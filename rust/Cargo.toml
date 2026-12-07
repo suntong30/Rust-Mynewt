@@ -1,0 +1,37 @@
+[package]
+name = "rust-mynewt-kernel"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.86"
+license = "Apache-2.0 AND BSD-3-Clause"
+publish = false
+
+[features]
+default = ["core"]
+core = ["msys"]
+task = []
+time = ["task"]
+callout = ["time"]
+sem = ["callout"]
+mutex = ["sem"]
+eventq = ["mutex"]
+mempool = ["eventq"]
+mbuf = ["mempool"]
+msys = ["mbuf"]
+
+[lib]
+crate-type = ["staticlib"]
+
+[profile.dev]
+panic = "abort"
+codegen-units = 1
+# The upstream Cortex-M4 idle task has a fixed 64-word stack.
+opt-level = 1
+debug-assertions = true
+overflow-checks = true
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+codegen-units = 1
+debug = true

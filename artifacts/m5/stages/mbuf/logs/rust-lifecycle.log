@@ -1,0 +1,13 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust' && newt -j 6 build lifecycle
+Building target targets/lifecycle
+Using overlay targets/lifecycle/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing integration/marker/./build.py
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.45s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust/bin/targets/lifecycle/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/stages/mbuf/rust/bin/targets/lifecycle/app/apps/lifecycle/lifecycle.elf
+Target successfully built: targets/lifecycle
+
+exit=0

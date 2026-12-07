@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust selftest
+Linking /root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust/bin/targets/unittest/kernel_os_selftest/rust-abi    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+
+Executing test: /root/开源贡献/rust-mynewt/.work/m5/stages/mempool/rust/bin/targets/unittest/kernel_os_selftest/app/@apache-mynewt-core/kernel/os/selftest/@apache-mynewt-core_kernel_os_selftest.elf
+Passed tests: [kernel/os/selftest]
+All tests passed
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/stages/mempool/logs/rust-selftest.log

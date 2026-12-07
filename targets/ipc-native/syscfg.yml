@@ -1,0 +1,4 @@
+syscfg.vals:
+    OS_CTX_SW_STACK_CHECK: 1
+    OS_EVENTQ_DEBUG: 1
+    OS_EVENTQ_MONITOR: 1

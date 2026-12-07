@@ -1,0 +1,4 @@
+$ cd /tmp/tmpds6hyvzx && '/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory-native/app/apps/memory/memory.elf'
+memory-stress 8192 512 1825172437 3410075885 2159743266 471231933
+
+exit=0

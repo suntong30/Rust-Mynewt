@@ -1,0 +1,17 @@
+$ scripts/audit.py
+blinky 30 live Rust kernel exports, 249 Newt objects
+smoke 34 live Rust kernel exports, 241 Newt objects
+smoke-opt 35 live Rust kernel exports, 241 Newt objects
+smoke-native 40 live Rust kernel exports, 168 Newt objects
+sched 41 live Rust kernel exports, 241 Newt objects
+sched-opt 42 live Rust kernel exports, 241 Newt objects
+sched-native 45 live Rust kernel exports, 168 Newt objects
+sched-trace 44 live Rust kernel exports, 245 Newt objects
+selftest 46 live Rust kernel exports, 212 Newt objects
+lifecycle 56 live Rust kernel exports, 242 Newt objects
+lifecycle-opt 57 live Rust kernel exports, 246 Newt objects
+lifecycle-native 56 live Rust kernel exports, 169 Newt objects
+ipc 44 live Rust kernel exports, 242 Newt objects
+ipc-opt 47 live Rust kernel exports, 246 Newt objects
+ipc-native 47 live Rust kernel exports, 169 Newt objects
+PASS eventq: ELF/map, 64 archive exports, static heads, source exclusion and target ABI

@@ -1,0 +1,28 @@
+000000 [ts=0us, mod=0 level=0 ]registered service 0x1800 with handle=1
+000001 [ts=7812us, mod=0 level=0 ]registering characteristic 0x2a00 with def_handle=2 val_handle=3
+000002 [ts=15624us, mod=0 level=0 ]registering characteristic 0x2a01 with def_handle=4 val_handle=5
+000003 [ts=23436us, mod=0 level=0 ]registered service 0x1801 with handle=6
+000004 [ts=31248us, mod=0 level=0 ]registering characteristic 0x2a05 with def_handle=7 val_handle=8
+000005 [ts=39060us, mod=0 level=0 ]registering characteristic 0x2b3a with def_handle=10 val_handle=11
+000007 [ts=54684us, mod=0 level=0 ]registering characteristic 0x2b29 with def_handle=12 val_handle=13
+000009 [ts=70308us, mod=0 level=0 ]registered service 0x1811 with handle=14
+000010 [ts=78120us, mod=0 level=0 ]registering characteristic 0x2a47 with def_handle=15 val_handle=16
+000012 [ts=93744us, mod=0 level=0 ]registering characteristic 0x2a46 with def_handle=17 val_handle=18
+000013 [ts=101556us, mod=0 level=0 ]registering characteristic 0x2a48 with def_handle=20 val_handle=21
+000015 [ts=117180us, mod=0 level=0 ]registering characteristic 0x2a45 with def_handle=22 val_handle=23
+000017 [ts=132804us, mod=0 level=0 ]registering characteristic 0x2a44 with def_handle=25 val_handle=26
+000018 [ts=140616us, mod=0 level=0 ]registered service 0x180a with handle=27
+000019 [ts=148428us, mod=0 level=0 ]registering characteristic 0x2a24 with def_handle=28 val_handle=29
+000020 [ts=156240us, mod=0 level=0 ]registering characteristic 0x2a26 with def_handle=30 val_handle=31
+000022 [ts=171864us, mod=0 level=0 ]registered service 8d53dc1d-1db7-4cd3-868b-8a527460aa84 with handle=32
+000024 [ts=187488us, mod=0 level=0 ]registering characteristic da2e7828-fbce-4e01-ae9e-261174997c48 with def_handle=33 val_handle=34
+000026 [ts=203112us, mod=0 level=0 ]registered service 59462f12-9543-9999-12c8-58b459a2712d with handle=36
+000027 [ts=210924us, mod=0 level=0 ]registering characteristic 5c3a659e-897e-45e1-b016-007107c96df6 with def_handle=37 val_handle=38
+000030 [ts=234360us, mod=0 level=0 ]registering characteristic 5c3a659e-897e-45e1-b016-007107c96df7 with def_handle=39 val_handle=40
+000033 [ts=257796us, mod=4 level=1 ]GAP procedure initiated: stop advertising.
+000034 [ts=265608us, mod=4 level=1 ]GAP procedure initiated: advertise; 
+000035 [ts=273420us, mod=4 level=1 ]disc_mode=2
+000036 [ts=281232us, mod=4 level=1 ] adv_channel_map=0 own_addr_type=1 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+000039 [ts=304668us, mod=4 level=1 ]
+001441 M7 HANDOFFS 1056
+001441 M7 NO TIMINGS: inactive cycle counter

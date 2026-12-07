@@ -1,0 +1,12 @@
+{
+  "c": {
+    "inputs": 4114,
+    "checksum": "0xff5c56a2",
+    "seed": "0x52840"
+  },
+  "rust": {
+    "inputs": 4114,
+    "checksum": "0xff5c56a2",
+    "seed": "0x52840"
+  }
+}

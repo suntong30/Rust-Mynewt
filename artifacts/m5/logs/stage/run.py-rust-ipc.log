@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=msys scripts/run.py rust ipc
+   Compiling rust-mynewt-kernel v0.1.0 (/root/开源贡献/rust-mynewt/rust)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.65s
+Cargo thumbv7em-none-eabi debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/ipc/rust-abi
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/rust/bin/targets/ipc/app/apps/ipc/ipc.elf
+Target successfully built: targets/ipc
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/logs/rust-ipc.log

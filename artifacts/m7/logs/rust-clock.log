@@ -1,0 +1,68 @@
+$ arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb-interwork -mthumb -Wall -fno-exceptions -ffunction-sections -fdata-sections -fno-common -Werror -Os -ggdb -std=c11 -DMYNEWT=1 -DARCH_cortex_m4 -DARCH_NAME=cortex_m4 -DAPP_bleprph -DAPP_NAME=bleprph -DBSP_nordic_pca10056 -DBSP_NAME=nordic_pca10056 '-DMBEDTLS_USER_CONFIG_FILE=<mbedtls/config_mynewt.h>' -DNRFX_NVMC_ENABLED=1 -DNRF52840_XXAA -Ibin/targets/bleprph/generated/include -Ibin/targets/bleprph/user/pre_build/include -Iintegration/marker/include -Irepos/apache-mynewt-core/boot/split/include -Irepos/apache-mynewt-core/boot/startup/include -Irepos/apache-mynewt-core/crypto/mbedtls/include -Irepos/apache-mynewt-core/crypto/mbedtls/include/mbedtls -Irepos/apache-mynewt-core/encoding/base64/include -Irepos/apache-mynewt-core/encoding/cborattr/include -Irepos/apache-mynewt-core/encoding/tinycbor/include -Irepos/apache-mynewt-core/fs/fcb/include -Irepos/apache-mynewt-core/hw/bsp/nordic_pca10056/include -Irepos/apache-mynewt-core/hw/bsp/nordic_pca10056/include/bsp -Irepos/apache-mynewt-core/hw/cmsis-core/include -Irepos/apache-mynewt-core/hw/drivers/uart/include -Irepos/apache-mynewt-core/hw/drivers/uart/uart_hal/include -Irepos/apache-mynewt-core/hw/hal/include -Irepos/apache-mynewt-core/hw/mcu/nordic/include -Irepos/apache-mynewt-core/hw/mcu/nordic/nrf52xxx/include -Irepos/apache-mynewt-core/hw/mcu/nordic/nrf_common/include -Irepos/apache-mynewt-core/kernel/os/include -Irepos/apache-mynewt-core/kernel/os/include/os/arch/cortex_m4 -Irepos/apache-mynewt-core/libc/baselibc/include -Irepos/apache-mynewt-core/mgmt/imgmgr/include -Irepos/apache-mynewt-core/mgmt/mcumgr/cmd/img_mgmt/include -Irepos/apache-mynewt-core/mgmt/mcumgr/cmd/log_mgmt/include -Irepos/apache-mynewt-core/mgmt/mcumgr/cmd/os_mgmt/include -Irepos/apache-mynewt-core/mgmt/mcumgr/cmd/stat_mgmt/include -Irepos/apache-mynewt-core/mgmt/mcumgr/mgmt/include -Irepos/apache-mynewt-core/mgmt/mcumgr/smp/include -Irepos/apache-mynewt-core/mgmt/mcumgr/util/include -Irepos/apache-mynewt-core/mgmt/smp/include -Irepos/apache-mynewt-core/mgmt/smp/transport/ble/include -Irepos/apache-mynewt-core/sys/config/include -Irepos/apache-mynewt-core/sys/console/full/include -Irepos/apache-mynewt-core/sys/defs/include -Irepos/apache-mynewt-core/sys/flash_map/include -Irepos/apache-mynewt-core/sys/id/include -Irepos/apache-mynewt-core/sys/log/common/include -Irepos/apache-mynewt-core/sys/log/full/include -Irepos/apache-mynewt-core/sys/log/modlog/include -Irepos/apache-mynewt-core/sys/mfg/include -Irepos/apache-mynewt-core/sys/reboot/include -Irepos/apache-mynewt-core/sys/stats/full/include -Irepos/apache-mynewt-core/sys/sys/include -Irepos/apache-mynewt-core/sys/sysdown/include -Irepos/apache-mynewt-core/sys/sysinit/include -Irepos/apache-mynewt-core/time/datetime/include -Irepos/apache-mynewt-core/util/cbmem/include -Irepos/apache-mynewt-core/util/crc/include -Irepos/apache-mynewt-core/util/mem/include -Irepos/apache-mynewt-core/util/ring_buffer/include -Irepos/apache-mynewt-core/util/rwlock/include -Irepos/apache-mynewt-core/util/scfg/include -Irepos/apache-mynewt-nimble/apps/bleprph/src -Irepos/apache-mynewt-nimble/nimble/controller/include -Irepos/apache-mynewt-nimble/nimble/drivers/nrf5x/include -Irepos/apache-mynewt-nimble/nimble/host/include -Irepos/apache-mynewt-nimble/nimble/host/services/ans/include -Irepos/apache-mynewt-nimble/nimble/host/services/dis/include -Irepos/apache-mynewt-nimble/nimble/host/services/gap/include -Irepos/apache-mynewt-nimble/nimble/host/services/gatt/include -Irepos/apache-mynewt-nimble/nimble/host/store/config/include -Irepos/apache-mynewt-nimble/nimble/host/util/include -Irepos/apache-mynewt-nimble/nimble/include -Irepos/apache-mynewt-nimble/nimble/transport/include -Irepos/apache-mynewt-nimble/porting/npl/mynewt/include -Irepos/mcuboot/boot/bootutil/include -Irepos/mcuboot/boot/mynewt/flash_map_backend/include -Irepos/mcuboot/boot/mynewt/mcuboot_config/include -Irepos/arm-CMSIS_5/CMSIS/Core/Include -Irepos/arm-CMSIS_5/CMSIS/DSP/Include -Irepos/mbedtls/include -Irepos/mbedtls/library -Irepos/nordic-nrfx -Irepos/nordic-nrfx/bsp/stable -Irepos/nordic-nrfx/bsp/stable/mdk -Irepos/nordic-nrfx/bsp/stable/mdk/common -Irepos/nordic-nrfx/bsp/stable/mdk/nrf51 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52805 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52810 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52811 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52820 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52832 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52833 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf52/nrf52840 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf53 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf53/nrf5340 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf54h -Irepos/nordic-nrfx/bsp/stable/mdk/nrf54h/nrf54h20 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf54l -Irepos/nordic-nrfx/bsp/stable/mdk/nrf54l/nrf54l15 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf91 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf91/nrf9120 -Irepos/nordic-nrfx/bsp/stable/mdk/nrf91/nrf9160 -Irepos/nordic-nrfx/bsp/stable/soc -Irepos/nordic-nrfx/drivers -Irepos/nordic-nrfx/drivers/include -Irepos/nordic-nrfx/drivers/src -Irepos/nordic-nrfx/hal -Irepos/nordic-nrfx/haly -Irepos/nordic-nrfx/helpers -Irepos/tinycbor/src '/root/开源贡献/rust-mynewt/m7/probes/clock.c' -nostdlib -Wl,--gc-sections,-e,m7_clock_probe,-Ttext=0x60000 '-Wl,--just-symbols=/root/开源贡献/rust-mynewt/.work/m7/rust/bin/targets/bleprph/app/@apache-mynewt-nimble/apps/bleprph/bleprph.elf' -o '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.elf'
+$ arm-none-eabi-objcopy -j .text -j .rodata -O binary '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.elf' '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.bin'
+
+/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00060000 <m7_clock_probe>:
+   60000:	e92d 4ff8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
+   60004:	4f12      	ldr	r7, [pc, #72]	; (60050 <m7_clock_probe+0x50>)
+   60006:	4c13      	ldr	r4, [pc, #76]	; (60054 <m7_clock_probe+0x54>)
+   60008:	f8df 8050 	ldr.w	r8, [pc, #80]	; 6005c <m7_clock_probe+0x5c>
+   6000c:	f8df 9050 	ldr.w	r9, [pc, #80]	; 60060 <m7_clock_probe+0x60>
+   60010:	f8df a050 	ldr.w	sl, [pc, #80]	; 60064 <m7_clock_probe+0x64>
+   60014:	4606      	mov	r6, r0
+   60016:	2500      	movs	r5, #0
+   60018:	2d11      	cmp	r5, #17
+   6001a:	bf98      	it	ls
+   6001c:	f85a b025 	ldrls.w	fp, [sl, r5, lsl #2]
+   60020:	fb08 9707 	mla	r7, r8, r7, r9
+   60024:	bf88      	it	hi
+   60026:	46bb      	movhi	fp, r7
+   60028:	4658      	mov	r0, fp
+   6002a:	f7b1 fc57 	bl	118dc <os_cputime_usecs_to_ticks>
+   6002e:	4044      	eors	r4, r0
+   60030:	4658      	mov	r0, fp
+   60032:	f7b1 fc5a 	bl	118ea <os_cputime_ticks_to_usecs>
+   60036:	4b08      	ldr	r3, [pc, #32]	; (60058 <m7_clock_probe+0x58>)
+   60038:	435c      	muls	r4, r3
+   6003a:	4044      	eors	r4, r0
+   6003c:	435c      	muls	r4, r3
+   6003e:	3501      	adds	r5, #1
+   60040:	f241 0312 	movw	r3, #4114	; 0x1012
+   60044:	429d      	cmp	r5, r3
+   60046:	d1e7      	bne.n	60018 <m7_clock_probe+0x18>
+   60048:	6034      	str	r4, [r6, #0]
+   6004a:	6075      	str	r5, [r6, #4]
+   6004c:	e7fe      	b.n	6004c <m7_clock_probe+0x4c>
+   6004e:	bf00      	nop
+   60050:	00052840 	.word	0x00052840
+   60054:	811c9dc5 	.word	0x811c9dc5
+   60058:	01000193 	.word	0x01000193
+   6005c:	0019660d 	.word	0x0019660d
+   60060:	3c6ef35f 	.word	0x3c6ef35f
+   60064:	00060068 	.word	0x00060068
+ $ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/config' '/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc'
+23:02:00.4134 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+Renode, version 1.16.1 (d66b0c2a-202602160923)
+
+
+(monitor) i @/root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc
+
+23:02:00.5649 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/clock.resc
+23:02:00.5803 [INFO] System bus created.
+23:02:01.3683 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m7/rust/clock-probe/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+23:02:01.4027 [INFO] sysbus: Loading block of 139484 bytes length at 0xC000.
+23:02:01.4170 [INFO] sysbus: Loading block of 176 bytes length at 0x60000.
+23:02:01.7495 [WARNING] cpu: Patching PC 0x60000 for Thumb mode.
+23:02:01.8391 [INFO] machine-0: Machine started.
+23:02:01.8819 [INFO] machine-0: Machine paused.
+0xFF5C56A2
+
+0x00001012
+
+Renode is quitting
+
+23:02:01.9192 [INFO] machine-0: Disposed.

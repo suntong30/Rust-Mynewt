@@ -1,0 +1,2 @@
+$ MYNEWT_KERNEL_STAGE=mempool scripts/check-memory-diagnostics.py
+PASS six native assertion failures: poison, guard, duplicate return in both kernels

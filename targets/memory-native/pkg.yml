@@ -1,0 +1,4 @@
+pkg.name: targets/memory-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,-Map=%.map

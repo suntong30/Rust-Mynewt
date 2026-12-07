@@ -1,0 +1,2 @@
+$ scripts/check-rebuild.py
+PASS 24 fresh ARM images, configuration, ABI, scheduler, lifecycle, IPC and memory fault injections; four forbidden providers

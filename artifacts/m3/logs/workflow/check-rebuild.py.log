@@ -1,0 +1,2 @@
+$ scripts/check-rebuild.py
+PASS sixteen fresh ARM images, configuration, header, marker, scheduler ordering and three M3 fault injections

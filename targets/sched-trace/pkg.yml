@@ -1,0 +1,9 @@
+pkg.name: targets/sched-trace
+pkg.type: target
+pkg.cflags:
+    - -DQUEUE_MACRO_DEBUG_TRACE
+    - -DQUEUE_MACRO_DEBUG_TRASH
+pkg.lflags:
+    - '-Wl,--wrap=SEGGER_SYSVIEW_OnTaskStopReady'
+    - '-Wl,--wrap=SEGGER_SYSVIEW_OnTaskStartReady'
+    - '-Wl,--wrap=SEGGER_SYSVIEW_OnTaskStopExec'

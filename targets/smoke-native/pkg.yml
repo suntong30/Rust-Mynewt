@@ -1,0 +1,4 @@
+pkg.name: targets/smoke-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,-Map=bin/targets/smoke-native/app/apps/kernel_smoke/kernel_smoke.elf.map

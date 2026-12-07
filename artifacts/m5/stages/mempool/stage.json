@@ -1,0 +1,892 @@
+{
+  "stage": "mempool",
+  "steps": [
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c selftest",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-selftest.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c sched-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-sched-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c sched-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-sched-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c lifecycle-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-lifecycle-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c lifecycle-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-lifecycle-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c lifecycle",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-lifecycle.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c lifecycle",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-lifecycle.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c lifecycle-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-lifecycle-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c lifecycle-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-lifecycle-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c ipc-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-ipc-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c ipc-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-ipc-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c ipc",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-ipc.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c ipc",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-ipc.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c ipc-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-ipc-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c ipc-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-ipc-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c memory-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-memory-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c memory-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-memory-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c memory",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-memory.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c memory",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-memory.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py c memory-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-c-memory-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py c memory-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-c-memory-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust selftest",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-selftest.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust sched-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-sched-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust sched-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-sched-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust lifecycle-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-lifecycle-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust lifecycle-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-lifecycle-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust lifecycle",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-lifecycle.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust lifecycle",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-lifecycle.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust lifecycle-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-lifecycle-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust lifecycle-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-lifecycle-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust ipc-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-ipc-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust ipc-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-ipc-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust ipc",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-ipc.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust ipc",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-ipc.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust ipc-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-ipc-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust ipc-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-ipc-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust memory-native",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-memory-native.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust memory-run",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-memory-run.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust memory",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-memory.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust memory",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-memory.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/run.py rust memory-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/run.py-rust-memory-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/emulate.py rust memory-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/emulate.py-rust-memory-opt.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/check-memory-diagnostics.py",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/check-memory-diagnostics.py.log"
+    },
+    {
+      "command": "MYNEWT_KERNEL_STAGE=mempool scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt memory-native memory memory-opt",
+      "exit": 0,
+      "log": "artifacts/m5/stages/mempool/logs/stage/audit.py-selftest-sched-native-lifecycle-native-lifecycle-lifecycle-opt-ipc-native-ipc-ipc-opt-memory-native-memory-memory-opt.log"
+    }
+  ],
+  "runs": {
+    "c": {
+      "upstream": [
+        "os_mempool_test_suite/os_mempool_test_case",
+        "os_mempool_test_suite/os_mempool_test_ext_basic",
+        "os_mempool_test_suite/os_mempool_test_ext_nested",
+        "os_mutex_test_suite/os_mutex_test_basic",
+        "os_mutex_test_suite/os_mutex_test_case_1",
+        "os_mutex_test_suite/os_mutex_test_case_2",
+        "os_sem_test_suite/os_sem_test_basic",
+        "os_sem_test_suite/os_sem_test_case_1",
+        "os_sem_test_suite/os_sem_test_case_2",
+        "os_sem_test_suite/os_sem_test_case_3",
+        "os_sem_test_suite/os_sem_test_case_4",
+        "os_mbuf_test_suite/os_mbuf_test_alloc",
+        "os_mbuf_test_suite/os_mbuf_test_dup",
+        "os_mbuf_test_suite/os_mbuf_test_dup_pool",
+        "os_mbuf_test_suite/os_mbuf_test_append",
+        "os_mbuf_test_suite/os_mbuf_test_copydata",
+        "os_mbuf_test_suite/os_mbuf_test_pullup",
+        "os_mbuf_test_suite/os_mbuf_test_extend",
+        "os_mbuf_test_suite/os_mbuf_test_adj",
+        "os_mbuf_test_suite/os_mbuf_test_get_pkthdr",
+        "os_mbuf_test_suite/os_mbuf_test_widen",
+        "os_mbuf_test_suite/os_mbuf_test_pack_chains",
+        "os_msys_test_suite/os_msys_test_limit1",
+        "os_msys_test_suite/os_msys_test_limit2",
+        "os_msys_test_suite/os_msys_test_limit3",
+        "os_msys_test_suite/os_msys_test_alloc1",
+        "os_eventq_test_suite/event_test_sr",
+        "os_eventq_test_suite/event_test_poll_sr",
+        "os_eventq_test_suite/event_test_poll_timeout_sr",
+        "os_eventq_test_suite/event_test_poll_single_sr",
+        "os_eventq_test_suite/event_test_poll_0timo",
+        "os_callout_test_suite/callout_test",
+        "os_callout_test_suite/callout_test_stop",
+        "os_callout_test_suite/callout_test_speak",
+        "os_time_test_suite/os_time_test_change"
+      ],
+      "memory": {
+        "memory-native": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        },
+        "memory": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        },
+        "memory-opt": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        }
+      },
+      "scheduler_events": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "lifecycle": {
+        "lifecycle-native": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "native HAL timer task"
+        },
+        "lifecycle": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "nRF52840 TIMER0 in Renode",
+          "ipsr": 24,
+          "tickless_idle_request": 20
+        },
+        "lifecycle-opt": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "nRF52840 TIMER0 in Renode",
+          "ipsr": 24,
+          "tickless_idle_request": 20
+        }
+      },
+      "ipc": {
+        "ipc-native": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": null,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        },
+        "ipc": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": 24,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        },
+        "ipc-opt": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": 24,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    "rust": {
+      "upstream": [
+        "os_mempool_test_suite/os_mempool_test_case",
+        "os_mempool_test_suite/os_mempool_test_ext_basic",
+        "os_mempool_test_suite/os_mempool_test_ext_nested",
+        "os_mutex_test_suite/os_mutex_test_basic",
+        "os_mutex_test_suite/os_mutex_test_case_1",
+        "os_mutex_test_suite/os_mutex_test_case_2",
+        "os_sem_test_suite/os_sem_test_basic",
+        "os_sem_test_suite/os_sem_test_case_1",
+        "os_sem_test_suite/os_sem_test_case_2",
+        "os_sem_test_suite/os_sem_test_case_3",
+        "os_sem_test_suite/os_sem_test_case_4",
+        "os_mbuf_test_suite/os_mbuf_test_alloc",
+        "os_mbuf_test_suite/os_mbuf_test_dup",
+        "os_mbuf_test_suite/os_mbuf_test_dup_pool",
+        "os_mbuf_test_suite/os_mbuf_test_append",
+        "os_mbuf_test_suite/os_mbuf_test_copydata",
+        "os_mbuf_test_suite/os_mbuf_test_pullup",
+        "os_mbuf_test_suite/os_mbuf_test_extend",
+        "os_mbuf_test_suite/os_mbuf_test_adj",
+        "os_mbuf_test_suite/os_mbuf_test_get_pkthdr",
+        "os_mbuf_test_suite/os_mbuf_test_widen",
+        "os_mbuf_test_suite/os_mbuf_test_pack_chains",
+        "os_msys_test_suite/os_msys_test_limit1",
+        "os_msys_test_suite/os_msys_test_limit2",
+        "os_msys_test_suite/os_msys_test_limit3",
+        "os_msys_test_suite/os_msys_test_alloc1",
+        "os_eventq_test_suite/event_test_sr",
+        "os_eventq_test_suite/event_test_poll_sr",
+        "os_eventq_test_suite/event_test_poll_timeout_sr",
+        "os_eventq_test_suite/event_test_poll_single_sr",
+        "os_eventq_test_suite/event_test_poll_0timo",
+        "os_callout_test_suite/callout_test",
+        "os_callout_test_suite/callout_test_stop",
+        "os_callout_test_suite/callout_test_speak",
+        "os_time_test_suite/os_time_test_change"
+      ],
+      "memory": {
+        "memory-native": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        },
+        "memory": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        },
+        "memory-opt": {
+          "pool_operations": 8192,
+          "packet_scenarios": 512,
+          "digests": [
+            1825172437,
+            3410075885,
+            2159743266,
+            471231933
+          ],
+          "seeds": [
+            1,
+            1592594996,
+            2147483649,
+            4294967295
+          ]
+        }
+      },
+      "scheduler_events": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "lifecycle": {
+        "lifecycle-native": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "native HAL timer task"
+        },
+        "lifecycle": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "nRF52840 TIMER0 in Renode",
+          "ipsr": 24,
+          "tickless_idle_request": 20
+        },
+        "lifecycle-opt": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            11,
+            16,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "delivery": "nRF52840 TIMER0 in Renode",
+          "ipsr": 24,
+          "tickless_idle_request": 20
+        }
+      },
+      "ipc": {
+        "ipc-native": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": null,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        },
+        "ipc": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": 24,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        },
+        "ipc-opt": {
+          "events": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            27,
+            28,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "ipsr": 24,
+          "elapsed_ticks": [
+            3,
+            5,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "status": "PASS"
+}

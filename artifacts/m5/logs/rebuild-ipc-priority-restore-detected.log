@@ -1,0 +1,4 @@
+$ cd /tmp/tmporcufgzd && '/root/开源贡献/rust-mynewt/.work/rebuild-h4y06k63/.work/m5/rust/bin/targets/ipc-native/app/apps/ipc/ipc.elf'
+IPC assertion at 78 after 7 events
+
+exit=-4

@@ -1,0 +1,43 @@
+17:12:57.0989 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+Renode, version 1.16.1 (d66b0c2a-202602160923)
+
+(monitor) i $CWD/artifacts/logs/renode-initial.resc
+17:12:57.2404 [INFO] Including script(s): /root/开源贡献/rust-mynewt/artifacts/logs/renode-initial.resc
+17:12:57.2560 [INFO] System bus created.
+17:12:57.8091 [INFO] Downloading https://dl.antmicro.com/projects/renode/svd/NRF52840.svd.gz.
+17:13:00.3512 [INFO] Downloading: https://dl.antmicro.com/projects/renode/svd/NRF52840.svd.gz
+    Progress: 48% (46.77KiB/96.74KiB)
+    Speed: 117.22KB/s.
+17:13:00.4021 [INFO] Download done.
+17:13:00.4028 [INFO] Decompressing file
+17:13:00.4067 [INFO] Decompression done
+17:13:00.6789 [INFO] sysbus: Loaded SVD: /tmp/renode-587214/2f63566a-a524-4dae-9717-b77a03c05eb9.tmp. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+17:13:00.7121 [INFO] sysbus: Loading block of 60924 bytes length at 0x0.
+17:13:00.7253 [INFO] sysbus: Loading block of 8476 bytes length at 0xEDFC.
+17:13:00.7254 [INFO] sysbus: Loading block of 4 bytes length at 0xEE2C.
+17:13:00.7254 [INFO] sysbus: Loading block of 512 bytes length at 0x20000000.
+17:13:01.1842 [INFO] cpu: Guessing VectorTableOffset value to be 0xC000.
+17:13:01.1935 [INFO] machine-0: Machine started.
+17:13:01.2196 [WARNING] sysbus: [cpu: 0xC43E] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2198 [WARNING] sysbus: [cpu: 0xC462] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2199 [WARNING] sysbus: [cpu: 0xC486] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2199 [WARNING] sysbus: [cpu: 0xC4AA] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2199 [WARNING] sysbus: [cpu: 0xC4CE] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2199 [WARNING] sysbus: [cpu: 0xC4F2] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+17:13:01.2204 [WARNING] sysbus: [cpu: 0xC590] ReadDoubleWord from an unimplemented register UICR:NFCPINS (0x1000120C), returning a value from SVD: 0xFFFFFFFF
+17:13:01.2217 [WARNING] sysbus: [cpu: 0xC608] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:CONFIG (0x4001E504) generated from SVD
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC60E] ReadDoubleWord from an unimplemented register NVMC:READY (0x4001E400), returning a value from SVD: 0x1
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC61A] ReadDoubleWord from an unimplemented register UICR:NFCPINS (0x1000120C), returning a value from SVD: 0xFFFFFFFF
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC622] WriteDoubleWord of value 0xFFFFFFFE to an unimplemented register UICR:NFCPINS (0x1000120C) generated from SVD
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC628] ReadDoubleWord from an unimplemented register NVMC:READY (0x4001E400), returning a value from SVD: 0x1
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC634] WriteDoubleWord of value 0x0 to an unimplemented register NVMC:CONFIG (0x4001E504) generated from SVD
+17:13:01.2218 [WARNING] sysbus: [cpu: 0xC63A] ReadDoubleWord from an unimplemented register NVMC:READY (0x4001E400), returning a value from SVD: 0x1
+17:13:01.2277 [INFO] nvic: Resetting platform with SYSRESETREQ
+17:13:01.2362 [INFO] machine-0: Machine paused.
+17:13:01.2428 [WARNING] No action for reset - macro machine_0.reset is not registered.
+17:13:01.2445 [INFO] cpu: Setting initial values: PC = 0x10101, SP = 0x464C457F.
+17:13:01.2448 [INFO] machine-0: Machine resumed.
+17:13:01.3374 [WARNING] sysbus: [cpu: 0x100000] ReadByte from non existing peripheral at 0x100000.
+17:13:01.3383 [ERROR] cpu: CPU abort [PC=0x100000]: Trying to execute code outside RAM or ROM at 0x00100000.
+17:13:30.3634 [INFO] machine-0: Machine paused.
+17:13:30.3901 [INFO] machine-0: Disposed.

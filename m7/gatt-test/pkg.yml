@@ -1,0 +1,23 @@
+pkg.name: integration/gatt_test
+pkg.type: unittest
+pkg.apis: [ble_driver]
+pkg.deps:
+    - "@apache-mynewt-core/test/testutil"
+    - "@apache-mynewt-core/sys/console/stub"
+    - "@apache-mynewt-core/sys/log/full"
+    - "@apache-mynewt-core/sys/log/modlog"
+    - "@apache-mynewt-core/sys/stats/stub"
+    - "@apache-mynewt-core/mgmt/smp/transport/ble"
+    - "@apache-mynewt-nimble/nimble/host"
+    - "@apache-mynewt-nimble/nimble/host/store/config"
+    - "@apache-mynewt-nimble/nimble/transport"
+    - "@apache-mynewt-nimble/nimble/transport/common/hci_h4"
+pkg.cflags:
+    - -Irepos/apache-mynewt-nimble/nimble/host/test/src
+    - -Irepos/apache-mynewt-nimble/nimble/host/src
+    - -Irepos/apache-mynewt-nimble/apps/bleprph/src
+pkg.source_files:
+    - src/main.c
+    - "@apache-mynewt-nimble/apps/bleprph/src/gatt_svr.c"
+    - "@apache-mynewt-nimble/nimble/host/test/src/ble_hs_test_util.c"
+    - "@apache-mynewt-nimble/nimble/host/test/src/ble_hs_test_util_hci.c"

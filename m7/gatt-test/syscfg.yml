@@ -1,0 +1,8 @@
+syscfg.vals:
+    BLE_HS_DEBUG: 1
+    BLE_HS_PHONY_HCI_ACKS: 1
+    BLE_HS_REQUIRE_OS: 0
+    BLE_TRANSPORT_LL: custom
+    MSYS_1_BLOCK_COUNT: 100
+    BLE_SM_LEGACY: 1
+    BLE_SM_SC: 0

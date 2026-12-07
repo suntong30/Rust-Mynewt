@@ -1,0 +1,62 @@
+$ '/root/开源贡献/rust-mynewt/.tools/renode/renode' --disable-xwt --console --plain --config '/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/renode/renode.config' '/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/renode/run.resc'
+22:38:33.3851 [INFO] Loaded monitor commands from: /root/开源贡献/rust-mynewt/.tools/renode/scripts/monitor.py
+Renode, version 1.16.1 (d66b0c2a-202602160923)
+
+
+(monitor) i @/root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/renode/run.resc
+
+22:38:33.5155 [INFO] Including script(s): /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/renode/run.resc
+22:38:33.5300 [INFO] System bus created.
+22:38:34.2726 [INFO] sysbus: Loaded SVD: /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check/renode/nrf52840.svd. Name: nrf52840. Description: nRF52840 reference description for radio MCU with ARM 32-bit Cortex-M4 Microcontroller .
+22:38:34.3301 [INFO] sysbus: Loading block of 66132 bytes length at 0x0.
+22:38:34.3324 [INFO] sysbus: Loading block of 9100 bytes length at 0x10254.
+22:38:34.3325 [INFO] sysbus: Loading block of 4 bytes length at 0x10294.
+22:38:34.3325 [INFO] sysbus: Loading block of 512 bytes length at 0x20000000.
+22:38:34.7985 [INFO] cpu: Guessing VectorTableOffset value to be 0xC000.
+22:38:34.8086 [INFO] machine-0: Machine started.
+22:38:34.8345 [WARNING] sysbus: [cpu: 0xC476] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8347 [WARNING] sysbus: [cpu: 0xC49A] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8347 [WARNING] sysbus: [cpu: 0xC4BE] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8348 [WARNING] sysbus: [cpu: 0xC4E2] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8348 [WARNING] sysbus: [cpu: 0xC506] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8348 [WARNING] sysbus: [cpu: 0xC52A] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8350 [WARNING] sysbus: [cpu: 0xC5EE] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000104, returning 0x00000000.
+22:38:34.8350 [WARNING] sysbus: [cpu: 0xC62C] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000130, returning 0x00000000.
+22:38:34.8350 [WARNING] sysbus: [cpu: 0xC630] (tag: 'FICR') ReadDoubleWord from non existing peripheral at 0x10000134, returning 0x00000000.
+22:38:34.8400 [WARNING] sysbus: [cpu: 0xC3B2] WriteDoubleWord of value 0x1 to an unimplemented register NVMC:ICACHECNF (0x4001E540) generated from SVD
+22:38:34.8437 [WARNING] clock: Unhandled write to offset 0x578 (TraceConfig+0x1c), value 0x1.
+22:38:34.8496 [WARNING] wdt: Write to a dummy implementation of the Config register, value: 0x1
+22:38:34.8584 [WARNING] timer0: Unhandled write to offset 0x508 (BitMode), value 0x3.
+22:38:34.8646 [WARNING] uart0: Unhandled write to offset 0x50C. Unhandled bits: [0, 3-31] when writing value 0x6. Tags: PIN (0x6), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+22:38:34.8647 [WARNING] uart0: Unhandled write to offset 0x514. Unhandled bits: [0-2, 4-31] when writing value 0x8. Tags: PIN (0x8), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+22:38:34.8648 [WARNING] uart0: Unhandled write to offset 0x508. Unhandled bits: [1, 3-31] when writing value 0x5. Tags: PIN (0x5), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+22:38:34.8648 [WARNING] uart0: Unhandled write to offset 0x510. Unhandled bits: [3-31] when writing value 0x7. Tags: PIN (0x7), PORT (0x0), RESERVED (0x0), CONNECT (0x0).
+22:38:34.8711 [WARNING] rtc1: Unhandled write to offset 0x348. Unhandled bits: [0-15, 20-31] when writing value 0xFFFFFFFF.
+22:38:34.8716 [WARNING] rtc1: Unhandled write to offset 0x308. Unhandled bits: [1-15, 20-31] when writing value 0xFFFFFFFF. Tags: OVRFLW (0x1), RESERVED (0x3FFF).
+22:38:35.0607 [INFO] machine-0: Machine paused.
+22:38:35.0621 [INFO] machine-0: Machine resumed.
+22:38:35.3116 [INFO] machine-0: Machine paused.
+0x00000000
+
+0x00000001
+
+0x00000018
+
+0x00000001
+
+0x00000C34
+
+0x000004D2
+
+22:38:35.3170 [INFO] machine-0: Machine resumed.
+22:38:35.3184 [WARNING] nvic: Unhandled read from offset 0xD38 (BusFaultAddress).
+22:38:35.4671 [INFO] machine-0: Machine paused.
+0x00000126
+
+0x00000000
+
+Renode is quitting
+
+22:38:35.4961 [INFO] machine-0: Disposed.
+
+exit=0

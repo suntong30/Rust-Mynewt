@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=eventq scripts/run.py rust sched-native
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Executing integration/marker/./build.py
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.00s
+Cargo x86_64-unknown-linux-gnu debug, verified GCC layouts in /root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/sched-native/rust-abi
+Linking /root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+Target successfully built: targets/sched-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m4/logs/rust-sched-native.log

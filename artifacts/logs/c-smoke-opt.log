@@ -1,0 +1,8 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/c' && newt -j 6 build smoke-opt
+Building target targets/smoke-opt
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/c/bin/targets/smoke-opt/app/apps/kernel_smoke/kernel_smoke.elf
+Target successfully built: targets/smoke-opt
+
+exit=0

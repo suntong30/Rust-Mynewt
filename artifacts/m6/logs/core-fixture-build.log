@@ -1,0 +1,9 @@
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/core-check-native/app/apps/core_test/core_test.elf
+Target successfully built: targets/core-check-native
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-core-check-native.log

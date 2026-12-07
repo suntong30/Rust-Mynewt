@@ -1,0 +1,10 @@
+$ scripts/run.py c blinky
+Setting history (newest -> oldest):
+    STATS_IMPLEMENTATION: [apps/blinky:stub]
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m5/c/bin/targets/blinky/app/apps/blinky/blinky.elf
+Target successfully built: targets/blinky
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m5/logs/c-blinky.log

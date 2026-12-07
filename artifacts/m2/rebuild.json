@@ -1,0 +1,139 @@
+{
+  "fresh-c-blinky": {
+    "command": "scripts/run.py c blinky",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b"
+  },
+  "fresh-c-smoke": {
+    "command": "scripts/run.py c smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "8f24d6932f890da4dbc19037c85ee77fb2ca859f3163fbabd6fc66fc7bfe5f31"
+  },
+  "fresh-c-smoke-opt": {
+    "command": "scripts/run.py c smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "da0b33f762e9cb46b2084b7e82b11275cd71caa0d283e01ed452d1cd817b3bea"
+  },
+  "fresh-c-sched": {
+    "command": "scripts/run.py c sched",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "af23f664bc885f650c7a16dd8cb45f63816d9ef6f9be29585c2b7f63978f36b7"
+  },
+  "fresh-c-sched-opt": {
+    "command": "scripts/run.py c sched-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "5960191391305f947bde311ee0de62e7537f2677fe003bcf35f631ce58214428"
+  },
+  "fresh-c-sched-trace": {
+    "command": "scripts/run.py c sched-trace",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "a2ad74c75612a91ed799ebb9f4dcfc7712dd54894a6a962ef8b18508702e05c9"
+  },
+  "fresh-rust-blinky": {
+    "command": "scripts/run.py rust blinky",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "1b0e3340757005be4eb4319245ffd5cdb02ec45e083c6f3994ff98f9c0f0b39e"
+  },
+  "fresh-rust-smoke": {
+    "command": "scripts/run.py rust smoke",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "14216cb3be571df2054e75f558b457f35b5d19c4cc3dd5d9cd15ff746e76defb"
+  },
+  "fresh-rust-smoke-opt": {
+    "command": "scripts/run.py rust smoke-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "6680bf5ca28a9d6f0a337d72799b0151d1b1beb33ca2eb176c4cb9008564acec"
+  },
+  "fresh-rust-sched": {
+    "command": "scripts/run.py rust sched",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "e85937a4383ce137874be4829ebbd44fb6af9e063891ea6396e705344888eb82"
+  },
+  "fresh-rust-sched-opt": {
+    "command": "scripts/run.py rust sched-opt",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "edcceff397fbf75a3ef4c33d64446816f8d88fbfe6e0f254a44ba6d85e9103b6"
+  },
+  "fresh-rust-sched-trace": {
+    "command": "scripts/run.py rust sched-trace",
+    "exit": 0,
+    "expected": "pass",
+    "firmware_sha256": "84bc86a8cc041eaa6bae1eabeec4a65b3a85d6964642d6760274f9566c4db2a8"
+  },
+  "native-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "native-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "syscfg-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "rust-source-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-rust-detected": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 252,
+    "expected": "trap"
+  },
+  "header-mismatch-detected": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 1,
+    "expected": "layout"
+  },
+  "restored-build": {
+    "command": "scripts/run.py rust smoke-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-execute": {
+    "command": "scripts/run.py rust native-run",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-tie-build": {
+    "command": "scripts/run.py rust sched-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "changed-tie-detected": {
+    "command": "scripts/run.py rust sched-run",
+    "exit": 252,
+    "expected": "priority-order"
+  },
+  "restored-sched-build": {
+    "command": "scripts/run.py rust sched-native",
+    "exit": 0,
+    "expected": "pass"
+  },
+  "restored-sched-execute": {
+    "command": "scripts/run.py rust sched-run",
+    "exit": 0,
+    "expected": "pass"
+  }
+}

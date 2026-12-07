@@ -1,0 +1,7 @@
+pkg.name: integration/bench
+pkg.type: lib
+pkg.deps:
+    - "@apache-mynewt-core/kernel/os"
+    - "@apache-mynewt-core/sys/console"
+pkg.init:
+    m7_bench_init: 600

@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  81508	   3504	 638888	 723900	  b0bbc	/root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf

@@ -1,0 +1,43 @@
+{
+  "usb": [
+    {
+      "product": "ITE Device",
+      "vendor": "048d",
+      "pid": "5702"
+    },
+    {
+      "product": "3-Port USB 2.1 Hub",
+      "vendor": "0bda",
+      "pid": "5411"
+    },
+    {
+      "product": "3-Port USB 3.1 Hub",
+      "vendor": "0bda",
+      "pid": "0411"
+    },
+    {
+      "product": "xHCI Host Controller",
+      "vendor": "1d6b",
+      "pid": "0002"
+    },
+    {
+      "product": "xHCI Host Controller",
+      "vendor": "1d6b",
+      "pid": "0003"
+    }
+  ],
+  "serial": [],
+  "hci": [],
+  "tools": {
+    "nrfutil": null,
+    "nrfjprog": null,
+    "JLinkExe": null,
+    "bluetoothctl": null,
+    "btmgmt": null,
+    "btmon": null
+  },
+  "board_id": null,
+  "peer_id": null,
+  "hardware_runs": [],
+  "latency_samples": 0
+}

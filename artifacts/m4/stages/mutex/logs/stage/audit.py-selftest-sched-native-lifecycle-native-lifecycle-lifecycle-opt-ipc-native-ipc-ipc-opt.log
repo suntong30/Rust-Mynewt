@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=mutex scripts/audit.py selftest sched-native lifecycle-native lifecycle lifecycle-opt ipc-native ipc ipc-opt
+selftest 38 live Rust kernel exports, 213 Newt objects
+sched-native 39 live Rust kernel exports, 169 Newt objects
+lifecycle-native 49 live Rust kernel exports, 170 Newt objects
+lifecycle 48 live Rust kernel exports, 243 Newt objects
+lifecycle-opt 49 live Rust kernel exports, 247 Newt objects
+ipc-native 35 live Rust kernel exports, 170 Newt objects
+ipc 32 live Rust kernel exports, 243 Newt objects
+ipc-opt 35 live Rust kernel exports, 247 Newt objects
+PASS mutex: ELF/map, 52 archive exports, static heads, source exclusion and target ABI

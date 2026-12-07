@@ -1,0 +1,10 @@
+$ MYNEWT_KERNEL_STAGE=core scripts/run.py c memory
+Building target targets/memory
+Using overlay targets/memory/local.overlay.yml
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/memory/app/apps/memory/memory.elf
+Target successfully built: targets/memory
+
+exit=0
+/root/开源贡献/rust-mynewt/artifacts/m6/logs/c-memory.log

@@ -1,0 +1,10 @@
+{
+  "arm_gcc": "arm-none-eabi-gcc (15:9-2019-q4-0ubuntu1) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]",
+  "arm_linker": "GNU ld (2.34-4ubuntu1+13ubuntu1) 2.34",
+  "native_gcc": "gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+  "native_linker": "GNU ld (GNU Binutils) 2.36.1",
+  "rustc": "rustc 1.86.0 (05f9846f8 2025-03-31)",
+  "cargo": "cargo 1.86.0 (adf9b6ad1 2025-02-28)",
+  "bindgen": "bindgen 0.71.1",
+  "newt": "Apache Newt 1.16.0-dev / dd1194d9db76b640ce2093281433f03c475e3363 / unknown"
+}

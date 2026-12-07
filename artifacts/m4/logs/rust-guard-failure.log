@@ -1,0 +1,4 @@
+$ RUST_MYNEWT_TEST_BAD_GUARD=1 /root/开源贡献/rust-mynewt/.work/m4/rust/bin/targets/sched-native/app/apps/scheduler_test/scheduler_test.elf
+scheduler_test.elf: integration/marker/src/sched_platform.c:6: rust_mynewt_sched_assert_failed: Assertion `0 && "scheduler invariant"' failed.
+
+exit=-6

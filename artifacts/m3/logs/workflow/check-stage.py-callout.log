@@ -1,0 +1,2 @@
+$ scripts/check-stage.py callout
+PASS callout: 35 upstream cases, 17 scheduler events, 29 lifecycle events, native and two ARM profiles; ABI/map audit

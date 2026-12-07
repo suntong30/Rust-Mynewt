@@ -1,0 +1,14 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m7/c' && newt -j 6 --overlay newlib.overlay.yml build boot
+Building target targets/boot
+Using overlay targets/boot/local.overlay.yml
+Using overlay newlib.overlay.yml
+2026/12/07 23:02:14.384 [WARNING] Ignoring override of undefined settings:
+    CONSOLE_COMPAT
+Setting history (newest -> oldest):
+    CONSOLE_COMPAT: [@mcuboot/boot/mynewt:1]
+Archiving @apache-mynewt-core_hw_mcu_nordic_nrf_common.list
+Executing @apache-mynewt-core/boot/startup/scripts/generate_linker_script.sh
+Linking /root/开源贡献/rust-mynewt/.work/m7/c/bin/targets/boot/app/@mcuboot/boot/mynewt/mynewt.elf
+Target successfully built: targets/boot
+
+exit=0

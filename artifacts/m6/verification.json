@@ -1,0 +1,473 @@
+{
+  "started": "2026-12-07T14:35:13.286147+00:00",
+  "steps": [
+    {
+      "command": "scripts/doctor.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/doctor.py.log"
+    },
+    {
+      "command": "scripts/run.py rust host-test",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-host-test.log",
+      "runtime": "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+    },
+    {
+      "command": "scripts/check-stage.py core",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/check-stage.py-core.log"
+    },
+    {
+      "command": "scripts/run.py c blinky",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-blinky.log"
+    },
+    {
+      "command": "scripts/run.py c smoke",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-smoke.log"
+    },
+    {
+      "command": "scripts/run.py c smoke-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-smoke-opt.log"
+    },
+    {
+      "command": "scripts/run.py c selftest",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-selftest.log",
+      "cases": [
+        "os_mempool_test_suite/os_mempool_test_case",
+        "os_mempool_test_suite/os_mempool_test_ext_basic",
+        "os_mempool_test_suite/os_mempool_test_ext_nested",
+        "os_mutex_test_suite/os_mutex_test_basic",
+        "os_mutex_test_suite/os_mutex_test_case_1",
+        "os_mutex_test_suite/os_mutex_test_case_2",
+        "os_sem_test_suite/os_sem_test_basic",
+        "os_sem_test_suite/os_sem_test_case_1",
+        "os_sem_test_suite/os_sem_test_case_2",
+        "os_sem_test_suite/os_sem_test_case_3",
+        "os_sem_test_suite/os_sem_test_case_4",
+        "os_mbuf_test_suite/os_mbuf_test_alloc",
+        "os_mbuf_test_suite/os_mbuf_test_dup",
+        "os_mbuf_test_suite/os_mbuf_test_dup_pool",
+        "os_mbuf_test_suite/os_mbuf_test_append",
+        "os_mbuf_test_suite/os_mbuf_test_copydata",
+        "os_mbuf_test_suite/os_mbuf_test_pullup",
+        "os_mbuf_test_suite/os_mbuf_test_extend",
+        "os_mbuf_test_suite/os_mbuf_test_adj",
+        "os_mbuf_test_suite/os_mbuf_test_get_pkthdr",
+        "os_mbuf_test_suite/os_mbuf_test_widen",
+        "os_mbuf_test_suite/os_mbuf_test_pack_chains",
+        "os_msys_test_suite/os_msys_test_limit1",
+        "os_msys_test_suite/os_msys_test_limit2",
+        "os_msys_test_suite/os_msys_test_limit3",
+        "os_msys_test_suite/os_msys_test_alloc1",
+        "os_eventq_test_suite/event_test_sr",
+        "os_eventq_test_suite/event_test_poll_sr",
+        "os_eventq_test_suite/event_test_poll_timeout_sr",
+        "os_eventq_test_suite/event_test_poll_single_sr",
+        "os_eventq_test_suite/event_test_poll_0timo",
+        "os_callout_test_suite/callout_test",
+        "os_callout_test_suite/callout_test_stop",
+        "os_callout_test_suite/callout_test_speak",
+        "os_time_test_suite/os_time_test_change"
+      ],
+      "suites": [
+        "os_callout_test_suite",
+        "os_eventq_test_suite",
+        "os_mbuf_test_suite",
+        "os_mempool_test_suite",
+        "os_msys_test_suite",
+        "os_mutex_test_suite",
+        "os_sem_test_suite",
+        "os_time_test_suite"
+      ]
+    },
+    {
+      "command": "scripts/run.py c smoke-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-smoke-native.log"
+    },
+    {
+      "command": "scripts/run.py c native-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-native-run.log",
+      "runtime": "kernel_smoke PASS rust=0 marker=0x00000000 ticks=100"
+    },
+    {
+      "command": "scripts/run.py c sched",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-sched.log"
+    },
+    {
+      "command": "scripts/run.py c sched-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-sched-opt.log"
+    },
+    {
+      "command": "scripts/run.py c sched-trace",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-sched-trace.log"
+    },
+    {
+      "command": "scripts/run.py c sched-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-sched-native.log"
+    },
+    {
+      "command": "scripts/run.py c sched-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-sched-run.log"
+    },
+    {
+      "command": "scripts/run.py c core-check-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-core-check-native.log"
+    },
+    {
+      "command": "scripts/run.py c core-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-core-run.log"
+    },
+    {
+      "command": "scripts/run.py c core-check",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-core-check.log"
+    },
+    {
+      "command": "scripts/run.py c core-check-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-c-core-check-opt.log"
+    },
+    {
+      "command": "scripts/run.py rust blinky",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-blinky.log"
+    },
+    {
+      "command": "scripts/run.py rust smoke",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-smoke.log"
+    },
+    {
+      "command": "scripts/run.py rust smoke-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-smoke-opt.log"
+    },
+    {
+      "command": "scripts/run.py rust selftest",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-selftest.log",
+      "cases": [
+        "os_mempool_test_suite/os_mempool_test_case",
+        "os_mempool_test_suite/os_mempool_test_ext_basic",
+        "os_mempool_test_suite/os_mempool_test_ext_nested",
+        "os_mutex_test_suite/os_mutex_test_basic",
+        "os_mutex_test_suite/os_mutex_test_case_1",
+        "os_mutex_test_suite/os_mutex_test_case_2",
+        "os_sem_test_suite/os_sem_test_basic",
+        "os_sem_test_suite/os_sem_test_case_1",
+        "os_sem_test_suite/os_sem_test_case_2",
+        "os_sem_test_suite/os_sem_test_case_3",
+        "os_sem_test_suite/os_sem_test_case_4",
+        "os_mbuf_test_suite/os_mbuf_test_alloc",
+        "os_mbuf_test_suite/os_mbuf_test_dup",
+        "os_mbuf_test_suite/os_mbuf_test_dup_pool",
+        "os_mbuf_test_suite/os_mbuf_test_append",
+        "os_mbuf_test_suite/os_mbuf_test_copydata",
+        "os_mbuf_test_suite/os_mbuf_test_pullup",
+        "os_mbuf_test_suite/os_mbuf_test_extend",
+        "os_mbuf_test_suite/os_mbuf_test_adj",
+        "os_mbuf_test_suite/os_mbuf_test_get_pkthdr",
+        "os_mbuf_test_suite/os_mbuf_test_widen",
+        "os_mbuf_test_suite/os_mbuf_test_pack_chains",
+        "os_msys_test_suite/os_msys_test_limit1",
+        "os_msys_test_suite/os_msys_test_limit2",
+        "os_msys_test_suite/os_msys_test_limit3",
+        "os_msys_test_suite/os_msys_test_alloc1",
+        "os_eventq_test_suite/event_test_sr",
+        "os_eventq_test_suite/event_test_poll_sr",
+        "os_eventq_test_suite/event_test_poll_timeout_sr",
+        "os_eventq_test_suite/event_test_poll_single_sr",
+        "os_eventq_test_suite/event_test_poll_0timo",
+        "os_callout_test_suite/callout_test",
+        "os_callout_test_suite/callout_test_stop",
+        "os_callout_test_suite/callout_test_speak",
+        "os_time_test_suite/os_time_test_change"
+      ],
+      "suites": [
+        "os_callout_test_suite",
+        "os_eventq_test_suite",
+        "os_mbuf_test_suite",
+        "os_mempool_test_suite",
+        "os_msys_test_suite",
+        "os_mutex_test_suite",
+        "os_sem_test_suite",
+        "os_time_test_suite"
+      ]
+    },
+    {
+      "command": "scripts/run.py rust smoke-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-smoke-native.log"
+    },
+    {
+      "command": "scripts/run.py rust native-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-native-run.log",
+      "runtime": "kernel_smoke PASS rust=1 marker=0x81018264 ticks=100"
+    },
+    {
+      "command": "scripts/run.py rust sched",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-sched.log"
+    },
+    {
+      "command": "scripts/run.py rust sched-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-sched-opt.log"
+    },
+    {
+      "command": "scripts/run.py rust sched-trace",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-sched-trace.log"
+    },
+    {
+      "command": "scripts/run.py rust sched-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-sched-native.log"
+    },
+    {
+      "command": "scripts/run.py rust sched-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-sched-run.log"
+    },
+    {
+      "command": "scripts/run.py rust core-check-native",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-core-check-native.log"
+    },
+    {
+      "command": "scripts/run.py rust core-run",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-core-run.log"
+    },
+    {
+      "command": "scripts/run.py rust core-check",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-core-check.log"
+    },
+    {
+      "command": "scripts/run.py rust core-check-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/run.py-rust-core-check-opt.log"
+    },
+    {
+      "command": "scripts/audit.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/audit.py.log"
+    },
+    {
+      "command": "scripts/residual.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/residual.py.log"
+    },
+    {
+      "command": "scripts/inventory.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/inventory.py.log"
+    },
+    {
+      "command": "scripts/unsafe-inventory.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/unsafe-inventory.py.log"
+    },
+    {
+      "command": "scripts/emulate.py c blinky",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-blinky.log",
+      "readings": "['0x1', '0x2000', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0x2', '0x0', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0x3', '0x2000', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef']"
+    },
+    {
+      "command": "scripts/emulate.py c smoke",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-smoke.log",
+      "readings": "['0x1']"
+    },
+    {
+      "command": "scripts/emulate.py c smoke-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-smoke-opt.log",
+      "readings": "['0x1']"
+    },
+    {
+      "command": "scripts/emulate.py c sched",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-sched.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py c sched-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-sched-opt.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py c sched-trace",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-sched-trace.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py c core-check",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-core-check.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x126', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py c core-check-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-core-check-opt.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x100', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py rust blinky",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-blinky.log",
+      "readings": "['0x1', '0x2000', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0x2', '0x0', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0x3', '0x2000', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef', '0xdeadbeef']"
+    },
+    {
+      "command": "scripts/emulate.py rust smoke",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-smoke.log",
+      "readings": "['0x1', '0x81018280']"
+    },
+    {
+      "command": "scripts/emulate.py rust smoke-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-smoke-opt.log",
+      "readings": "['0x1', '0x81018280']"
+    },
+    {
+      "command": "scripts/emulate.py rust sched",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-sched.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py rust sched-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-sched-opt.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py rust sched-trace",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-sched-trace.log",
+      "readings": "['0x0', '0x1', '0x11', '0x1', '0x2', '0x3', '0x4', '0x5', '0x6', '0x7', '0x8', '0x9', '0xa', '0xb', '0xc', '0xd', '0xe', '0xf', '0x10', '0x11', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py rust core-check",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-core-check.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x126', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py rust core-check-opt",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-core-check-opt.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x100', '0x0']"
+    },
+    {
+      "command": "scripts/emulate.py c core-check --fault assert",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-c-core-check---fault-assert.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x100', '0x1']"
+    },
+    {
+      "command": "scripts/emulate.py rust core-check --fault assert",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/emulate.py-rust-core-check---fault-assert.log",
+      "readings": "['0x0', '0x1', '0x18', '0x1', '0xc34', '0x4d2', '0x100', '0x1']"
+    },
+    {
+      "command": "scripts/check-scheduling.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/check-scheduling.py.log"
+    },
+    {
+      "command": "scripts/check-core.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/check-core.py.log"
+    },
+    {
+      "command": "scripts/check-rebuild.py",
+      "status": "PASS",
+      "exit": 0,
+      "log": "artifacts/m6/logs/workflow/check-rebuild.py.log"
+    }
+  ],
+  "physical_board": {
+    "status": "NOT RUN",
+    "scope": "PCA10056 boot, physical IRQs, GPIO and clock behaviour"
+  },
+  "finished": "2026-12-07T14:44:43.906459+00:00"
+}
