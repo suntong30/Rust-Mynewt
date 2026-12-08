@@ -75,6 +75,8 @@ def project(variant):
     link(work / "apps/ipc", ROOT / "apps/ipc")
     link(work / "apps/core_test", ROOT / "apps/core_test")
     link(work / "apps/memory", ROOT / "apps/memory")
+    link(work / "apps/wamr_test", ROOT / "apps/wamr_test")
+    link(work / "libs/wamr", ROOT / "libs/wamr")
     overlay = STAGE+".overlay.yml" if variant == "rust" else "target.overlay.yml"
     for target in sorted((ROOT / "targets").iterdir()):
         for config in target.glob("*.yml"):

@@ -1,0 +1,5 @@
+syscfg.vals:
+    OS_MAIN_STACK_SIZE: 3072
+    LIBC: nano
+    WAMR_WORKERS: 1
+    WAMR_MAX_INSTANCES: 3

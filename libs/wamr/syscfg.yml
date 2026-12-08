@@ -1,0 +1,25 @@
+syscfg.defs:
+    WAMR_WORKERS:
+        description: Number of permanent Mynewt workers
+        value: 2
+    WAMR_FIRST_PRIO:
+        description: First of the consecutive Mynewt worker priorities
+        value: 150
+    WAMR_WORKER_STACK_BYTES:
+        description: Native stack bytes per worker
+        value: 12288
+    WAMR_MAX_INSTANCES:
+        description: Maximum simultaneously live module instances
+        value: 2
+    WAMR_POOL_BYTES:
+        description: Fixed allocator pool for interpreter, modules, instances and execution environments
+        value: 176128
+    WAMR_STACK_BYTES:
+        description: Wasm operand stack bytes per instance
+        value: 4096
+    WAMR_MAX_PAGES:
+        description: Maximum private 64 KiB linear memory pages per instance
+        value: 1
+    WAMR_CALL_BUDGET:
+        description: Maximum interpreter instructions per exported function call
+        value: 10000

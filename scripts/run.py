@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 import argparse
 import fcntl
+from pathlib import Path
 import shlex
 import subprocess
 import sys
@@ -12,9 +13,11 @@ parser = argparse.ArgumentParser(description="Build one Newt target or run a tes
 parser.add_argument("variant", choices=("c", "rust"))
 parser.add_argument("action", choices=("blinky", "smoke", "smoke-opt", "smoke-native", "selftest", "native-run", "host-test",
                                       "sched", "sched-opt", "sched-trace", "sched-native", "sched-run", "lifecycle", "lifecycle-opt", "lifecycle-native", "lifecycle-run", "ipc", "ipc-opt", "ipc-native", "ipc-run", "memory", "memory-opt", "memory-native", "memory-run", "core-check", "core-check-opt", "core-check-native", "core-run"))
+parser.add_argument("--log-dir", type=Path, default=LOGS)
 args = parser.parse_args()
 work = project(args.variant)
-LOGS.mkdir(parents=True, exist_ok=True)
+logs = args.log_dir.resolve()
+logs.mkdir(parents=True, exist_ok=True)
 if args.action == "selftest":
     cmd = ["newt", "-j", "6", "test", "@apache-mynewt-core/kernel/os"]
 elif args.action == "host-test":
@@ -45,7 +48,7 @@ def execute(log, cwd, cmd):
         log.write("Timed out after 240 s\n")
         return 124
 
-path = LOGS / f"{args.variant}-{args.action}.log"
+path = logs / f"{args.variant}-{args.action}.log"
 lock_target = {"native-run": "smoke-native", "sched-run": "sched-native", "lifecycle-run": "lifecycle-native", "ipc-run": "ipc-native", "core-run": "core-check-native", "memory-run": "memory-native"}.get(args.action, args.action)
 with (work/f".{lock_target}.lock").open("a") as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
@@ -59,7 +62,7 @@ with (work/f".{lock_target}.lock").open("a") as lock:
         if status == 0 and args.action == "selftest":
             elf, = (work/"bin/targets/unittest").rglob("@apache-mynewt-core_kernel_os_selftest.elf")
             # Newt discards successful stdout; run the same ELF to retain each case result.
-            with (LOGS/f"{args.variant}-selftest-runtime.log").open("w") as trace:
+            with (logs/f"{args.variant}-selftest-runtime.log").open("w") as trace:
                 status = execute(trace, scratch, [str(elf)])
                 trace.write(f"\nexit={status}\n")
         log.write(f"\nexit={status}\n")

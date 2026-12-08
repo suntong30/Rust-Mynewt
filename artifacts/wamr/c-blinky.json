@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "variant": "c",
+  "payload_sha256": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b",
+  "reference": "artifacts/m7/hardening/rebuild.json",
+  "reference_key": "fresh-c-blinky",
+  "reference_sha256": "296e682593500d8b3c7dec052ffe701d4fee1fec6fac09a4ebd3866069f4280b",
+  "wamr_linked": false
+}

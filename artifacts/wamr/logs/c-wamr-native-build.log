@@ -1,0 +1,299 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m6/c' && newt -j 6 build wamr-native
+Building target targets/wamr-native
+Using overlay targets/wamr-native/local.overlay.yml
+Executing libs/wamr/./build.py headers
+WAMR 0fa421193212b3fb45c7f59ec53662cc2851fcc7
+Compiling repos/mbedtls/library/aesce.c
+Compiling repos/mbedtls/library/aes.c
+Compiling repos/mbedtls/library/aesni.c
+Compiling repos/mbedtls/library/asn1parse.c
+Compiling repos/mbedtls/library/aria.c
+Compiling apps/wamr_test/src/main.c
+Compiling repos/mbedtls/library/asn1write.c
+Compiling repos/mbedtls/library/base64.c
+Compiling repos/mbedtls/library/bignum.c
+Compiling repos/mbedtls/library/bignum_core.c
+Compiling repos/mbedtls/library/bignum_mod.c
+Compiling repos/mbedtls/library/bignum_mod_raw.c
+Compiling repos/mbedtls/library/block_cipher.c
+Compiling repos/mbedtls/library/camellia.c
+Compiling repos/mbedtls/library/ccm.c
+Compiling repos/mbedtls/library/chacha20.c
+Compiling repos/mbedtls/library/chachapoly.c
+Compiling repos/mbedtls/library/cipher.c
+Compiling repos/mbedtls/library/cipher_wrap.c
+Compiling repos/mbedtls/library/cmac.c
+Compiling repos/mbedtls/library/constant_time.c
+Compiling repos/mbedtls/library/ctr_drbg.c
+Compiling repos/mbedtls/library/debug.c
+Compiling repos/mbedtls/library/des.c
+Compiling repos/mbedtls/library/dhm.c
+Compiling repos/mbedtls/library/ecdh.c
+Compiling repos/mbedtls/library/ecdsa.c
+Compiling repos/mbedtls/library/ecjpake.c
+Compiling repos/mbedtls/library/ecp.c
+Compiling repos/mbedtls/library/ecp_curves.c
+Compiling repos/mbedtls/library/ecp_curves_new.c
+Compiling repos/mbedtls/library/entropy.c
+Compiling repos/mbedtls/library/entropy_poll.c
+Compiling repos/mbedtls/library/error.c
+Compiling repos/mbedtls/library/gcm.c
+Compiling repos/mbedtls/library/hkdf.c
+Compiling repos/mbedtls/library/hmac_drbg.c
+Compiling repos/mbedtls/library/lmots.c
+Compiling repos/mbedtls/library/lms.c
+Compiling repos/mbedtls/library/md.c
+Compiling repos/mbedtls/library/md5.c
+Compiling repos/mbedtls/library/memory_buffer_alloc.c
+Compiling repos/mbedtls/library/mps_reader.c
+Compiling repos/mbedtls/library/mps_trace.c
+Compiling repos/mbedtls/library/net_sockets.c
+Compiling repos/mbedtls/library/nist_kw.c
+Compiling repos/mbedtls/library/oid.c
+Compiling repos/mbedtls/library/padlock.c
+Compiling repos/mbedtls/library/pem.c
+Compiling repos/mbedtls/library/pk.c
+Compiling repos/mbedtls/library/pk_ecc.c
+Compiling repos/mbedtls/library/pk_wrap.c
+Compiling repos/mbedtls/library/pkcs12.c
+Compiling repos/mbedtls/library/pkcs5.c
+Compiling repos/mbedtls/library/pkcs7.c
+Compiling repos/mbedtls/library/pkparse.c
+Compiling repos/mbedtls/library/pkwrite.c
+Compiling repos/mbedtls/library/platform.c
+Compiling repos/mbedtls/library/platform_util.c
+Compiling repos/mbedtls/library/poly1305.c
+Compiling repos/mbedtls/library/psa_crypto.c
+Compiling repos/mbedtls/library/psa_crypto_aead.c
+Compiling repos/mbedtls/library/psa_crypto_cipher.c
+Compiling repos/mbedtls/library/psa_crypto_client.c
+Compiling repos/mbedtls/library/psa_crypto_driver_wrappers_no_static.c
+Compiling repos/mbedtls/library/psa_crypto_ffdh.c
+Compiling repos/mbedtls/library/psa_crypto_ecp.c
+Compiling repos/mbedtls/library/psa_crypto_hash.c
+Compiling repos/mbedtls/library/psa_crypto_mac.c
+Compiling repos/mbedtls/library/psa_crypto_pake.c
+Compiling repos/mbedtls/library/psa_crypto_random.c
+Compiling repos/mbedtls/library/psa_crypto_rsa.c
+Compiling repos/mbedtls/library/psa_crypto_se.c
+Compiling repos/mbedtls/library/psa_crypto_slot_management.c
+Compiling repos/mbedtls/library/psa_crypto_storage.c
+Compiling repos/mbedtls/library/psa_its_file.c
+Compiling repos/mbedtls/library/psa_util.c
+Compiling repos/mbedtls/library/ripemd160.c
+Compiling repos/mbedtls/library/rsa.c
+Compiling repos/mbedtls/library/rsa_alt_helpers.c
+Compiling repos/mbedtls/library/sha1.c
+Compiling repos/mbedtls/library/sha256.c
+Compiling repos/mbedtls/library/sha3.c
+Compiling repos/mbedtls/library/sha512.c
+Compiling repos/mbedtls/library/ssl_cache.c
+Compiling repos/mbedtls/library/ssl_ciphersuites.c
+Compiling repos/mbedtls/library/ssl_client.c
+Compiling repos/mbedtls/library/ssl_cookie.c
+Compiling repos/mbedtls/library/ssl_debug_helpers_generated.c
+Compiling repos/mbedtls/library/ssl_msg.c
+Compiling repos/mbedtls/library/ssl_ticket.c
+Compiling repos/mbedtls/library/ssl_tls12_client.c
+Compiling repos/mbedtls/library/ssl_tls.c
+Compiling repos/mbedtls/library/ssl_tls12_server.c
+Compiling repos/mbedtls/library/ssl_tls13_client.c
+Compiling repos/mbedtls/library/ssl_tls13_generic.c
+Compiling repos/mbedtls/library/ssl_tls13_keys.c
+Compiling repos/mbedtls/library/threading.c
+Compiling repos/mbedtls/library/ssl_tls13_server.c
+Compiling repos/mbedtls/library/version.c
+Compiling repos/mbedtls/library/timing.c
+Compiling repos/mbedtls/library/x509.c
+Compiling repos/mbedtls/library/version_features.c
+Compiling repos/mbedtls/library/x509_create.c
+Compiling repos/mbedtls/library/x509_crl.c
+Compiling repos/mbedtls/library/x509_crt.c
+Compiling repos/mbedtls/library/x509_csr.c
+Compiling repos/mbedtls/library/x509write.c
+Compiling repos/mbedtls/library/x509write_crt.c
+Compiling repos/mbedtls/library/x509write_csr.c
+Compiling repos/apache-mynewt-core/crypto/mbedtls/src/gcm_mynewt.c
+Compiling repos/apache-mynewt-core/hw/bsp/native/src/hal_bsp.c
+Compiling repos/apache-mynewt-core/hw/drivers/flash/enc_flash/src/enc_flash.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/src/trng.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/src/mbed_entropy_alt.c
+Compiling repos/apache-mynewt-core/hw/drivers/flash/enc_flash/ef_mbedtls/src/ef_mbedtls.c
+Compiling repos/apache-mynewt-core/hw/drivers/uart/src/uart.c
+Compiling repos/apache-mynewt-core/hw/drivers/trng/trng_sw/src/trng_sw.c
+Compiling repos/apache-mynewt-core/hw/drivers/uart/uart_hal/src/uart_hal.c
+Compiling repos/apache-mynewt-core/hw/hal/src/hal_common.c
+Compiling repos/apache-mynewt-core/hw/hal/src/hal_flash.c
+Compiling repos/apache-mynewt-core/hw/hal/src/sbrk.c
+Compiling repos/apache-mynewt-core/hw/hal/src/sbrk_sim.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_flash.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_gpio.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_hw_id.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_i2c.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_system.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_reset_cause.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_timer.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_uart.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/hal_watchdog.c
+Compiling repos/apache-mynewt-core/hw/mcu/native/src/native_uart_cfg.c
+Compiling repos/apache-mynewt-core/kernel/os/src/endian.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_callout.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_cputime.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_cputime_1mhz.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_cputime_high.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_cputime_pwr2.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_dev.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_error.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_eventq.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_heap.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_mbuf.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_mempool.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_msys.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_mutex.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_sanity.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_sched.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_sem.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_stacktrace.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_task.c
+Compiling repos/apache-mynewt-core/kernel/os/src/os_time.c
+Compiling repos/apache-mynewt-core/kernel/os/src/arch/sim/os_arch.c
+Assembling repos/apache-mynewt-core/kernel/os/src/arch/sim/os_arch_stack_frame.s
+Compiling repos/apache-mynewt-core/kernel/sim/src/sim_sched_gen.c
+Compiling repos/apache-mynewt-core/kernel/sim/src/sim_sched_nosig.c
+Compiling repos/apache-mynewt-core/kernel/sim/src/sim_sched_sig.c
+Compiling libs/wamr/src/service.c
+Compiling repos/apache-mynewt-core/net/ip/mn_socket/src/mn_socket.c
+Compiling repos/apache-mynewt-core/net/ip/mn_socket/src/mn_socket_aconv.c
+Compiling repos/apache-mynewt-core/net/ip/native_sockets/src/native_sock.c
+Compiling repos/apache-mynewt-core/net/ip/native_sockets/src/native_itf.c
+Compiling repos/apache-mynewt-core/sys/flash_map/src/flash_map.c
+Compiling repos/apache-mynewt-core/sys/log/modlog/src/modlog.c
+Compiling repos/apache-mynewt-core/sys/sysdown/src/sysdown.c
+Compiling repos/apache-mynewt-core/sys/sysinit/src/sysinit.c
+Compiling repos/apache-mynewt-core/sys/log/stub/src/log.c
+Compiling repos/apache-mynewt-core/util/mem/src/mem.c
+Compiling repos/apache-mynewt-core/util/rwlock/src/rwlock.c
+Compiling bin/targets/wamr-native/generated/src/wamr-native-sysdown-app.c
+Compiling bin/targets/wamr-native/generated/src/wamr-native-sysflash.c
+Compiling bin/targets/wamr-native/generated/src/wamr-native-logcfg.c
+Compiling bin/targets/wamr-native/generated/src/wamr-native-sysinit-app.c
+Archiving apps_wamr_test.a
+Archiving @apache-mynewt-core_crypto_mbedtls.a
+Archiving @apache-mynewt-core_hw_bsp_native.a
+Archiving @apache-mynewt-core_hw_drivers_flash_enc_flash.a
+Archiving @apache-mynewt-core_hw_drivers_flash_enc_flash_ef_mbedtls.a
+Archiving @apache-mynewt-core_hw_drivers_trng.a
+Archiving @apache-mynewt-core_hw_drivers_trng_trng_sw.a
+Archiving @apache-mynewt-core_hw_drivers_uart.a
+Archiving @apache-mynewt-core_hw_drivers_uart_uart_hal.a
+Archiving @apache-mynewt-core_hw_hal.a
+Archiving @apache-mynewt-core_hw_mcu_native.list
+Archiving @apache-mynewt-core_kernel_os.a
+Archiving @apache-mynewt-core_kernel_sim.a
+Archiving libs_wamr.a
+Archiving @apache-mynewt-core_net_ip_mn_socket.a
+Archiving @apache-mynewt-core_net_ip_native_sockets.a
+Archiving @apache-mynewt-core_sys_flash_map.a
+Archiving @apache-mynewt-core_sys_log_modlog.a
+Archiving @apache-mynewt-core_sys_log_stub.a
+Archiving @apache-mynewt-core_sys_sysdown.a
+Archiving @apache-mynewt-core_sys_sysinit.a
+Archiving @apache-mynewt-core_util_mem.a
+Archiving @apache-mynewt-core_util_rwlock.a
+Archiving wamr-native-sysinit-app.a
+Executing libs/wamr/./build.py archive
+-- The C compiler identification is GNU 9.4.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Check for working C compiler: /usr/bin/gcc
+-- Check for working C compiler: /usr/bin/gcc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- WAMR version: 2.4.6
+-- Build Configurations:
+     Build as target X86_64
+     Build for platform mynewt
+     CMAKE_BUILD_TYPE 
+     BUILD_SHARED_LIBS 
+     WAMR Interpreter enabled
+     Fast interpreter disabled
+     WAMR AOT disabled
+     WAMR Fast JIT disabled
+     WAMR LLVM ORC JIT disabled
+     Libc builtin disabled
+     Libc WASI disabled
+     Multiple modules disabled
+     Hardware boundary check disabled
+     Wakeup of blocking operations enabled
+     GC performance profiling disabled
+     Shrunk memory disabled
+     Instruction metering enabled
+     Extended constant expression disabled
+-- About Wasm Proposals:
+     Always-on:
+       "Multi-value"
+       "Non-trapping float-to-int conversions"
+       "Sign-extension operators"
+       "WebAssembly C and C++ API"
+     Configurable. 0 is OFF. 1 is ON:
+       "Bulk Memory Operation" via WAMR_BUILD_BULK_MEMORY: 1
+       "Extended Constant Expressions" via WAMR_BUILD_EXTENDED_CONST_EXPR: 0
+       "Fixed-width SIMD" via WAMR_BUILD_SIMD: 0
+       "Garbage collection" via WAMR_BUILD_GC: 0
+       "Legacy Exception handling" via WAMR_BUILD_EXCE_HANDLING: 0
+       "Memory64" via WAMR_BUILD_MEMORY64: 0
+       "Multiple memories" via WAMR_BUILD_MULTI_MEMORY: 0
+       "Reference Types" via WAMR_BUILD_REF_TYPES: 
+       "Reference-Typed Strings" via WAMR_BUILD_STRINGREF: 0
+       "Tail call" via WAMR_BUILD_TAIL_CALL: 0
+       "Threads" via WAMR_BUILD_SHARED_MEMORY: 0
+       "Typed Function References" via WAMR_BUILD_GC: 0
+     Unsupported (>= Phase4):
+       "Branch Hinting"
+       "Custom Annotation Syntax in the Text Format"
+       "Exception handling"
+       "Import/Export of Mutable Globals"
+       "JS String Builtins"
+       "Relaxed SIMD"
+
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/wamr-native/wamr-build
+[1/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_hmu.c.obj'
+[2/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_gc.c.obj'
+[3/27] Building C object CMakeFiles/wamr_mynewt.dir/platform/platform.c.obj
+[4/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_alloc.c.obj'
+[5/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_vector.c.obj'
+[6/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/mem-alloc/mem_alloc.c.obj'
+[7/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_kfc.c.obj'
+[8/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_assert.c.obj'
+[9/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_bitmap.c.obj'
+[10/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_common.c.obj'
+[11/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_hashmap.c.obj'
+[12/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_leb128.c.obj'
+[13/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_list.c.obj'
+[14/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/shared/utils/bh_log.c.obj'
+[15/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_blocking_op.c.obj'
+[16/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_application.c.obj'
+[17/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_exec_env.c.obj'
+[18/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_loader_common.c.obj'
+[19/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_native.c.obj'
+[20/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_memory.c.obj'
+[21/27] Building ASM object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/arch/invokeNative_em64.s.obj'
+[22/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_runtime_common.c.obj'
+[23/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/interpreter/wasm_interp_classic.c.obj'
+[24/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/common/wasm_c_api.c.obj'
+[25/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/interpreter/wasm_runtime.c.obj'
+[26/27] Building C object 'CMakeFiles/wamr_mynewt.dir/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c.obj'
+/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c: In function 'wasm_loader_prepare_bytecode':
+/root/开源贡献/rust-mynewt/repos/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c:11990:32: warning: unused variable 'frame_ref_before_pop' [-Wunused-variable]
+11990 |                         uint8 *frame_ref_before_pop = loader_ctx->frame_ref;
+      |                                ^~~~~~~~~~~~~~~~~~~~
+[27/27] Linking C static library libwamr_mynewt.a
+Linking /root/开源贡献/rust-mynewt/.work/m6/c/bin/targets/wamr-native/app/apps/wamr_test/wamr_test.elf
+Target successfully built: targets/wamr-native
+
+exit=0

@@ -1,5 +1,35 @@
 # Rust-Mynewt 工程进度
 
+## 可选 WAMR 移植
+
+**软件验证 PASS，实体板 NOT RUN。** WAMR `WAMR-2.4.6` 的经典解释器通过 Mynewt C ABI 在原版 C 和 Rust 内核上运行。一个普通任务可承载多个实例，也可将实例分别绑定到不同工作任务。各目标使用同一份 C 宿主程序、Wasm 输入及有效 syscfg 对照两种内核。[移植与配置](WAMR.md) · [完整结果](../artifacts/wamr/verification.json)
+
+| 配置 | C 和 Rust 运行结果 | 两侧 WAMR 共享池峰值 |
+|---|---|---:|
+| x86-64 native，2 任务、2 槽 | 两侧 PASS，两个客户各执行 100 次，两个解释器调用可交叠 | 149,376 B |
+| nRF52840 Renode，debug，2 任务、2 槽 | 两侧 PASS，调用交叠，真实 Thumb 汇编完成 `i64` 宿主调用 | 145,104 B |
+| nRF52840 Renode，optimized，1 任务、3 槽 | 两侧 PASS，三个实例都执行导出。第三个一页模块申请失败后，较小模块可复用该槽 | 151,184 B |
+
+三种配置都验证了模块格式校验、权限授予与拒绝、实例限额、成功及受限的 `memory.grow`、新内存清零、trap 后其他实例存活，以及资源回收。每个测试程序均观测到 3 次预期 trap 和 4 次预期准入拒绝。Rust ARM 构建各核验 331 个内核 ABI 值，native 核验 291 个。映射显示 `invokeNative` 和解释器来自 WAMR 归档，`os_task_init`、`os_sched`、`os_mutex_init`、`os_sem_pend`、`os_eventq_put` 在候选中来自 Rust。[测试源码](../apps/wamr_test/src/main.c) · [最终映射](../artifacts/wamr/maps)
+
+两侧分别通过上游内核自测 8 个套件、35 个用例。另行执行的 Rust 主机测试 8/8 通过。未引用 WAMR 的上游 Blinky 在两侧重新链接后，载荷 SHA-256 各自与 M7 修复版的干净重建记录相同。[C 自测](../artifacts/wamr/logs/c-selftest-runtime.log) · [Rust 自测](../artifacts/wamr/logs/rust-selftest-runtime.log) · [Cargo 日志](../artifacts/wamr/logs/rust-host-test.log) · [C Blinky 对照](../artifacts/wamr/c-blinky.json) · [Rust Blinky 对照](../artifacts/wamr/rust-blinky.json)
+
+### 执行命令
+
+```sh
+PATH="$PWD/.tools/wabt/usr/bin:$PATH" python3 apps/wamr_test/guests/generate.py
+scripts/wamr.py --clean
+scripts/run.py rust host-test --log-dir artifacts/wamr/logs
+scripts/run.py c blinky --log-dir artifacts/wamr/logs
+scripts/run.py rust blinky --log-dir artifacts/wamr/logs
+```
+
+完整验证内部使用 `newt clean <目标>`、`newt -j 6 build <目标>` 和 `newt -j 6 test @apache-mynewt-core/kernel/os`，执行生成的 native ELF，并用 `scripts/emulate.py` 对照已审计的 ARM ELF 哈希运行 Renode。命令、退出码与模型读数在逐项日志中。[命令日志](../artifacts/wamr/logs) · [自动验证入口](../scripts/wamr.py)
+
+新增文件集中在 `libs/wamr/`、`apps/wamr_test/`、`targets/wamr*`、`scripts/wamr.py`、`docs/WAMR.md` 和 `artifacts/wamr/`。`dependencies.json` 固定上游源码，`scripts/common.py` 与 `scripts/check-rebuild.py` 提供工程视图，`scripts/emulate.py` 读取固件结果，`scripts/run.py` 支持单独归档回归日志。README 和基准文档新增入口。[依赖锁](../dependencies.json) · [平台层与构建规则](../libs/wamr) · [Wasm 测试输入](../apps/wamr_test/guests)
+
+实机运行及 WAMR 与 NimBLE 共存尚待验证。当前宿主只向获授权的实例提供 uptime，WASI、guest pthread、共享内存和 AOT/JIT 未启用。经典解释器配置下，固定上游的 `wasm_loader.c` 有一个仅在 fast interpreter 分支使用的局部变量警告。构建保留该警告，只对该文件放宽这一项的报错级别。[构建配置](../libs/wamr/CMakeLists.txt) · [硬件枚举](../artifacts/wamr/hardware.json)
+
 ## M7 评审修复
 
 - 固件与 Cargo 共用无 `unsafe` 的调度排序、池记账和包链追加代码。临界区守卫用于就绪入队和内存块摘链，恢复原掩码。C API、TCB 和包头布局、任务切换与回调契约沿用原实现。[边界审查](M6-AUDIT.md#评审后的安全边界)

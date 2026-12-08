@@ -1,0 +1,6 @@
+pkg.name: targets/wamr-native
+pkg.type: target
+pkg.lflags:
+    - -Wl,--wrap=os_thread_get_stack_boundary
+    - -Wl,--wrap=wasm_runtime_get_custom_data
+    - -Wl,-Map=%.map

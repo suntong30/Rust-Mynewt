@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+cmake_minimum_required(VERSION 3.16)
+project(wamr_mynewt C ASM)
+if(MYNEWT_PROFILE STREQUAL "debug")
+    add_compile_definitions(BH_DEBUG=1)
+endif()
+set(WAMR_BUILD_PLATFORM mynewt)
+set(SHARED_PLATFORM_CONFIG ${CMAKE_CURRENT_SOURCE_DIR}/platform/shared_platform.cmake)
+set(WAMR_BUILD_INTERP 1)
+set(WAMR_BUILD_FAST_INTERP 0)
+set(WAMR_BUILD_AOT 0)
+set(WAMR_BUILD_JIT 0)
+set(WAMR_BUILD_SIMD 0)
+set(WAMR_BUILD_LIBC_BUILTIN 0)
+set(WAMR_BUILD_LIBC_WASI 0)
+set(WAMR_BUILD_LIB_PTHREAD 0)
+set(WAMR_BUILD_THREAD_MGR 0)
+set(WAMR_BUILD_SHARED_MEMORY 0)
+set(WAMR_BUILD_SHRUNK_MEMORY 0)
+set(WAMR_BUILD_INSTRUCTION_METERING 1)
+set(WAMR_DISABLE_HW_BOUND_CHECK 1)
+set(WAMR_DISABLE_WRITE_GS_BASE 1)
+include(${WAMR_ROOT_DIR}/build-scripts/runtime_lib.cmake)
+# Upstream also globs its app-framework queue and timer thread into utilities.
+# The interpreter has no dependency on either. Dispatch uses Mynewt event queues.
+list(FILTER WAMR_RUNTIME_LIB_SOURCE EXCLUDE REGEX "/(bh_queue|runtime_timer|wasm_shared_memory)[.]c$")
+add_library(wamr_mynewt STATIC ${WAMR_RUNTIME_LIB_SOURCE})
+# In the pinned loader a local is used only by the fast interpreter.
+set_source_files_properties(${WAMR_ROOT_DIR}/core/iwasm/interpreter/wasm_loader.c
+    PROPERTIES COMPILE_OPTIONS "-Wno-error=unused-variable")

@@ -6,6 +6,8 @@ M6 在 `.work/m6/c` 和 `.work/m6/rust` 重新构建同一应用、BSP 与有效
 
 M7 单独固定 NimBLE 与 TinyCBOR，两个工程视图均使用原 C bleprph 和相同的 PCA10056 BSP 配置。NimBLE 使用 Apache-2.0 并随上游保留 LICENSE/NOTICE，TinyCBOR 使用 MIT；两者以干净 Git checkout 参与构建。管理协议使用固定 Core 中的 mcumgr 包。可选物理 Linux 对端依赖 Bleak（MIT）和 cbor2（MIT）。[M7 输入与提交](../artifacts/m7/inputs.json) · [NimBLE 许可](https://github.com/apache/mynewt-nimble/blob/8668ce592e761705611c8efce146e59cd8875acf/LICENSE) · [TinyCBOR 许可](https://github.com/intel/tinycbor/blob/76d7a29cead0f8c1c72a6b4fb2ecbc8a9885ed89/LICENSE) · [M7 报告](M7-REPORT.md)
 
+可选 WAMR 包只在依赖它的应用中构建。固定版本 `WAMR-2.4.6` 的 SHA 为 `0fa421193212b3fb45c7f59ec53662cc2851fcc7`，CMake 3.16.3 和 Ninja 1.10.0 使用相同的 Mynewt 工具链构建解释器。宿主保持上面指定的 Mynewt Core SHA。[移植及许可证](WAMR.md) · [依赖锁](../dependencies.json)
+
 ## 源码身份
 
 选定基准为 Apache Mynewt Core `5501b24b427b9893a119c695050ca0d6689be9a9`，Git tree 为 `28c5ac241fd5bb569fb680178e317bfb20c0d2f8`。BSP 为 `@apache-mynewt-core/hw/bsp/nordic_pca10056`。构建入口校验 Git 顶层目录、origin、HEAD 和工作树状态。审计还核对 syscfg 中的 Core SHA、内核源码的真实路径，以及从实际对象到 Newt 归档成员的内容一致性。[固定源码](https://github.com/apache/mynewt-core/tree/5501b24b427b9893a119c695050ca0d6689be9a9) · [机器可读来源证明](../artifacts/toolchain.json)

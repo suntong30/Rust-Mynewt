@@ -1,0 +1,3 @@
+$ cd '/root/开源贡献/rust-mynewt/.work/m6/rust' && newt clean wamr
+
+exit=0

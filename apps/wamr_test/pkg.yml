@@ -1,0 +1,6 @@
+pkg.name: apps/wamr_test
+pkg.type: app
+pkg.deps:
+    - libs/wamr
+    - "@apache-mynewt-core/sys/console/stub"
+    - "@apache-mynewt-core/sys/log/stub"

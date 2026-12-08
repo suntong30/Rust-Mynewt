@@ -1,0 +1,5 @@
+$ cd '/root/开源贡献/rust-mynewt' && /opt/conda/bin/python3 '/root/开源贡献/rust-mynewt/scripts/emulate.py' rust wamr-opt --expect-elf-sha256 be9ea0131581fbad1fba1ae7a750d1f395974a7e3b997bd16057f265e34d2c23 --log-dir '/root/开源贡献/rust-mynewt/artifacts/wamr/logs'
+wamr-result 0 1 1 100 1000 3 4 151184 0
+PASS Renode rust/wamr-opt: ['0x0', '0x1', '0x1', '0x64', '0x3e8', '0x3', '0x4', '0x24e90', '0x0'] (/root/开源贡献/rust-mynewt/artifacts/wamr/logs/rust-wamr-opt-renode.log)
+
+exit=0

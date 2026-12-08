@@ -3,6 +3,7 @@
 """Run the actual application ELF from its image vectors on Renode's DK model."""
 import argparse
 import fcntl
+import hashlib
 from nrf_model import board_model
 from pathlib import Path
 import re
@@ -12,8 +13,10 @@ from common import LOGS, ROOT, TOOLS, project, renode_words
 
 parser = argparse.ArgumentParser()
 parser.add_argument("variant", choices=["c", "rust"])
-parser.add_argument("target", choices=["blinky", "smoke", "smoke-opt", "sched", "sched-opt", "sched-trace", "lifecycle", "lifecycle-opt", "ipc", "ipc-opt", "memory", "memory-opt", "core-check", "core-check-opt"])
+parser.add_argument("target", choices=["blinky", "smoke", "smoke-opt", "sched", "sched-opt", "sched-trace", "lifecycle", "lifecycle-opt", "ipc", "ipc-opt", "memory", "memory-opt", "core-check", "core-check-opt", "wamr", "wamr-opt"])
 parser.add_argument("--fault", choices=["irq", "assert", "reset"], help="terminal path for core-check firmware")
+parser.add_argument("--expect-elf-sha256", help="require the same ELF that passed the symbol audit")
+parser.add_argument("--log-dir", type=Path, help="directory for this emulator transcript")
 args = parser.parse_args()
 if args.fault and not args.target.startswith("core-check"):
     parser.error("--fault requires a core-check target")
@@ -24,6 +27,8 @@ target_lock = (work / f".{args.target}.lock").open("a")
 fcntl.flock(target_lock, fcntl.LOCK_EX)
 target = work / "bin/targets" / args.target
 elf, = target.glob("app/apps/*/*.elf")
+if args.expect_elf_sha256 and hashlib.sha256(elf.read_bytes()).hexdigest() != args.expect_elf_sha256:
+    raise SystemExit("ELF changed between audit and emulation")
 run_dir = target / "renode"
 run_dir.mkdir(exist_ok=True)
 model = TOOLS / "renode"
@@ -47,6 +52,10 @@ if blinky:
     sample = [f'sysbus ReadDoubleWord {symbols["g_task1_loops"]:#x}', "sysbus ReadDoubleWord 0x50000504"]
     sample += [f'sysbus ReadDoubleWord {symbols[idle_stack] + 4*i:#x}' for i in range(4)]
     commands.extend([*sample, 'emulation RunFor "1.0"', *sample, 'emulation RunFor "1.0"', *sample])
+elif args.target.startswith("wamr"):
+    commands.append('emulation RunFor "2"')
+    for i in range(9):
+        commands.append(f'sysbus ReadDoubleWord {symbols["wamr_evidence"]+4*i:#x}')
 elif args.target.startswith("core-check"):
     commands.append('emulation RunFor "0.25"')
     for name in ("core_line", "core_pass", "core_irq", "core_registers", "core_devices", "core_nested"):
@@ -93,12 +102,26 @@ raw = subprocess.run(cmd, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stde
                      timeout=45, text=True)
 suffix = "-"+args.fault if args.fault else ""
 log = LOGS/f"{args.variant}-{args.target}{suffix}-renode.log"
+if args.target.startswith("wamr"):
+    log = ROOT/"artifacts/wamr/logs"/log.name
+if args.log_dir:
+    log = args.log_dir.resolve()/log.name
+if args.log_dir or args.target.startswith("wamr"):
+    log.parent.mkdir(parents=True, exist_ok=True)
 log.write_text("$ "+shlex.join(cmd)+"\n"+raw.stdout+f"\nexit={raw.returncode}\n")
 values = renode_words(raw.stdout)
 if blinky:
     passed = (len(values) == 18 and values[0] >= 1 and
               all(values[i] == values[i-6]+1 and (values[i+1]^values[i-5]) & (1<<13) for i in (6, 12)) and
               all(values[i+2:i+6] == [0xdeadbeef]*4 for i in (0, 6, 12)))
+elif args.target.startswith("wamr"):
+    cfg = (target/"generated/include/syscfg/syscfg.h").read_text()
+    workers = int(re.search(r"^#define MYNEWT_VAL_WAMR_WORKERS (\d+)$", cfg, re.M)[1])
+    pool = int(re.search(r"^#define MYNEWT_VAL_WAMR_POOL_BYTES (\d+)$", cfg, re.M)[1])
+    passed = (len(values) == 9 and values[:7] == [0, 1, 1 | (1 << (workers-1)), 100, 1000, 3, 4]
+              and 0 < values[7] <= pool and values[8] == int(workers > 1))
+    if passed:
+        print("wamr-result", *values)
 elif args.target.startswith("core-check"):
     passed = values == [0, 1, 24, 1, 3124, 1234, 0x126 if mode == 3 else 0x100, 1 if mode == 2 else 0]
     if passed:

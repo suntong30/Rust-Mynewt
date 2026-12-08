@@ -55,7 +55,7 @@ def digest(path):
 
 
 def check(tree):
-    for f in ("scripts", "targets", "variants", "apps", "rust", "abi"):
+    for f in ("scripts", "targets", "variants", "apps", "libs", "rust", "abi"):
         shutil.copytree(ROOT/f, tree/f, symlinks=True, ignore=shutil.ignore_patterns("target", "__pycache__"))
     for f in ("project.yml", "dependencies.json", "rust-toolchain.toml"):
         shutil.copy(ROOT/f, tree/f)

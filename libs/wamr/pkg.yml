@@ -1,0 +1,11 @@
+pkg.name: libs/wamr
+pkg.type: lib
+pkg.description: WAMR interpreter and fixed-stack Mynewt workers
+pkg.deps:
+    - "@apache-mynewt-core/kernel/os"
+pkg.pre_build_cmds:
+    './build.py headers': 1
+pkg.pre_link_cmds:
+    './build.py archive': 2
+pkg.lflags:
+    - -lm

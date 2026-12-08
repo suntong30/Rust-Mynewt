@@ -21,6 +21,10 @@
       "068ff080b369adfac81509f9b57b2afabaf82dc5"
     ]
   },
+  "wamr": [
+    "https://github.com/wasm-micro-runtime/wasm-micro-runtime.git",
+    "0fa421193212b3fb45c7f59ec53662cc2851fcc7"
+  ],
   "m7_repositories": {
     "apache-mynewt-nimble": [
       "https://github.com/apache/mynewt-nimble.git",

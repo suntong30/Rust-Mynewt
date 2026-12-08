@@ -4,6 +4,10 @@ M6 候选在 Nordic nRF52840 DK（PCA10056，soft-float）上由 Rust 提供目�
 
 上游源码、工具版本、逐模块迁移清单和硬件验证状态都有独立记录。[基准与工具链](docs/BASELINE.md) · [内核迁移清单](docs/MODULES.md)
 
+## WAMR 多实例 WebAssembly
+
+Mynewt 应用可通过 `libs/wamr` 运行 WAMR 2.4.6。工作任务数和实例数可分别配置，同一模块的实例有独立内存和执行上下文。`scripts/wamr.py` 会用同一应用验证 C 与 Rust 内核，覆盖 native、nRF52840 DK 的 Renode 调试及优化固件、模块权限、资源限制和上游内核自测。实板运行待验证。[使用与配置](docs/WAMR.md) · [实际结果](artifacts/wamr/verification.json)
+
 ## M7 · nRF52840 DK 与 NimBLE bleprph
 
 原版 C 和 Rust 内核已分别构建同一份上游 bleprph。Rust 应用载荷增加 3,744 B（2.76%），静态 RAM 减少 8 B。双节点 Renode 可广播、连接、断开及重连，服务发现随后超时。native 测试通过了原版安全特征读写与 SMP echo 通知。物理 BLE 兼容性及两项中断/任务时序仍待同一块 PCA10056 实测。[最终兼容性及性能报告](docs/M7-REPORT.md) · [逐项结果](artifacts/m7/verification.json)

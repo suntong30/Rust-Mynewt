@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "variant": "rust",
+  "payload_sha256": "e47ccad46cff27e594d8f474fad5d9ba957270163b909c8264f4c0d7d529eb49",
+  "reference": "artifacts/m7/hardening/rebuild.json",
+  "reference_key": "fresh-rust-blinky",
+  "reference_sha256": "e47ccad46cff27e594d8f474fad5d9ba957270163b909c8264f4c0d7d529eb49",
+  "wamr_linked": false
+}
