@@ -1,5 +1,19 @@
 # Rust-Mynewt 工程进度
 
+## 仓库首页与示例复核（2026-12-09）
+
+README 现在列出 Git 管理的目录、Rust 内核入口和示例，并链接到固定提交的 Mynewt 头文件与 BSP。完整命令索引移入构建文档。[仓库首页](../README.md) · [构建与测试命令](BASELINE.md#构建与测试命令)
+
+在独立检出和空的 Newt 输出目录中复核了以下入口，复用了本机的固定源码及工具下载缓存。
+
+| 命令 | 结果 |
+| --- | --- |
+| `scripts/setup-tools.py`，随后运行 `scripts/run.py rust smoke-native && scripts/run.py rust native-run` | PASS。C 应用输出 `kernel_smoke PASS rust=1 marker=0x81018264 ticks=100`。 |
+| `scripts/run.py rust blinky && scripts/emulate.py rust blinky` | PASS。Renode 中三次采样的任务循环计数为 1、2、3，GPIO 输出依次为 `0x2000`、`0`、`0x2000`。 |
+| `scripts/wamr.py --variant rust --target wamr-native` | PASS。native 运行与映射检查返回 `rust/wamr-native PASS`。 |
+| `scripts/run.py c selftest` 和 `scripts/run.py rust selftest` | PASS。两侧均通过 8 个套件、35 个用例，逐项名称和顺序一致。 |
+| `scripts/m7.py c rust` | PASS。两个 `bleprph.img` 的 SHA-256 分别与仓库已归档的对应镜像一致。本次实板 BLE 与时延验证为 NOT RUN。[C 镜像](../artifacts/m7/builds/c/bleprph/bleprph.img) · [Rust 镜像](../artifacts/m7/builds/rust/bleprph/bleprph.img) |
+
 ## 可选 WAMR 移植
 
 **软件验证 PASS，实体板 NOT RUN。** WAMR `WAMR-2.4.6` 的经典解释器通过 Mynewt C ABI 在原版 C 和 Rust 内核上运行。一个普通任务可承载多个实例，也可将实例分别绑定到不同工作任务。各目标使用同一份 C 宿主程序、Wasm 输入及有效 syscfg 对照两种内核。[移植与配置](WAMR.md) · [完整结果](../artifacts/wamr/verification.json)
@@ -190,12 +204,12 @@ scripts/verify.py
 | 拒绝旧 C 提供方 | PASS | 在临时候选中重新启用 `os_sem.c` 后，GNU 链接器仍能生成固件。归属审计随后以退出码 1 拒绝该固件，精确指出实际 19 个内核归档成员比预期 18 个多出 `os_sem.o`。[编译、链接和审计原始输出](../artifacts/m4/logs/rebuild-forbidden-c-sem.log) |
 | 实体 nRF52840 DK | NOT RUN | USB 只枚举到集线器、主控制器及 ITE 设备。实体中断入口、物理唤醒延迟、栈高水位及冷启动待上板测量。 |
 
-原头文件内联的 `os_sem_get_count`、`os_mutex_get_level` 和 `os_eventq_mon_start/stop`，以及 `OS_EVENTQ_INITIALIZER`、`OS_EVENT_QUEUED`，直接操作同一份 C 布局。18 个导出只计入有外部定义的函数。[信号量头文件](../repos/apache-mynewt-core/kernel/os/include/os/os_sem.h) · [互斥锁头文件](../repos/apache-mynewt-core/kernel/os/include/os/os_mutex.h) · [事件队列头文件](../repos/apache-mynewt-core/kernel/os/include/os/os_eventq.h)
+原头文件内联的 `os_sem_get_count`、`os_mutex_get_level` 和 `os_eventq_mon_start/stop`，以及 `OS_EVENTQ_INITIALIZER`、`OS_EVENT_QUEUED`，直接操作同一份 C 布局。18 个导出只计入有外部定义的函数。[信号量头文件](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/include/os/os_sem.h) · [互斥锁头文件](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/include/os/os_mutex.h) · [事件队列头文件](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/include/os/os_eventq.h)
 
 ### 竞争、唤醒和兼容边界
 
 - **信号量**按当前有效优先级排列等待者，同级 FIFO。释放时直接向队首交接，有等待者时 token 计数保持原值。共享 C 测试先按两个不同优先级争用，再通过真实互斥锁继承和等待超时，使两个任务以相同有效优先级进入同一信号量。它还检验 16 位计数回绕、初始化保留 padding、零等待、定时等待和永久等待。[C 测试与断言](../apps/ipc/src/main.c)
-- **互斥锁**记录首次获取时的优先级。持有者重入只增加层数。等待者超时后，原持有者仍保留继承的优先级，直到最后一次释放该锁。测试让中优先级任务保持就绪，检查内层释放后持有者继续执行，最外层恢复优先级、交接持锁数与所有权，高优先级任务先于中优先级任务运行。非所有者释放返回 `OS_BAD_MUTEX`。[固定版本实现](../repos/apache-mynewt-core/kernel/os/src/os_mutex.c) · [原始互斥锁测试](../repos/apache-mynewt-core/kernel/os/selftest/src/mutex_test.c)
+- **互斥锁**记录首次获取时的优先级。持有者重入只增加层数。等待者超时后，原持有者仍保留继承的优先级，直到最后一次释放该锁。测试让中优先级任务保持就绪，检查内层释放后持有者继续执行，最外层恢复优先级、交接持锁数与所有权，高优先级任务先于中优先级任务运行。非所有者释放返回 `OS_BAD_MUTEX`。[固定版本实现](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/src/os_mutex.c) · [原始互斥锁测试](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/selftest/src/mutex_test.c)
 - **事件队列**保留调用方的事件地址、STAILQ 尾部回指和跨队列重复投递抑制。测试在一次 TIMER0 回调中先向第二队列投递两次，再投递第一队列，验证多队列 poll 按数组顺序取件，只清理一次等待状态。另在任务恢复前撤销已投递事件，阻塞的 get 重新入睡，下一次有效投递才在消费任务中运行回调。Renode 固件读到 IPSR 24，native 的回调来自上游 HAL 定时器任务。[基线事件序列](../apps/ipc/expected-trace.json) · [Renode 入口](../scripts/emulate.py)
 - **诊断与 FFI**保留启动前返回码、调用方中断屏蔽、队列调试字段、摘链标记和监控回调统计。上游 `em_min` 在原值为零时取样，候选沿用该更新规则。C 探针核对 SysView 信号量初始化、错误释放互斥锁、put 和两种 poll 的入参、返回值及顺序，并转发到真正的 SEGGER 实现。阻塞 API 由任务调用，`os_eventq_get_no_wait` 的并发访问由调用方串行化。调度切换及回调期间只保留原始指针，有监控表时事件须满足回调后的采样寿命。[跟踪探针](../apps/ipc/src/trace.c) · [各模块 ABI 与 unsafe 清单](../README.md)
 
@@ -252,7 +266,7 @@ scripts/verify.py
 
 Rust 保持 C 分配的 TCB、固定栈、监听器、callout 和嵌入事件的地址。任务注册使用原 sanity 模块，架构仍负责构造初始寄存器帧，C `os.c` 继续创建 main/idle。tick 先更新基值，再依次处理 callout、睡眠任务和调度。callout 对每项只在自己的临界区内摘链，恢复原中断屏蔽后投递或回调，每次重新读取队列头。C 的事件队列、IPC、`os_cputime*.c`、BSP 定时器与低层汇编均有独立源对象和 map 归属。[共享 TAILQ 操作](../rust/src/tailq.rs) · [逐模块与调用方清单](MODULES.md)
 
-该 SHA 的时钟监听器在移除**非头的末尾节点**时只摘除前驱的 next，保留指向被摘节点的尾部写入位置。随后追加可能无法从队首遍历到，释放该节点后再追加也会使原指针失效。C 基线和 Rust 测试使用静态节点验证了返回码和可达性。同样，`os_task_remove` 沿用上游契约，移除任务后调用方仍须考虑已注册 sanity 节点的生命期。[时钟实现与基线行为测试](../apps/lifecycle/src/main.c) · [固定版本时钟源码](../repos/apache-mynewt-core/kernel/os/src/os_time.c)
+该 SHA 的时钟监听器在移除**非头的末尾节点**时只摘除前驱的 next，保留指向被摘节点的尾部写入位置。随后追加可能无法从队首遍历到，释放该节点后再追加也会使原指针失效。C 基线和 Rust 测试使用静态节点验证了返回码和可达性。同样，`os_task_remove` 沿用上游契约，移除任务后调用方仍须考虑已注册 sanity 节点的生命期。[时钟实现与基线行为测试](../apps/lifecycle/src/main.c) · [固定版本时钟源码](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/src/os_time.c)
 
 ARM 全量审计发现，移除 C callout 后，Blinky、smoke 和调度调试固件通过 Rust core 的 `__aeabi_memset` 间接引用 `memset`。GNU ld 在较晚的 Newlib 归档中选中了实现。候选 ARM 链接现单独声明 `--undefined=memset`，在扫描 Mynewt baselibc 时提取原来的 `memset.o`。自测逐目标核对 `memcpy`、`memset` 和除法辅助符号的实际提供方。[第一次审计失败的原始记录](../artifacts/m3/logs/workflow/initial-memset-provider.log) · [候选链接设置](../variants/rust/marker/pkg.yml)
 
@@ -397,7 +411,7 @@ GNU size 的三列以字节计。Blinky 包含官方示例自己的功能，C/Ru
 | smoke，PCA10056 optimized | 9636 / 604 / 8936 | 9672 / 604 / 8944 |
 | smoke，native debug | 66596 / 1696 / 539912 | 66708 / 1696 / 539912 |
 
-板级归档包含可直接检查的 ELF 与可装载镜像，自测归档包含实际执行的 native ELF。五个 ARM 镜像的逐字节复建是在同一台已锁定工具链的主机上、不同的新工程目录中完成的。[原版 Blinky ELF](../artifacts/builds/c/blinky/blinky.elf) · [ARM 候选 ELF](../artifacts/builds/rust/smoke/kernel_smoke.elf) · [ARM 候选镜像](../artifacts/builds/rust/smoke/kernel_smoke.elf.bin) · [上游自测 ELF](../artifacts/builds/c/selftest/@apache-mynewt-core_kernel_os_selftest.elf)
+本地 `artifacts/builds/` 归档包含板级 ELF、可装载镜像和实际执行的 native 自测 ELF。五个 ARM 镜像的逐字节复建是在同一台已锁定工具链的主机上、不同的新工程目录中完成的。[重建与镜像哈希](../artifacts/rebuild.json) · [原版 Blinky 分段尺寸](../artifacts/builds/c/blinky/size.txt) · [上游自测日志](../artifacts/logs/selftest-runtime.log)
 
 ARM 实际内核对象、Rust 对象和最终 ELF 均使用 ARMv7E-M Thumb-2 与 soft-float 调用约定。BSP 生成 `HARDFLOAT=0`，选择 Rust `thumbv7em-none-eabi`。native 的实测对象为 x86-64 ELF64。每个目标分别从其 GCC 编译参数和生成的 syscfg 构造 C 基准，再以 bindgen 类型和 rustc 常量断言核对大小、对齐、偏移和常量。[三组完整读数](../artifacts/abi.json)
 
@@ -408,7 +422,7 @@ ARM 实际内核对象、Rust 对象和最终 ELF 均使用 ARMv7E-M Thumb-2 与
 | 内存和超时 | `os_mempool`、`os_mbuf`、`os_mbuf_pkthdr` 大小为 28、16、8。`os_error_t` 宽度为 1。`OS_TIMEOUT_NEVER` 为 0xffffffff。 |
 | PendSV | 最终处理函数执行 `str.w ip,[r1]` 和 `ldr.w ip,[r2]`，与 TCB 第一个字的布局一致。 |
 
-ARM debug 下，`mynewt_main` 的 `0xd988` 执行 `bl 0xe628 <rust_mynewt_marker>`。optimized 的调用为 `0xd682 → 0xe0be`，native 为 `0x7636 → 0xb1a0`。C 调用对象引用强外部符号。Cargo 原始静态库、本 crate 的对象和 Newt 独立归档的对应成员字节一致。各配置保留的外部内核函数/数据分别为 86、84、94 个，归属与各自的 C 基线相同。调度器、任务、时间、IPC、内存管理、启动和架构端口均仍由原有 C/汇编提供。[ELF 与归档归属](../artifacts/ownership.json) · [ARM debug map](../artifacts/builds/rust/smoke/kernel_smoke.elf.map) · [PendSV 反汇编](../artifacts/builds/rust/smoke/pendsv.txt)
+ARM debug 下，`mynewt_main` 的 `0xd988` 执行 `bl 0xe628 <rust_mynewt_marker>`。optimized 的调用为 `0xd682 → 0xe0be`，native 为 `0x7636 → 0xb1a0`。C 调用对象引用强外部符号。Cargo 原始静态库、本 crate 的对象和 Newt 独立归档的对应成员字节一致。各配置保留的外部内核函数/数据分别为 86、84、94 个，归属与各自的 C 基线相同。调度器、任务、时间、IPC、内存管理、启动和架构端口均仍由原有 C/汇编提供。[ELF 与归档归属](../artifacts/ownership.json) · [PendSV 反汇编](../artifacts/builds/rust/smoke/pendsv.txt)
 
 ### 文件与清单
 

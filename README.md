@@ -1,106 +1,88 @@
 # Rust-Mynewt
 
-M6 候选在 Nordic nRF52840 DK（PCA10056，soft-float）上由 Rust 提供目标配置的核心内核，包括初始化、idle、Sanity、CPU Time、设备注册与架构相关内核逻辑。ARM 内核包只保留上游两份异常和上下文切换汇编。原 C Blinky、C 应用、BSP、驱动与公开头文件继续使用固定基准。当前运行证据来自 native 与 Renode。[模块清单](docs/MODULES.md) · [M6 审计与配置边界](docs/M6-AUDIT.md) · [工程进度](docs/PROGRESS.md)
+Rust-Mynewt 用 `no_std` Rust 实现 Apache Mynewt 的实时内核，面向 Nordic nRF52840 DK（PCA10056，单核 Cortex-M4F）。现有 C 应用仍通过 Mynewt 的接口创建任务、投递事件和分配缓冲区。Rust 实现保留了这些接口的 C ABI、调用方提供的固定栈和原有调度语义。
 
-上游源码、工具版本、逐模块迁移清单和硬件验证状态都有独立记录。[基准与工具链](docs/BASELINE.md) · [内核迁移清单](docs/MODULES.md)
+固件沿用 Mynewt 的板级支持包、C 驱动和 NimBLE 蓝牙协议栈。Newt 构建应用与板级代码，并通过 Cargo 链接 Rust 内核。当前已在 Linux native 和 Renode 上运行，实体开发板验证仍待完成。
 
-## WAMR 多实例 WebAssembly
+[内核源码](rust/src/) · [仓库目录](#仓库目录) · [快速开始](#快速开始) · [运行示例](#运行示例) · [开发文档](#开发文档)
 
-Mynewt 应用可通过 `libs/wamr` 运行 WAMR 2.4.6。工作任务数和实例数可分别配置，同一模块的实例有独立内存和执行上下文。`scripts/wamr.py` 会用同一应用验证 C 与 Rust 内核，覆盖 native、nRF52840 DK 的 Renode 调试及优化固件、模块权限、资源限制和上游内核自测。实板运行待验证。[使用与配置](docs/WAMR.md) · [实际结果](artifacts/wamr/verification.json)
+## 仓库目录
 
-## M7 · nRF52840 DK 与 NimBLE bleprph
-
-原版 C 和 Rust 内核已分别构建同一份上游 bleprph。Rust 应用载荷增加 3,744 B（2.76%），静态 RAM 减少 8 B。双节点 Renode 可广播、连接、断开及重连，服务发现随后超时。native 测试通过了原版安全特征读写与 SMP echo 通知。物理 BLE 兼容性及两项中断/任务时序仍待同一块 PCA10056 实测。[最终兼容性及性能报告](docs/M7-REPORT.md) · [逐项结果](artifacts/m7/verification.json)
-
-首次使用下节的 `scripts/setup-tools.py` 准备工具，然后运行 M7。脚本校验固定依赖、重建两份生产镜像、运行 native 和双节点测试，并生成独立的测量镜像。需要关闭终端时可选用后台入口。
-
-```sh
-scripts/m7_verify.py
-# 独立后台运行时使用这一条
-scripts/m7_verify.py --background
+```text
+Rust-Mynewt/
+├── rust/                 Rust 内核 crate
+│   ├── Cargo.toml        内核静态库的构建配置
+│   ├── src/              调度、任务、时钟、IPC、内存管理和 Cortex-M4 架构代码
+│   └── native/           通过 C ABI 对照两种内核的 Rust 测试
+├── apps/                 由原版 C 内核和 Rust 内核共用的应用
+│   ├── kernel_smoke/     最小 C 应用，检查事件队列和信号量
+│   ├── scheduler_test/   任务优先级与调度顺序测试
+│   ├── lifecycle/        任务、时钟与定时回调测试
+│   ├── ipc/              信号量、互斥锁和中断投递事件测试
+│   ├── memory/           内存池与网络缓冲区压力测试
+│   ├── core_test/        初始化、设备和架构异常测试
+│   └── wamr_test/        WebAssembly 示例，src/ 是 C 宿主，guests/ 是 Wasm 模块源码
+├── libs/wamr/            WAMR 的 Mynewt 平台适配、宿主 API 和构建钩子
+├── targets/              Newt 目标，将应用与 BSP、编译配置组合
+├── variants/             C 和 Rust 内核的选择配置及 Cargo 构建钩子
+├── abi/                  C 布局探针和链接符号归属规则
+├── m7/                   上游 NimBLE 示例的集成工程和板级测量程序
+├── scripts/              工具链准备、构建、模拟运行与测试入口
+├── docs/                 构建说明、模块清单、兼容性与安全审查
+├── artifacts/            已归档的测试日志、链接映射和测量记录
+├── project.yml           Newt 工程入口
+├── rust-toolchain.toml    固定的 stable Rust 工具链版本
+└── dependencies.json     上游源码提交与工具下载校验值
 ```
 
-仅构建生产镜像可运行 `scripts/m7.py c rust`。后台日志在 `artifacts/m7/logs/background.log`，最终状态在 `artifacts/m7/verification.json`。物理板测试步骤、采样边界及对端命令见报告末节。[C 固件](artifacts/m7/builds/c/bleprph/bleprph.img) · [Rust 固件](artifacts/m7/builds/rust/bleprph/bleprph.img) · [实板复验](docs/M7-REPORT.md#实板复验)
+读内核可以从 `os_task_init` 开始，看 C 应用创建的任务如何进入 Rust 调度器的就绪队列。[任务管理](rust/src/task.rs) · [调度器](rust/src/sched.rs)
 
-发布流水线使用前台命令 `scripts/m7_verify.py --release --board-evidence "$BOARD_RUN"`。只有同一构建的完整软件账本、模型 GATT 和同板实测都通过才返回 0。常规 `scripts/m7_verify.py` 完成软件流程可返回 0 并记录 `PARTIAL`。`--background` 的父进程退出码只表示启动结果。输入文件名、板号、镜像哈希和 UART 采样格式见实板流程。[发布复验](docs/M7-REPORT.md#实板复验)
+应用中 `#include "os/mynewt.h"` 引用的公开头文件来自 Apache Mynewt。构建时获取的固定版本位于本地 `repos/apache-mynewt-core/`，头文件在其 `kernel/os/include/os/` 下，开发板的 BSP 在 `hw/bsp/nordic_pca10056/` 下。[上游 C 头文件](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/kernel/os/include/os/mynewt.h) · [上游 BSP](https://github.com/apache/mynewt-core/tree/5501b24b427b9893a119c695050ca0d6689be9a9/hw/bsp/nordic_pca10056)
 
-| 验证入口 | 覆盖范围 |
-|---|---|
-| `scripts/run.py rust host-test` | 离线 Cargo 单元测试直接编译生产使用的就绪队列插入、回绕时间差、池计数和分块追加决策。 |
-| `scripts/check-rust-native.py` | 用同一份 Rust 测试程序分别链接两个 Newt native 内核，检查任务重排、缓冲区耗尽和释放，核对实际函数的 map 提供方。完整的 `scripts/verify.py` 同时执行这项测试。 |
-| `python3 -m unittest discover -s scripts/tests -p test_m7_release.py` | 使用临时测试文件核对发布检查的正反例、并发和资料缺失，不产生实板数据。 |
+## 快速开始
 
-
-## 从干净目录复现
-
-在 Linux x86-64 上，从工程根目录运行以下命令。系统需要 Git、Python 3.8 或更高版本、curl、tar、dpkg-deb、GNU ARM Embedded GCC/binutils/newlib、原生 GCC/binutils、glibc 开发头文件和 libclang 10。可复现环境的精确版本列在锁文件中。首次准备下载固定依赖，写入当前工程的 `.tools/` 和 `repos/`。[系统工具版本](toolchain.lock.json) · [源码和下载包锁定](dependencies.json)
+在 x86-64 Linux 上运行第一个 C 应用，只需主机。项目验证过的环境为 Ubuntu 20.04.6，开始前需准备宿主 GCC、ARM 交叉工具链及 libclang 等系统依赖。脚本会在工程内安装固定版本的 Rust、Newt 和 Renode。[宿主依赖与工具版本](docs/BASELINE.md#可复现环境)
 
 ```sh
+git clone https://github.com/suntong30/Rust-Mynewt.git
+cd Rust-Mynewt
 scripts/setup-tools.py
-scripts/verify.py
+scripts/run.py rust smoke-native
+scripts/run.py rust native-run
 ```
 
-验证入口保存每个命令、退出码、运行读数和原始日志位置。查看任一单项可以使用下列命令。ARM 编译成果在 `.work/m6/<c|rust>/bin/targets/<target>/`，归档的 ELF、map、syscfg、size、编译和链接参数在 `artifacts/m6/builds/<c|rust>/<target>/`。[验证结果](artifacts/m6/verification.json) · [完整固件归属](artifacts/m6/ownership.json)
+成功时会看到 `kernel_smoke PASS rust=1 marker=0x81018264 ticks=100`。这份 C 应用检查重复投递的事件只入队一次、信号量可获取和释放，并读回 Rust 函数的返回值。[应用源码](apps/kernel_smoke/src/main.c)
 
-| 工作 | 命令 |
-|---|---|
-| 仅获取固定源码，再次运行会校验已有 checkout | `scripts/bootstrap.py` |
-| 核验 Git、编译器、链接器与配置 | `scripts/doctor.py` |
-| 原版 C Blinky | `scripts/run.py c blinky` |
-| PCA10056 调试版 smoke | `scripts/run.py c smoke` 和 `scripts/run.py rust smoke` |
-| PCA10056 优化版 smoke | `scripts/run.py c smoke-opt` 和 `scripts/run.py rust smoke-opt` |
-| 上游 native 内核自测，保存逐用例输出 | `scripts/run.py c selftest` 和 `scripts/run.py rust selftest` |
-| 主机 Rust 纯逻辑测试 | `scripts/run.py rust host-test` |
-| 构建并执行完整 native smoke | `scripts/run.py c smoke-native && scripts/run.py c native-run`，将两个 `c` 换为 `rust` 可测试候选版 |
-| 运行 PCA10056 ELF | `scripts/emulate.py c blinky` 或 `scripts/emulate.py rust smoke`，同一入口支持 C/Rust 的 `smoke-opt` |
-| M6 完整软件验证 | `scripts/verify.py`，逐条命令、退出码、日志与硬件状态保存在 `artifacts/m6/verification.json` |
-| M6 架构与核心功能 | `scripts/run.py rust core-check && scripts/emulate.py rust core-check`。优化目标为 `core-check-opt`，native 为 `scripts/run.py rust core-check-native && scripts/run.py rust core-run`。将变体换为 `c` 即可对照 |
-| M6 回归、残留 C/ASM 与 unsafe | `scripts/check-stage.py core`；在完整构建后依次运行 `scripts/audit.py`、`scripts/residual.py`、`scripts/unsafe-inventory.py`。[模块审查](docs/M6-AUDIT.md) |
-| 执行 C 创建的调度任务 | `scripts/run.py rust sched-native && scripts/run.py rust sched-run`。C 基线使用相同命令并将变体设为 `c` |
-| ARM 调度任务、栈检查和跟踪 | `scripts/run.py rust sched && scripts/emulate.py rust sched`。同一入口支持 `sched-opt` 的 cputime/栈检查和 `sched-trace` 的 SysView |
-| 比较调度顺序、上游套件和损坏栈保护字的结果 | `scripts/check-scheduling.py` |
-| 逐模块对照原 C、自测、任务顺序、ABI 和映射 | `scripts/check-stage.py mempool`、`scripts/check-stage.py mbuf`、`scripts/check-stage.py msys` |
-| 四个种子的内存压力、包链失败与 C 宏 | `scripts/run.py rust memory-native && scripts/run.py rust memory-run`。ARM 使用 `scripts/run.py rust memory-opt && scripts/emulate.py rust memory-opt`。换为 `c` 运行固定 C 基线 |
-| 池诊断和 unsafe 复核 | 构建两侧 `memory-native` 后运行 `scripts/check-memory-diagnostics.py`；完成 ABI 审计后用 `scripts/unsafe-inventory.py` 更新位置索引。[逐模块审查](docs/M5-UNSAFE.md) |
-| 运行共享 IPC 竞争测试 | `scripts/run.py rust ipc-native && scripts/run.py rust ipc-run`。ARM 使用 `scripts/run.py rust ipc && scripts/emulate.py rust ipc`，含 SysView、事件监控和队列诊断的配置为 `ipc-opt`。C 基线选择 `c` |
-| 真正的模型 TIMER0 中断唤醒 C 任务、时钟回绕和 callout 顺序 | `scripts/run.py rust lifecycle && scripts/emulate.py rust lifecycle`。跟踪配置用 `lifecycle-opt`，native 用 `scripts/run.py rust lifecycle-native && scripts/run.py rust lifecycle-run` |
-| 校验归属、ABI、保存产物 | `scripts/audit.py` |
-| 按源码和实际构建重新生成清单 | `scripts/inventory.py` |
-| 验证干净重建、增量依赖及故障检测 | `scripts/check-rebuild.py` |
+## 运行示例
 
-## 工程和 ABI 边界
+| 示例 | 在仓库根目录执行 | 可以观察到什么 |
+| --- | --- | --- |
+| [Blinky](https://github.com/apache/mynewt-blinky/tree/f452aa962e5541404e21d41d5887df854e4dd2a8/apps/blinky) | `scripts/run.py rust blinky && scripts/emulate.py rust blinky` | 原版 C Blinky 在 Renode 的 nRF52840 模型中运行，脚本采样 LED 引脚 P0.13 的电平变化。 |
+| [WebAssembly 计数器](apps/wamr_test/guests/counter.wat) | `scripts/wamr.py --variant rust --target wamr-native` | C 宿主在 Rust 内核上创建两个 Wasm 实例，每个实例各调用 100 次 `step`，最后的计数分别为 100 和 1000。需要 CMake 和 Ninja。[C 宿主源码](apps/wamr_test/src/main.c) |
+| [NimBLE 蓝牙外设](https://github.com/apache/mynewt-nimble/tree/8668ce592e761705611c8efce146e59cd8875acf/apps/bleprph) | `scripts/m7.py c rust` | 用同一份上游 `bleprph` 和板级配置分别构建 C、Rust 内核固件。[镜像与 BLE 验证结果](docs/M7-REPORT.md) |
 
-`.work/m6/c` 和 `.work/m6/rust` 分别构建基线及候选。它们共享固定 Git checkout、BSP 和 C 应用。完整候选通过 Newt 排除原始核心 C 提供方。GCC 根据当前平台适配对象的真实参数编译 ABI 探针，取自固定私有源码的异常帧声明进入布局对照。审计将最终 ELF 的地址和 map 输入节对应到 Cargo 成员，逐项核对残留 C/汇编、固定栈和向量表。[构建入口](scripts/run.py) · [最终候选配置](variants/rust/core.overlay.yml) · [ABI 探针](scripts/abi.py)
+## 开发文档
 
-`scripts/check-stage.py` 为每个累计步骤选择匹配的 Newt 源码清单与 Cargo feature。三个 M5 检查点依次替换内存池、mbuf/mqueue 和 msys。每步都运行同一份上游自测及 C 压力程序，保存独立的布局和链接归属。M6 回归继续运行完整内存压力程序。[内存池检查点](artifacts/m5/stages/mempool/stage.json) · [mbuf 检查点](artifacts/m5/stages/mbuf/stage.json) · [msys 检查点](artifacts/m5/stage.json)
+- **构建与测试**　运行 `scripts/run.py rust selftest` 执行上游内核自测，使用 `scripts/run.py c selftest` 可在原版 C 内核上对照。完整内核软件验证入口是 `scripts/verify.py`。[构建与测试命令](docs/BASELINE.md#构建与测试命令)
+- **内核实现与安全边界**　按源文件查看 Rust 实现、保留的 C 和汇编、测试覆盖及支持配置。调用方负责保证 C 对象和指针有效。[模块清单](docs/MODULES.md) · [架构与 unsafe 审查](docs/M6-AUDIT.md) · [内存与所有权](docs/M5-UNSAFE.md)
+- **WebAssembly**　工作任务数和实例数可分别配置。移植文档说明如何从自己的 Mynewt 应用加载模块、设置权限并调用导出函数。[WAMR 使用指南](docs/WAMR.md) · [平台适配源码](libs/wamr/)
+- **兼容性与实测**　双节点 Renode 已完成 BLE 广播、连接、断开和重连。两种内核在该模型上都遇到 GATT 服务发现超时，实板 BLE 与中断唤醒延迟仍待测量。[兼容性及性能报告](docs/M7-REPORT.md) · [工程进度](docs/PROGRESS.md)
 
-共享 C 内存测试在四个固定种子下每次共执行 8192 步池操作及 512 组包链操作，逐次检查块地址、可用数、低水位和期望字节。测试另覆盖分配中途耗尽、扩展池回调拒绝归还、用户包头、mqueue、并列大小的 msys 池及 sanity 阈值。ARM `memory` 禁用两个启动池；`memory-opt` 启用两个池、保护字、poison、重复归还检查和两个模块的 SysView 事件。native 使用相同的双池诊断配置。[C 压力程序](apps/memory/src/main.c) · [C 基线实测摘要](apps/memory/expected-stress.json)
+<details>
+<summary>各模块的 C ABI 与 unsafe 检查项</summary>
 
-共享 C IPC 测试使用六个固定栈任务。它检查信号量的直接交接、同优先级 FIFO、互斥锁继承和恢复、递归计数、定时等待与多队列竞争。在 Renode 上，真实固件的 TIMER0 异常处理函数连续投递事件，低优先级 main 保持可运行。native HAL 在定时器任务中投递。两个环境均将事件顺序与固定 C 基线实测序列对照。[C 场景及断言](apps/ipc/src/main.c) · [基线顺序](apps/ipc/expected-trace.json)
+| 模块 | 检查项 |
+| --- | --- |
+| 任务、调度、Cortex-M4 | 核对 `os_task` 字段和侵入式队列回指、调用方栈的寿命及对齐、PendSV 保存偏移和中断屏蔽的嵌套恢复。 |
+| 时间、callout、CPU Time | 核对 tick 宽度、回绕和永久超时值，以及定时器上下文、回调签名和到期投递顺序。 |
+| 信号量、互斥锁、事件队列 | 核对等待链位置、锁所有者、递归和优先级恢复，以及 ISR 投递、唤醒和回调时的对象寿命。 |
+| 内存池、mbuf、msys | 核对块对齐和归还、包头与数据偏移、部分分配失败时的所有权、池注册及选择顺序。 |
+| 初始化、Sanity、设备及平台接口 | 核对静态对象地址、初始化顺序、回调与错误码，以及堆、字节序、异常帧和栈回溯的访问边界。 |
 
-Rust 调试构建使用 `opt-level=1`，保留调试断言和整数溢出检查，以适配上游 256 字节的 Cortex-M4 idle 栈。Renode 对基线和候选 Blinky 分别检查连续三次任务计数、P0.13 输出和栈底保护字。优化构建使用 `opt-level="s"`。[Cargo 配置](rust/Cargo.toml) · [Blinky 回归与故障记录](docs/PROGRESS.md)
+检查使用目标 C 头文件比对布局，并以最终 ELF 的链接映射核实 Rust 符号的提供方。[ABI 探针](abi/probe.h) · [归属规则](abi/ownership.json) · [审计结果](artifacts/m6/ownership.json)
 
-Newt 的应用 pre-link hook 发布两个独立归档，分别包含 Cargo 生成的内核对象与 Rust core 支持对象。ARM 的除法辅助函数由 libgcc 提供。候选 ARM 链接显式请求 `memset`，使 Rust core 间接使用的这个符号也由 Mynewt baselibc 提供。native 的预编译 Rust core 含用于展开的元数据，链接脚本仅移除该归档的异常表，内核采用 panic=abort。固定 Newt 的 unittest 路径跳过 pre-link，候选自测通过 GNU 链接器前置脚本在 C 对象完成后调用同一 Cargo hook，并把两个归档交给原 GNU ld。实际链接参数随自测保存在 `rust-abi/selftest-ld.json`。[Cargo hook](variants/rust/marker/build.py) · [native 自测链接入口](variants/rust/marker/selftest-tools/ld) · [归属检查](scripts/audit.py)
+</details>
 
-### 各模块 ABI 与 unsafe 审查入口
+## 许可证
 
-| 范围 | 本阶段或后续迁移必须核对的契约 |
-|---|---|
-| M1 marker、panic | 强符号和 C 原型均为按值的 `uint32_t(uint32_t)`。测试导出不接收指针。panic 配置为 abort，ARM 和 x86 路径分别执行 UDF 和 UD2。 |
-| 调度、任务、架构 | `os_task` 两个栈指针、联合体、三类 intrusive link、队列尾部回指、调用方栈和前一中断屏蔽状态。PendSV 的保存偏移须与目标 ELF 对齐。 |
-| 已迁移任务 | 调用方拥有 TCB、名字和栈。检查任务登记尾部回指、ID 的 8 位回绕、填充图案和统计输出的有界字符串，检查初始化中可以发生的抢占。 |
-| 已迁移时间、callout | 时钟基值更新后恢复原中断屏蔽，再同步通知监听器。回调期间保持 C 对象有效。每次只摘取一个到期 callout，释放本层屏蔽后投递事件或直接回调，并允许回调修改下一项。 |
-| 时间、callout、cputime | tick 宽度、回绕、永不超时值、回调签名、事件嵌入位置和计时器上下文。 |
-| 信号量 | 16 位 token 和占位字段按头文件布局。等待链位于偏移零，受原中断屏蔽保护，按有效优先级插入，同级 FIFO。TCB 的等待对象由调度器在唤醒或超时时摘除。[信号量](rust/src/sem.rs) · [共用等待链](rust/src/wait.rs) |
-| 互斥锁 | 仅首次获得锁增加任务持锁数，递归增加 16 位层数。最后一次释放才恢复该锁保存的优先级，交接新所有者及计数之后允许抢占。跨切换只持有调用方的原始指针。[互斥锁](rust/src/mutex.rs) |
-| 事件队列 | 队尾回指必须指向仍有效的指针槽。put 可由 ISR 调用，阻塞 get/poll 属于任务上下文，get_no_wait 的串行访问由调用方负责。run 在消费任务中执行回调，开启监控时须满足回调返回后采样所需的对象寿命。[事件队列](rust/src/eventq.rs) |
-| mempool | 调用方提供对齐的 backing；块归还后首字节转为空闲链指针。扩展回调拥有是否归还的决定权。普通池的保护字和扩展池的步长分别核验。 |
-| mbuf、mqueue | 区分链、紧邻包头、用户头和数据游标。逐函数核对失败时输入链、已写前缀和新节点的归属；保留原 C 宏、嵌入事件以及队列尾槽。 |
-| msys | 固定地址注册表与可选 backing；同容量的登记顺序、最大非空池回退、头长收窄和 sanity 回调均按上游执行。 |
-| 初始化、sanity、设备、heap、endian、错误、故障与栈追踪 | 按模块核对静态对象、回调、返回码、机器栈、RAM 范围、寄存器和链接器边界。[M6 逐项记录](docs/M6-AUDIT.md) |
-
-M5 审查记录包括基线 `copyinto` 包头长度与 `widen` 间隙拼接的边界行为。[完整 unsafe 与所有权审查](docs/M5-UNSAFE.md)
-
-逐文件审查表包含每个模块的处置、符号、依赖和测试映射。C 应用、HAL、驱动、汇编、回调及其指针有效性仍属于固件的信任边界。本次测试覆盖所列配置。M7 已运行 NimBLE 应用集成测试，物理中断时序仍待板测。[逐模块 ABI 与测试清单](docs/MODULES.md) · [各配置的 ABI 实测值](artifacts/m6/abi.json) · [Rust 边界实现](rust/src/lib.rs)
-
-工程使用 Apache-2.0，保留 Apache Mynewt 的 LICENSE、NOTICE 及第三方声明。[LICENSE](LICENSE) · [NOTICE](NOTICE) · [依赖许可](docs/BASELINE.md)
+Rust-Mynewt 使用 Apache-2.0。随附的第三方代码保留各自的版权和许可声明。[LICENSE](LICENSE) · [NOTICE](NOTICE) · [依赖来源与许可](docs/BASELINE.md#源码身份)

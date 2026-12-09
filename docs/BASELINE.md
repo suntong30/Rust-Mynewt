@@ -1,4 +1,4 @@
-# M0 基准与工具链
+# 源码基准、工具链与构建
 
 本文件记录 M0/M1 时的产物与目录。M2 至 M6 沿用同一上游 SHA 和工具链。M3 从独立的原 C 构建实测任务、时钟、callout 和 TIMER0 事件顺序。M4 在 `.work/m4/c` 构建同一基准，另用共享 C IPC 程序测量争用下的优先级、超时、所有权交接和中断投递。M5 在 `.work/m5/c` 用同一组 C 宏、确定性数据与固定种子记录内存池、包链和 msys 行为。mbuf 衍生自 FreeBSD，Rust 文件保留原 BSD-3-Clause 版权与许可，工程沿用 Apache-2.0 及上游第三方条款。[mbuf 版权声明](../rust/src/mbuf.rs) · [上游附带许可](../LICENSE) · [当前构建入口](../README.md) · [各阶段进度](PROGRESS.md)
 
@@ -28,6 +28,8 @@ Core 的 LICENSE 收录了 baselibc、klibc、tinyprintf 和 BSD intrusive queue
 
 ## 可复现环境
 
+构建主机需要 Git、Python 3.8 或以上版本、curl、tar、dpkg-deb、原生 GCC 与 binutils、glibc 开发头文件、GNU Arm Embedded GCC 与 binutils、newlib 和 libclang 10。WAMR 示例还需要 CMake 和 Ninja。[系统工具包版本](../toolchain.lock.json) · [WAMR 构建环境](WAMR.md#构建和复现)
+
 实测主机为 Ubuntu 20.04.6 LTS、x86_64。项目在本地安装稳定版 rustc 1.86.0（`05f9846f893b09a1be1fc8560e33fc3c815cfecb`，LLVM 19.1.7）、Cargo 1.86.0、bindgen-cli 0.71.1 和 Go 1.25.5。Newt 二进制中嵌入工具 Git SHA，go build info 另记同一 revision 和依赖校验和。[工具版本锁](../toolchain.lock.json) · [版本、路径与包清单](../artifacts/toolchain.json)
 
 ARM GCC 为 9.2.1 20191025（Ubuntu `15:9-2019-q4-0ubuntu1`），交叉 GNU ld 为 2.34（`2.34-4ubuntu1+13ubuntu1`）。主机 GCC 为 9.4.0，主机 GCC 实际选择 GNU ld 2.36.1。通过 `gcc -Wl,--version` 分别核验。libclang 为 Ubuntu 10.0.0。Rust、Go、Renode 及索引工具的引导分发由版本、SHA-256 和源码锁约束。[准备脚本](../scripts/setup-tools.py) · [环境检查](../scripts/doctor.py)
@@ -50,8 +52,32 @@ Newt 1.15.0 的试构建在 NRF 与 native 都遇到 HAL 的 token-paste 编译�
 
 ## 目标 ABI 与有效配置
 
-PCA10056 GCC 使用 `-mcpu=cortex-m4 -mthumb -mthumb-interwork`，debug 为 `-Og`，optimized 为 `-Os`。生成的 `HARDFLOAT=0`。实际内核对象与最终 ELF 显示 ARMv7E-M、Thumb-2，ELF 标记 EABI5 soft-float。Rust 选择 `thumbv7em-none-eabi`。相同 profile 的 C 与 Rust 候选具有逐字节相同的 syscfg，全部 C/ASM 参数及公共链接参数相同。native 的编译器生成 ELF64 x86-64，目标端口有 `.code64` 分支，在此主机无需 32 位开发库。[具体编译与链接结果](../artifacts/ownership.json) · [板级编译器配置](../repos/apache-mynewt-core/compiler/arm-none-eabi-m4/compiler.yml)
+PCA10056 GCC 使用 `-mcpu=cortex-m4 -mthumb -mthumb-interwork`，debug 为 `-Og`，optimized 为 `-Os`。生成的 `HARDFLOAT=0`。实际内核对象与最终 ELF 显示 ARMv7E-M、Thumb-2，ELF 标记 EABI5 soft-float。Rust 选择 `thumbv7em-none-eabi`。相同 profile 的 C 与 Rust 候选具有逐字节相同的 syscfg，全部 C/ASM 参数及公共链接参数相同。native 的编译器生成 ELF64 x86-64，目标端口有 `.code64` 分支，在此主机无需 32 位开发库。[具体编译与链接结果](../artifacts/ownership.json) · [板级编译器配置](https://github.com/apache/mynewt-core/blob/5501b24b427b9893a119c695050ca0d6689be9a9/compiler/arm-none-eabi-m4/compiler.yml)
 
-板级 smoke 配置为每秒 128 tick、1 MHz cputime、单核调度开启，MSYS 第一个池 12 块，第二个池关闭。栈切换保护检查、SysView、mempool guard/check/poison 和 eventq monitor 均关闭。native smoke 为每秒 100 tick。每个候选单独生成绑定，覆盖两种目标不同的指针和枚举宽度。debug 的完整配置与布局原始读数保存在构建归档中。[ARM syscfg](../artifacts/builds/c/smoke/syscfg.h) · [ARM ABI](../artifacts/builds/rust/smoke/abi.json) · [native ABI](../artifacts/builds/rust/smoke-native/abi.json)
+板级 smoke 配置为每秒 128 tick、1 MHz cputime、单核调度开启，MSYS 第一个池 12 块，第二个池关闭。栈切换保护检查、SysView、mempool guard/check/poison 和 eventq monitor 均关闭。native smoke 为每秒 100 tick。每个候选单独生成绑定，覆盖两种目标不同的指针和枚举宽度。debug 的完整 syscfg 可在本地构建目录查看，三个目标的布局读数已收入同一份报告。[ARM 与 native 的 ABI 对照](../artifacts/abi.json)
 
 五个 ARM 目标在一次性新工程目录中分别重新构建，并与主构建的可装载 `.elf.bin` 逐字节比对。含调试路径的 ELF 和带时间戳的 manifest 分别保存。C/Rust 的大小由相同工具记录。它们用于识别构建变化，性能评测在 M7。[重建记录](../artifacts/rebuild.json) · [尺寸与映射摘要](../artifacts/ownership.json)
+
+## 构建与测试命令
+
+从仓库根目录运行 `scripts/setup-tools.py` 准备固定工具和源码。`scripts/run.py` 的第一个参数选择内核，`c` 使用原版 Mynewt，`rust` 链接本仓库的 Rust 实现。两者使用相同的应用和板级配置，构建输出分别在 `.work/m6/c/` 和 `.work/m6/rust/`。下表中的 `scripts/emulate.py` 使用刚构建的同名目标 ELF。[Newt 构建入口](../scripts/run.py) · [Cargo 集成](../variants/rust/marker/build.py)
+
+| 工作 | 命令 |
+| --- | --- |
+| 获取或核验固定源码，检查宿主工具 | `scripts/bootstrap.py`，然后运行 `scripts/doctor.py` |
+| 运行上游 C Blinky（nRF52840 模型） | `scripts/run.py c blinky && scripts/emulate.py c blinky` |
+| 运行共享 C smoke 应用 | native 用 `scripts/run.py rust smoke-native && scripts/run.py rust native-run`。ARM 用 `scripts/run.py rust smoke && scripts/emulate.py rust smoke`，优化目标为 `smoke-opt`。 |
+| 对照上游内核自测 | `scripts/run.py c selftest && scripts/run.py rust selftest` |
+| Rust 单元测试、通过 C ABI 的 native 差分测试 | `scripts/run.py rust host-test` 和 `scripts/check-rust-native.py` |
+| 调度顺序与栈检查 | `scripts/run.py rust sched-native && scripts/run.py rust sched-run`。ARM 用 `scripts/run.py rust sched && scripts/emulate.py rust sched`，另有 `sched-opt` 和 `sched-trace`。跨配置比较用 `scripts/check-scheduling.py`。 |
+| 任务、时间与 callout | `scripts/run.py rust lifecycle && scripts/emulate.py rust lifecycle` 检查模型 TIMER0 中断投递、时钟回绕与回调顺序。native 用 `scripts/run.py rust lifecycle-native && scripts/run.py rust lifecycle-run`。 |
+| IPC 竞争与唤醒 | `scripts/run.py rust ipc-native && scripts/run.py rust ipc-run`。ARM 用 `scripts/run.py rust ipc && scripts/emulate.py rust ipc`，诊断目标为 `ipc-opt`。 |
+| 内存池、包链与失败时的所有权 | `scripts/run.py rust memory-native && scripts/run.py rust memory-run`。ARM 用 `scripts/run.py rust memory-opt && scripts/emulate.py rust memory-opt`。完成两种内核的 native 内存测试后可运行 `scripts/check-memory-diagnostics.py`。[内存审查](M5-UNSAFE.md) |
+| 内存模块的迁移检查点 | 依次运行 `scripts/check-stage.py mempool`、`scripts/check-stage.py mbuf`、`scripts/check-stage.py msys`，分别对照上游测试、ABI 和链接归属。 |
+| 核心功能与架构 | `scripts/run.py rust core-check && scripts/emulate.py rust core-check`。优化目标为 `core-check-opt`，native 用 `scripts/run.py rust core-check-native && scripts/run.py rust core-run`。 |
+| 完整内核软件验证 | `scripts/verify.py` 构建并测试两种内核，保存命令、退出码、运行读数和日志路径。[验证账本](../artifacts/m6/verification.json) |
+| 查看链接、源码与 unsafe 边界 | 完整构建后运行 `scripts/audit.py`、`scripts/residual.py`、`scripts/inventory.py`、`scripts/unsafe-inventory.py`。重复构建与故障检测用 `scripts/check-rebuild.py`。[逐模块审查](M6-AUDIT.md) |
+| WAMR 应用 | `scripts/wamr.py` 在两种内核上运行 native 和 Renode 示例。单独运行 native 示例用 `scripts/wamr.py --variant rust --target wamr-native`。[平台配置与产物](WAMR.md) |
+| NimBLE 构建与验证 | `scripts/m7.py c rust` 构建同配置的 `bleprph` 固件。`scripts/m7_verify.py` 运行软件流程，实板发布门槛和 `--release` 的用法见报告。[实板复验](M7-REPORT.md#实板复验) |
+
+单个目标的 ELF、map 和生成的 syscfg 可在 `.work/m6/<c或rust>/bin/targets/<目标>/` 查看。运行 `scripts/audit.py` 后，布局、实际归档成员和链接参数另存到 `artifacts/m6/`。仓库保留汇总和选定的 map，可直接查看 Rust 符号来自哪个对象。[ABI 汇总](../artifacts/m6/abi.json) · [符号归属](../artifacts/m6/ownership.json) · [Cortex-M4 链接映射](../artifacts/m6/builds/rust/core-check/core_test.elf.map)
